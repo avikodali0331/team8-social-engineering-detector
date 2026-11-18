@@ -87,17 +87,6 @@ remaining 190 (LLM pre-label, human-verified) → 50 probes (Vatsal) → zero-sh
 Known limitations for the report: phishing emails date 2015–2022 but legit emails 1992–2008 (era
 vocabulary confound); keyword labels encode the rules' bias; small test sets; DailyDialog is scripted.
 
-## First task in Claude Code: make this a GitHub repo
-This folder isn't a git repository yet. Create a **private** repo (the datasets' licenses, e.g.
-DailyDialog's CC BY-NC-SA, are fine for coursework but shouldn't be republished publicly), then give
-Vatsal access:
-```powershell
-git init -b main; git add .; git commit -m "Baseline pipeline: cleaning, keyword rules, splits, TF-IDF LR"
-gh repo create team8-social-engineering-detector --private --source . --push
-gh repo edit --add-collaborator <Vatsal's GitHub username>   # or: Settings > Collaborators
-```
-Delete this section once the repo exists.
-
 ## Commands (Windows PowerShell, from the project folder)
 ```powershell
 python -m venv .venv; .venv\Scripts\activate; pip install -r requirements.txt
