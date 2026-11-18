@@ -62,6 +62,12 @@ Cleaning decisions and why (keep them; each removes a shortcut that identifies t
   dialogue never cross splits), stratified by signal.
 - `normal_val.csv` / `normal_test.csv`: 1,000 + 1,000 held-out SMS ham + DailyDialog for false alarms.
 - The 30 pilot messages (`annotation/`) and their whole groups are excluded from everything.
+- `test250.csv` (`src/sample_test250.py`): the primary test set, 250 messages from unused groups
+  (phishing 100, all 105 remaining spam, legit 15, ham 15, chat 15), picked by source only (no rule or
+  model scores, so it doesn't favor the rules), shuffled. Keyword-rule estimate of positives: URG 42,
+  AUTH 28, INFO 21, GIFT 29, TGTBT 25; the rules miss many real info requests, so app labels should
+  give more. If a signal ends < 25 after labeling, top up with unused phishing before any method is scored.
+  Refuses to overwrite once it exists (`--force`).
 
 ## Labeling plan — `src/llm_label.py` (decided Nov 18)
 Claude and ChatGPT only make labels (they stand in for annotators); they are never one of the compared
@@ -100,7 +106,7 @@ Consensus = both apps say 1 or both say 0; anything else is blank and goes to a 
 - The 60 blind-check messages are labeled by both people before anyone looks at app labels for the 250.
 - The 250 test set (which contains the 60 check set) and the 50 probes must be disjoint from the pool,
   the normal sets and the pilot.
-- If the cleaning changes, rerun all three scripts; msg_ids shift, so match pilot messages by text.
+- If the cleaning changes, rerun all four scripts (prepare, splits, test250, LR); msg_ids shift, so match pilot messages by text.
 
 ## Status (Nov 17)
 Done: cleaning, keyword rules v1, pool + splits, LR baseline.
@@ -118,8 +124,9 @@ on 27/30 messages (kappa 1.00 URG/INFO/GIFT, 0.90 AUTH; no TGTBT or probe-only p
 disagreements became rulings (AUTH brand notice, GIFT incoming-payment subject, TGTBT prize-draw entry),
 added to the guide doc's decision log and `llm_guide.md`. Models: Claude Opus 5.5 (High effort), GPT-6 Thinking (High).
 
-Not started (in order): freeze guide → sample the 250 test set
-with source quotas (≥25 positives per trained signal; sampler not written yet) → blind-label 60, kappa,
+Guide frozen after the pilot rulings. 250 test set sampled Nov 18 (`data/splits/test250.csv`).
+
+Not started (in order): blind-label 60 (`sheets`), kappa,
 settle → apps label the 250 → adjudicate `review.csv` (190) → assemble final test labels (not written
 yet) → 50 probes (Vatsal) → zero-shot → few-shot → LoRA.
 
@@ -133,12 +140,13 @@ Expand-Archive data\raw\nazario5_trec07.zip data\raw\naz; Expand-Archive data\ra
 $env:PYTHONPATH="src"
 python src\prepare_data.py --nazario data\raw\naz\Nazario_5.csv --sms data\raw\sms\SMSSpamCollection --dailydialog data\raw\dd --out data\processed\messages.csv
 python src\build_splits.py --messages data\processed\messages.csv --pilot annotation\pilot_sample_labeling.csv --out data\splits
+python src\sample_test250.py --messages data\processed\messages.csv --splits data\splits --pilot annotation\pilot_sample_labeling.csv
 python src\train_lr.py --splits data\splits --out results
 # App labeling: batches -> paste into the apps, save replies -> parse (repeat until clean) -> merge
 python src\llm_label.py batches --input annotation\pilot_sample_labeling.csv --run data\llm_labels\pilot
 python src\llm_label.py parse --run data\llm_labels\pilot
 python src\llm_label.py merge --input annotation\pilot_sample_labeling.csv --run data\llm_labels\pilot
-# once the 250 test set exists (data\splits\test250.csv); blind sheets are filled before the merge below
+# 250 test set: blind sheets are filled before anyone opens the app labels below
 python src\llm_label.py sheets --input data\splits\test250.csv --n 60 --names avi vatsal --out annotation\check60
 python src\llm_label.py agreement --a annotation\check60_avi.csv --b annotation\check60_vatsal.csv
 python src\llm_label.py batches --input data\splits\test250.csv --run data\llm_labels\test250
