@@ -73,3 +73,6 @@ Definition: The sender asks to move the conversation to another app, account or 
 ## Decision log (rulings that settle disagreements)
 
 - Email disclaimer "if you received this in error, delete it": never secrecy; it's a legal notice, not a request to hide contact. (SEC, Nov 14)
+- Brand notice with no request ("You have received 3 pdf files via WeTransfer"): fake authority, like the e-Statement case. (AUTH, Nov 18)
+- "You Have An Incoming E-Payment Transfer": gift offer (money as bait); not too good to be true (no amount). (GIFT, Nov 18)
+- Free entry to a prize draw: gift offer, not too good to be true; a chance to win isn't a certain gain. (TGTBT, Nov 18)

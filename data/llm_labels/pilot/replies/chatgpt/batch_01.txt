@@ -1,0 +1,25 @@
+m080489 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Comcast Customer" claims brand authority and "Update Your Details" requests personal information.
+m085880 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m077693 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084105 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m054817 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083328 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Customer Service" claims authority while "Click the button to Update Your Account" requests account information.
+m090541 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m049497 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m091313 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "Orange customer" offers a "FREE CAMERA PHONE" and pressures action with "Call now" and "Offer ends 26th July."
+m079693 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "our new security update" claims authority and "Confirm Your Information" requests personal details.
+m091830 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m060325 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m078628 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m087018 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m069558 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090570 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084049 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080562 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "within (48) Hours" threatens shutdown, "we reserve the right" claims authority, and "verify" requests account authentication.
+m043896 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m089362 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE for 1st week" offers a promotional reward for texting "NOKIA to 8007."
+m089654 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084885 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m091280 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090698 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079569 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Password will expire in 3 days" creates urgency, "IT-Service Help Desk" claims authority, and "validate" requests credentials.

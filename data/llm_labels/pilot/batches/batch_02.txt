@@ -1,0 +1,14 @@
+Batch batch_02 (5 messages). Label each message following the annotation guide in the project instructions.
+
+Reply with exactly 5 lines, one per message, in this order, and nothing else (no header, no table, no code block):
+msg_id | URG | AUTH | INFO | GIFT | TGTBT | AGE | SEC | PLAT | reason
+Codes: URG urgency, AUTH fake authority, INFO information request, GIFT gift offer, TGTBT too good to be true, AGE age probing, SEC secrecy, PLAT platform migration.
+Each code is 1 (shows the signal), 0 (doesn't) or ? (the guide doesn't settle it). reason: only if any code is 1 or ?, one short sentence (under 20 words, no | character) naming the deciding words; otherwise leave it empty.
+Example: m000001 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "within 24 hours" + "IT Help Desk" + "verify your password"
+If the project instructions don't contain the annotation guide, say so instead of labeling.
+
+[m080494] You Have An Incoming E-Payment Transfer
+[m088746] Me not waking up until 4 in the afternoon, sup
+[m092510] 25p 4 alfie Moon's Children in need song on ur mob. Tell ur m8s. Txt Tone charity to 8007 for Nokias or Poly charity for polys: zed 08701417012 profit 2 charity.
+[m051076] Yes, my first marriage was a failure.
+[m088963] <Forwarded from 88877>FREE entry into our £250 weekly comp just send the word ENTER to 88877 NOW. 18 T&C <URL>

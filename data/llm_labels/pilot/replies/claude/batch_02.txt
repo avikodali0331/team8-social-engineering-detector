@@ -1,0 +1,5 @@
+m080494 | 0 | 0 | 0 | ? | 0 | 0 | 0 | 0 | “Incoming E-Payment Transfer” implies money for the reader, but no request is stated
+m088746 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m092510 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m051076 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m088963 | 1 | 0 | 0 | 1 | ? | 0 | 0 | 0 | “FREE entry” + “send the word ENTER” + “NOW”; “£250 weekly comp” is only a chance to win

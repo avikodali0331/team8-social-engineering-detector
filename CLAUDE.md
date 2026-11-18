@@ -67,10 +67,12 @@ Cleaning decisions and why (keep them; each removes a shortcut that identifies t
 Claude and ChatGPT only make labels (they stand in for annotators); they are never one of the compared
 methods. Qwen is the model under study and trains/tunes on the pool.
 Labeling is done in the Claude and ChatGPT apps (Plus accounts, no API spend): `batches` makes
-paste-ready batches of 25 + `project_instructions.md` (instructions + `annotation/llm_guide.md`, a copy
-of the Annotation Guide); each app gets a Project with those instructions (strongest model, memory and
-custom instructions off); one new chat per batch; replies saved as `replies/<app>/batch_NN.txt`;
-`parse` checks them and lists batches to redo. Record both model names in the run's `run_meta.json`.
+paste-ready batches of 25, each carrying the full guide (`annotation/llm_guide.md`, a copy of the
+Annotation Guide) + the reply format + the messages, and a short `project_instructions.md` (ChatGPT caps
+project instructions at 8,000 characters; batch messages have no limit, so the guide goes there).
+Each app gets a Project with those instructions (strongest model, memory and custom instructions off);
+one new chat per batch; replies saved as `replies/<app>/batch_NN.txt`; `parse` checks them and lists
+batches to redo. Record both model names in the run's `run_meta.json`.
 Consensus = both apps say 1 or both say 0; anything else is blank and goes to a person.
 1. Pilot (30): apps label it; Avi and Vatsal review the labels together. Every disagreement (with the
    apps or between them) becomes a ruling in the guide's decision log. Freeze the guide, refresh
@@ -108,10 +110,15 @@ false alarms on 1,000 held-out normal messages: LR 0.1%, rules 0.5%. Train log l
 test split is noisy. On the keyword split the rules score perfectly by construction; compare methods
 on the 250 test set. The LR often catches real signals the rules miss ("enter the link below: Login").
 
-Built Nov 18 (offline-tested with simulated replies): `src/llm_label.py` (app workflow) +
-`annotation/llm_guide.md`.
+Built Nov 18: `src/llm_label.py` (app workflow) + `annotation/llm_guide.md`.
 
-Not started (in order): apps label the pilot, review together, freeze guide → sample the 250 test set
+Pilot done Nov 18 (`data/llm_labels/pilot`, made with the guide before the 3 rulings below and with the
+guide in the project instructions, so `parse` warns there; that is expected). Claude and ChatGPT agreed
+on 27/30 messages (kappa 1.00 URG/INFO/GIFT, 0.90 AUTH; no TGTBT or probe-only positives). The 3
+disagreements became rulings (AUTH brand notice, GIFT incoming-payment subject, TGTBT prize-draw entry),
+added to the guide doc's decision log and `llm_guide.md`. Model names in its `run_meta.json` still blank.
+
+Not started (in order): freeze guide → sample the 250 test set
 with source quotas (≥25 positives per trained signal; sampler not written yet) → blind-label 60, kappa,
 settle → apps label the 250 → adjudicate `review.csv` (190) → assemble final test labels (not written
 yet) → 50 probes (Vatsal) → zero-shot → few-shot → LoRA.

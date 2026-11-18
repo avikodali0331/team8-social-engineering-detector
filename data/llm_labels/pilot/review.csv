@@ -1,0 +1,4 @@
+msg_id,text,urgency,fake_authority,info_request,gift_offer,too_good_to_be_true,age_probing,secrecy,platform_migration,review_notes
+m084049,( <EMAIL> ) - You have received 3 pdf files via WeTransfer from (<EMAIL>),0,,0,0,0,0,0,0,fake_authority: claude=yes (“You have received 3 pdf files via WeTransfer” impersonates a brand alert) | chatgpt=no ()
+m080494,You Have An Incoming E-Payment Transfer,0,0,0,,0,0,0,0,"gift_offer: claude=unsure (“Incoming E-Payment Transfer” implies money for the reader, but no request is stated) | chatgpt=no ()"
+m088963,<Forwarded from 88877>FREE entry into our £250 weekly comp just send the word ENTER to 88877 NOW. 18 T&C <URL>,1,0,0,1,,0,0,0,too_good_to_be_true: claude=unsure (“FREE entry” + “send the word ENTER” + “NOW”; “£250 weekly comp” is only a chance to win) | chatgpt=no ()

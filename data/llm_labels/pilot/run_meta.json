@@ -1,0 +1,46 @@
+{
+  "input": "annotation/pilot_sample_labeling.csv",
+  "guide": "annotation/llm_guide.md",
+  "guide_sha": "faf890e1a985",
+  "batch_size": 25,
+  "batches": {
+    "batch_01": [
+      "m080489",
+      "m085880",
+      "m077693",
+      "m084105",
+      "m054817",
+      "m083328",
+      "m090541",
+      "m049497",
+      "m091313",
+      "m079693",
+      "m091830",
+      "m060325",
+      "m078628",
+      "m087018",
+      "m069558",
+      "m090570",
+      "m084049",
+      "m080562",
+      "m043896",
+      "m089362",
+      "m089654",
+      "m084885",
+      "m091280",
+      "m090698",
+      "m079569"
+    ],
+    "batch_02": [
+      "m080494",
+      "m088746",
+      "m092510",
+      "m051076",
+      "m088963"
+    ]
+  },
+  "models": {
+    "claude": "fill in: model name shown in the Claude app",
+    "chatgpt": "fill in: model name shown in the ChatGPT app"
+  }
+}

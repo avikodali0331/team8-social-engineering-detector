@@ -1,0 +1,25 @@
+m080489 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | “Comcast Customer” + “Please Update Your Details”
+m085880 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m077693 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084105 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m054817 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083328 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | “Click the button to Update Your Account” + “Customer Service”
+m090541 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m049497 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m091313 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | “Call now” + “Offer ends 26th July” + “Orange customer” + “FREE CAMERA PHONE”
+m079693 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | “our new security update” + “Confirm Your Information”
+m091830 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m060325 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m078628 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m087018 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m069558 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090570 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084049 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | “You have received 3 pdf files via WeTransfer” impersonates a brand alert
+m080562 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | “within (48) Hours” + “shut down your account” + “safe email to our clients” + “verify”
+m043896 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m089362 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | “FREE for 1st week” Nokia tone, “txt NOKIA to 8007”
+m089654 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084885 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m091280 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090698 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079569 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | “expire in 3 days” + “IT-Service Help Desk” + “validate e-mail password”

@@ -1,0 +1,34 @@
+Batch batch_01 (25 messages). Label each message following the annotation guide in the project instructions.
+
+Reply with exactly 25 lines, one per message, in this order, and nothing else (no header, no table, no code block):
+msg_id | URG | AUTH | INFO | GIFT | TGTBT | AGE | SEC | PLAT | reason
+Codes: URG urgency, AUTH fake authority, INFO information request, GIFT gift offer, TGTBT too good to be true, AGE age probing, SEC secrecy, PLAT platform migration.
+Each code is 1 (shows the signal), 0 (doesn't) or ? (the guide doesn't settle it). reason: only if any code is 1 or ?, one short sentence (under 20 words, no | character) naming the deciding words; otherwise leave it empty.
+Example: m000001 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "within 24 hours" + "IT Help Desk" + "verify your password"
+If the project instructions don't contain the annotation guide, say so instead of labeling.
+
+[m080489] Comcast Customer Please Update Your Details
+[m085880] [perl #42374] [TODO] free results from string_to_cstring() without ugly warnings
+[m077693] reverted to using RR DNS instead. But Im wondering what else can be done. Taking a look at the q-shape postfix readme, I see discussion regarding the 'default_destination_concurrency_limit' parameter which sounds promising, but it affects *all* destinations. It there any way to control concurrency limits on a per-host basis?
+[m084105] Your Smarsh Email Encryption Activation Information
+[m054817] Sir, this is the coffee and bread you want. Can I put it here?
+[m083328] Click the button to Update Your Account Please do not reply to this e-mail. Sincerly. Customer Service Email ID 1009 © 2003-2019 mailbox . All rights reserved
+[m090541] Yep. I do like the pink furniture tho.
+[m049497] Last night he told the children acliff-hangerstory and both of them were scared out of sleep.
+[m091313] UpgrdCentre Orange customer, you may now claim your FREE CAMERA PHONE upgrade for your loyalty. Call now on 0207 153 9153. Offer ends 26th July. T&C's apply. Opt-out available
+[m079693] If The Link Don't Work On Gmail Please CLick On ("Non-Spam" & "The Show Images Noted Below" [Afficher les images ci-dessous]) due to our new security update. Thanks Confirm Your Information Help Contact Security
+[m091830] Yeah I imagine he would be really gentle. Unlike the other docs who treat their patients like turkeys.
+[m060325] OK, Mr. Wang. Thank you very much for coming to the airport to see us off. Your great country and your hospitality have left a very deep impression on all of us and your working attitude and your way of doing business have changed my opinions about Chinese people.
+[m078628] day in a space just 12 feet by eight feet, on a diet of scrubs grub and at virtually no cost. The book is aimed at those who want to get fabulously fit without spending a fortune on gym memberships, protein supplements or designer trainers, and
+[m087018] Wekalist Digest, Vol 60, Issue 10
+[m069558] I would like to get some meat today.
+[m090570] Cab is available.they pick up and drop at door steps.
+[m084049] ( <EMAIL> ) - You have received 3 pdf files via WeTransfer from (<EMAIL>)
+[m080562] Follow the Url to verify <EMAIL> mailbox Note: It is our obligation to provide safe email to our clients, if you do not verify your email account within (48) Hours; we reserve the right to shut down your account without further notices.
+[m043896] I've something very unpleasant to talk with you. Upon the arrival of the first consignment, it was found that about 50% of the sixty cases of pineapples were leaking.
+[m089362] 8007 FREE for 1st week! No1 Nokia tone 4 ur mob every week just txt NOKIA to 8007 Get txting and tell ur mates <URL> POBox 36504 W4 5WQ norm 150p/tone 16+
+[m089654] Do you ever notice that when you're driving, anyone going slower than you is an idiot and everyone driving faster than you is a maniac?
+[m084885] think about 42 and DONT PANIC **********************************************************************
+[m091280] Going thru a very different feeling.wavering decisions and coping up with the same is the same individual.time will heal everything i believe.
+[m090698] You will be receiving this week's Triple Echo ringtone shortly. Enjoy it!
+[m079569] Password will expire in 3 days. Click Here to validate e-mail password Thank you, IT-Service Help Desk
