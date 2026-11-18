@@ -40,7 +40,7 @@
     ]
   },
   "models": {
-    "claude": "fill in: model name shown in the Claude app",
-    "chatgpt": "fill in: model name shown in the ChatGPT app"
+    "claude": "Claude Opus 5.5 (High effort)",
+    "chatgpt": "GPT-6 Thinking (High)"
   }
 }

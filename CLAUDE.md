@@ -116,7 +116,7 @@ Pilot done Nov 18 (`data/llm_labels/pilot`, made with the guide before the 3 rul
 guide in the project instructions, so `parse` warns there; that is expected). Claude and ChatGPT agreed
 on 27/30 messages (kappa 1.00 URG/INFO/GIFT, 0.90 AUTH; no TGTBT or probe-only positives). The 3
 disagreements became rulings (AUTH brand notice, GIFT incoming-payment subject, TGTBT prize-draw entry),
-added to the guide doc's decision log and `llm_guide.md`. Model names in its `run_meta.json` still blank.
+added to the guide doc's decision log and `llm_guide.md`. Models: Claude Opus 5.5 (High effort), GPT-6 Thinking (High).
 
 Not started (in order): freeze guide → sample the 250 test set
 with source quotas (≥25 positives per trained signal; sampler not written yet) → blind-label 60, kappa,
