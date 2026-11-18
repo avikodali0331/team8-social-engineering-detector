@@ -1,7 +1,7 @@
 # Annotation Guide (LLM copy) · Social Engineering Detector · Team 8
 
 Source: Annotation Guide v1 (https://claude.ai/artifact/JyUPpzQksBHU8HSV4Rq1sz), Nov 14.
-This file is pasted word for word into the labeling prompt by src/llm_label.py.
+This file is copied word for word into project_instructions.md by `llm_label.py batches`.
 Update it ONLY when the guide itself changes (after the pilot, when the guide is frozen),
 never because of LLM results on the 250 hand-labeled messages.
 

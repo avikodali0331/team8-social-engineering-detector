@@ -64,33 +64,38 @@ Cleaning decisions and why (keep them; each removes a shortcut that identifies t
 - The 30 pilot messages (`annotation/`) and their whole groups are excluded from everything.
 
 ## Labeling plan — `src/llm_label.py` (decided Nov 18)
-LLMs do the labeling; people do one small blind check and settle LLM disagreements (~2–3 h each).
-Two models from different providers (Claude Opus 5.5 + an OpenAI model) label all 8 signals from
-`annotation/llm_guide.md` (a copy of the Annotation Guide; update it only when the guide changes).
-Consensus = both say yes or both say no; anything else is blank and goes to a person.
-1. Pilot (30): LLMs label it; Avi and Vatsal review the labels together. Every disagreement (with the
-   LLMs or between them) becomes a ruling in the guide's decision log. Freeze the guide, refresh
-   `llm_guide.md`, then start a new `--run` folder (each run records the guide hash and refuses to mix).
-2. Pool (2,000): LLM consensus replaces the keyword labels for training (`merge --pool-out
-   pool_llm.csv`, `train_lr.py --pool pool_llm.csv`); rows without full consensus are dropped. No hand work.
+Claude and ChatGPT only make labels (they stand in for annotators); they are never one of the compared
+methods. Qwen is the model under study and trains/tunes on the pool.
+Labeling is done in the Claude and ChatGPT apps (Plus accounts, no API spend): `batches` makes
+paste-ready batches of 25 + `project_instructions.md` (instructions + `annotation/llm_guide.md`, a copy
+of the Annotation Guide); each app gets a Project with those instructions (strongest model, memory and
+custom instructions off); one new chat per batch; replies saved as `replies/<app>/batch_NN.txt`;
+`parse` checks them and lists batches to redo. Record both model names in the run's `run_meta.json`.
+Consensus = both apps say 1 or both say 0; anything else is blank and goes to a person.
+1. Pilot (30): apps label it; Avi and Vatsal review the labels together. Every disagreement (with the
+   apps or between them) becomes a ruling in the guide's decision log. Freeze the guide, refresh
+   `llm_guide.md`; a guide change needs a new `--run` folder (`parse` warns if the guide changed).
+2. Pool (2,000): keeps its keyword labels for training (no app labeling: ~160 batches is too much hand
+   work). Optional later: relabel the 200 validation messages in the apps (`merge --pool-out`,
+   `train_lr.py --pool`).
 3. Blind check (60 of the 250): `sheets` makes one pre-filled sheet per person (all 0; type 1 where a
-   signal is present; clear the cell if unsure). Each labels alone, before anyone opens LLM output for
+   signal is present; clear the cell if unsure). Each labels alone, before anyone opens app output for
    the 250. Then: human–human kappa (`agreement`), settle differences into `check60_final.csv`, and
    measure consensus accuracy against it (`agreement` vs the 250's `consensus.csv`).
 4. Other 190: consensus labels kept; one person decides each row of `review.csv` (rows needing review,
    check set excluded). If consensus matches the settled labels < 90% on a signal in step 3, check that
    signal on all 190.
-5. Report: "LLM-consensus labels (Claude Opus 5.5 + <OpenAI model>) with human-adjudicated
-   disagreements, validated on 60 independently double-labeled messages". Give kappa, consensus
-   accuracy and share adjudicated; also score every method on the 60 alone as a check that LLM-made
-   test labels don't favor the Qwen methods.
+5. Report: "consensus labels from Claude (<model>) and ChatGPT (<model>), labeled in the chat apps in
+   batches of 25 with fixed instructions, human-adjudicated disagreements, validated on 60 independently
+   double-labeled messages". Give kappa, consensus accuracy and share adjudicated; also score every
+   method on the 60 alone as a check that LLM-made test labels don't favor the Qwen methods.
 
 ## Rules that must not be broken
 - Never tune keyword rules, thresholds, prompts, or anything else on the 250 test messages: they are
   the primary test set. Refine rules on the pilot and pool spot checks; measure on the 250 once.
 - Always split by `group_id`, never by message.
 - Each test set is used once, after thresholds are frozen on validation.
-- The 60 blind-check messages are labeled by both people before anyone looks at LLM labels for the 250.
+- The 60 blind-check messages are labeled by both people before anyone looks at app labels for the 250.
 - The 250 test set (which contains the 60 check set) and the 50 probes must be disjoint from the pool,
   the normal sets and the pilot.
 - If the cleaning changes, rerun all three scripts; msg_ids shift, so match pilot messages by text.
@@ -103,13 +108,13 @@ false alarms on 1,000 held-out normal messages: LR 0.1%, rules 0.5%. Train log l
 test split is noisy. On the keyword split the rules score perfectly by construction; compare methods
 on the 250 test set. The LR often catches real signals the rules miss ("enter the link below: Login").
 
-Built Nov 18 (offline-tested, no API run yet): `src/llm_label.py` + `annotation/llm_guide.md`.
+Built Nov 18 (offline-tested with simulated replies): `src/llm_label.py` (app workflow) +
+`annotation/llm_guide.md`.
 
-Not started (in order): get API keys + OpenAI model id → LLMs label the pilot, review together, freeze
-guide → LLM-label the pool, retrain LR on consensus → sample the 250 test set with source quotas
-(≥25 positives per trained signal; sampler not written yet) → blind-label 60, kappa, settle → LLMs
-label the 250 → adjudicate `review.csv` (190) → assemble final test labels → 50 probes (Vatsal) →
-zero-shot → few-shot → LoRA.
+Not started (in order): apps label the pilot, review together, freeze guide → sample the 250 test set
+with source quotas (≥25 positives per trained signal; sampler not written yet) → blind-label 60, kappa,
+settle → apps label the 250 → adjudicate `review.csv` (190) → assemble final test labels (not written
+yet) → 50 probes (Vatsal) → zero-shot → few-shot → LoRA.
 
 Known limitations for the report: phishing emails date 2015–2022 but legit emails 1992–2008 (era
 vocabulary confound); keyword labels encode the rules' bias; small test sets; DailyDialog is scripted.
@@ -122,16 +127,15 @@ $env:PYTHONPATH="src"
 python src\prepare_data.py --nazario data\raw\naz\Nazario_5.csv --sms data\raw\sms\SMSSpamCollection --dailydialog data\raw\dd --out data\processed\messages.csv
 python src\build_splits.py --messages data\processed\messages.csv --pilot annotation\pilot_sample_labeling.csv --out data\splits
 python src\train_lr.py --splits data\splits --out results
-# LLM labeling (needs ANTHROPIC_API_KEY and OPENAI_API_KEY; add --dry-run to see the prompt, no calls)
-python src\llm_label.py label --input annotation\pilot_sample_labeling.csv --run data\llm_labels\pilot --openai-model <id>
+# App labeling: batches -> paste into the apps, save replies -> parse (repeat until clean) -> merge
+python src\llm_label.py batches --input annotation\pilot_sample_labeling.csv --run data\llm_labels\pilot
+python src\llm_label.py parse --run data\llm_labels\pilot
 python src\llm_label.py merge --input annotation\pilot_sample_labeling.csv --run data\llm_labels\pilot
-python src\llm_label.py label --input data\splits\pool.csv --run data\llm_labels\pool --openai-model <id>
-python src\llm_label.py merge --input data\splits\pool.csv --run data\llm_labels\pool --pool-out data\splits\pool_llm.csv
-python src\train_lr.py --splits data\splits --pool pool_llm.csv --out results\lr_llm
 # once the 250 test set exists (data\splits\test250.csv); blind sheets are filled before the merge below
 python src\llm_label.py sheets --input data\splits\test250.csv --n 60 --names avi vatsal --out annotation\check60
 python src\llm_label.py agreement --a annotation\check60_avi.csv --b annotation\check60_vatsal.csv
-python src\llm_label.py label --input data\splits\test250.csv --run data\llm_labels\test250 --openai-model <id>
+python src\llm_label.py batches --input data\splits\test250.csv --run data\llm_labels\test250
+python src\llm_label.py parse --run data\llm_labels\test250
 python src\llm_label.py merge --input data\splits\test250.csv --run data\llm_labels\test250 --exclude annotation\check60_avi.csv
 python src\llm_label.py agreement --a annotation\check60_final.csv --b data\llm_labels\test250\consensus.csv
 ```

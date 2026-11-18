@@ -3,5 +3,3 @@ scikit-learn>=1.5
 scipy
 datasketch
 joblib
-anthropic>=0.116
-openai>=2.0
