@@ -1,0 +1,46 @@
+{
+  "pool_by_source": {
+    "phishing": 800,
+    "spam": 450,
+    "legit_email": 250,
+    "ham": 250,
+    "chat": 250
+  },
+  "split_sizes": {
+    "train": 1600,
+    "val": 200,
+    "test": 200
+  },
+  "positives_by_split": {
+    "train": {
+      "urgency": 147,
+      "fake_authority": 180,
+      "info_request": 135,
+      "gift_offer": 101,
+      "too_good_to_be_true": 92
+    },
+    "val": {
+      "urgency": 19,
+      "fake_authority": 23,
+      "info_request": 16,
+      "gift_offer": 9,
+      "too_good_to_be_true": 12
+    },
+    "test": {
+      "urgency": 15,
+      "fake_authority": 21,
+      "info_request": 17,
+      "gift_offer": 13,
+      "too_good_to_be_true": 12
+    }
+  },
+  "messages_with_no_signal_by_split": {
+    "train": 1154,
+    "val": 144,
+    "test": 142
+  },
+  "groups_shared_across_splits": 0,
+  "normal_val": 1000,
+  "normal_test": 1000,
+  "pilot_groups_excluded": 30
+}

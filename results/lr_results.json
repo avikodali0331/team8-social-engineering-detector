@@ -1,0 +1,103 @@
+{
+  "C": 16,
+  "c_search_val_mean_pr_auc": {
+    "0.25": 0.7307,
+    "1": 0.7447,
+    "4": 0.7631,
+    "16": 0.7645
+  },
+  "thresholds": {
+    "urgency": 0.7787,
+    "fake_authority": 0.8599,
+    "info_request": 0.6679,
+    "gift_offer": 0.9459,
+    "too_good_to_be_true": 0.9858
+  },
+  "precision_rule_met_on_val": {
+    "urgency": true,
+    "fake_authority": true,
+    "info_request": true,
+    "gift_offer": true,
+    "too_good_to_be_true": true
+  },
+  "false_alarm_rate_val": 0.0,
+  "losses": {
+    "urgency": {
+      "train_log_loss": 0.024,
+      "val_log_loss": 0.1614
+    },
+    "fake_authority": {
+      "train_log_loss": 0.0282,
+      "val_log_loss": 0.1742
+    },
+    "info_request": {
+      "train_log_loss": 0.0195,
+      "val_log_loss": 0.1068
+    },
+    "gift_offer": {
+      "train_log_loss": 0.0165,
+      "val_log_loss": 0.0804
+    },
+    "too_good_to_be_true": {
+      "train_log_loss": 0.0149,
+      "val_log_loss": 0.1205
+    }
+  },
+  "test_keyword_split": {
+    "urgency": {
+      "precision": 1.0,
+      "recall": 0.467,
+      "f1": 0.636,
+      "accuracy": 0.96,
+      "positives": 15,
+      "pr_auc": 0.726
+    },
+    "fake_authority": {
+      "precision": 0.857,
+      "recall": 0.571,
+      "f1": 0.686,
+      "accuracy": 0.945,
+      "positives": 21,
+      "pr_auc": 0.824
+    },
+    "info_request": {
+      "precision": 0.611,
+      "recall": 0.647,
+      "f1": 0.629,
+      "accuracy": 0.935,
+      "positives": 17,
+      "pr_auc": 0.761
+    },
+    "gift_offer": {
+      "precision": 0.857,
+      "recall": 0.462,
+      "f1": 0.6,
+      "accuracy": 0.96,
+      "positives": 13,
+      "pr_auc": 0.838
+    },
+    "too_good_to_be_true": {
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4,
+      "accuracy": 0.955,
+      "positives": 12,
+      "pr_auc": 0.914
+    },
+    "macro": {
+      "precision": 0.865,
+      "recall": 0.479,
+      "f1": 0.59
+    },
+    "micro": {
+      "precision": 0.796,
+      "recall": 0.5,
+      "f1": 0.614
+    }
+  },
+  "false_alarm_rate_normal_test": {
+    "logistic_regression": 0.001,
+    "keyword_rules": 0.005,
+    "n_messages": 1000
+  }
+}

@@ -1,0 +1,1001 @@
+msg_id,text,source,source_label,group_id,n_words
+m088398,Nan sonathaya soladha. Why boss?,sms,ham,sms_1689,5
+m041551,"My colleagues quickly get promotions, while I always get sidelined. I don't know what to do anymore.",dailydialog,chat,dd_train_564,17
+m049539,"Um... let me double check... unfortunately, she's booked solid on Thursday, how does next Monday work for you?",dailydialog,chat,dd_train_6809,18
+m051325,"Hey, it's an English song! Sing with us, Ryan!",dailydialog,chat,dd_train_7064,9
+m089411,Sorry de i went to shop.,sms,ham,sms_2710,6
+m026669,"And the most active older people seem to enjoy some kind of physical exercise. My father is over 60 years old, and he lifts weights every day.",dailydialog,chat,dd_train_329,27
+m092447,So why didnt you holla?,sms,ham,sms_756,5
+m034748,We'll have to negotiate that. It's a possibility.,dailydialog,chat,dd_train_4641,8
+m059166,"Good. I'll come back tomorrow, and we can then discuss it more specifically.",dailydialog,chat,dd_train_8218,13
+m092073,That's necessarily respectful,sms,ham,sms_5399,3
+m040606,You and Bob have finished?,dailydialog,chat,dd_train_550,5
+m076158,Can't complain. And you?,dailydialog,chat,dd_validation_822,4
+m023962,I don't care for a detective film. It also makes me nervous.,dailydialog,chat,dd_train_2832,12
+m071138,"That's right. And in my opinion, to push the sale of the new products is not an easy task.",dailydialog,chat,dd_train_9976,19
+m091355,I forgot 2 ask ü all smth.. There's a card on da present lei... How? Ü all want 2 write smth or sign on it?,sms,ham,sms_4674,25
+m001297,I really love how rain clears the air.,dailydialog,chat,dd_test_287,8
+m091625,Tomarrow i want to got to court. At &lt;DECIMAL&gt; . So you come to bus stand at 9.,sms,ham,sms_4940,18
+m092060,"I can make it up there, squeezed &lt;#&gt; bucks out of my dad",sms,ham,sms_5384,13
+m089262,"Yeah I am, so I'll leave maybe 7ish?",sms,ham,sms_2563,8
+m071166,"They spend hours there, especially on weekends.",dailydialog,chat,dd_train_9980,7
+m070198,No Let's go to an ice cream parlor! They have way more flavors to choose from there. I feel like having something special like Neapolitan ice cream.,dailydialog,chat,dd_train_9841,27
+m036955,"I think Euros will be the best, as I'll only be in Mainland Europe.",dailydialog,chat,dd_train_4984,14
+m036256,Okay. Everyone else's parents let them stay out until two or three in the morning.,dailydialog,chat,dd_train_4892,15
+m010776,What would you like today?,dailydialog,chat,dd_train_10711,5
+m091419,"Nt only for driving even for many reasons she is called BBD..thts it chikku, then hw abt dvg cold..heard tht vinobanagar violence hw is the condition..and hw ru ? Any problem?",sms,ham,sms_4738,31
+m087719,Umma. Did she say anything,sms,ham,sms_1005,5
+m090922,Lol wtf random. Btw is that your lunch break,sms,ham,sms_4239,9
+m043911,"Um, which of them is the better typist?",dailydialog,chat,dd_train_598,8
+m012022,Do you know when it is going to start working again?,dailydialog,chat,dd_train_10897,11
+m088794,S:-)kallis wont play in first two odi:-),sms,ham,sms_2091,7
+m088872,See? I thought it all through,sms,ham,sms_2175,6
+m056883,"We have thought of you very carefully, but the other candidate has more experience.",dailydialog,chat,dd_train_7892,14
+m091220,"Urgh, coach hot, smells of chip fat! Thanks again, especially for the duvet (not a predictive text word).",sms,ham,sms_4541,18
+m087952,"I want to show you the world, princess :) how about europe?",sms,ham,sms_1242,12
+m089900,"OH YEAH,AND HAV A GREAT TIME IN NEWQUAY-SEND ME A POSTCARD !1 LOOK AFTER ALL THE GIRLS WHILE IM GONE(U KNOW THE 1IM TALKIN BOUT!)xx",sms,ham,sms_3212,25
+m089130,Really dun bluff me leh... U sleep early too. Nite...,sms,ham,sms_2433,10
+m052686,"Well, how long will it be?",dailydialog,chat,dd_train_7254,6
+m036448,"Steven, are you talking to me?",dailydialog,chat,dd_train_4916,6
+m089624,Yup n her fren lor. I'm meeting my fren at 730.,sms,ham,sms_2935,11
+m090042,Ok not a problem will get them a taxi. C ing tomorrow and tuesday. On tuesday think we r all going to the cinema.,sms,ham,sms_3357,24
+m073482,I spilled some coffee on it and now it won't work.,dailydialog,chat,dd_validation_418,11
+m043514,"Right. Now, what are you having?",dailydialog,chat,dd_train_5918,6
+m061949,Please call me or send e-mail. Could you please let me know when your organization can make a decision?,dailydialog,chat,dd_train_8631,19
+m090085,Thanks honey. Have a great day.,sms,ham,sms_3402,6
+m089280,I dunno until when... Lets go learn pilates...,sms,ham,sms_2580,8
+m049788,"Liz, do you have a minute?",dailydialog,chat,dd_train_6846,6
+m050851,Have you just started getting a lot of headaches?,dailydialog,chat,dd_train_7000,9
+m055973,Certainly. Here's a mirror.,dailydialog,chat,dd_train_7744,4
+m088442,Lol. Well quality aint bad at all so i aint complaining,sms,ham,sms_1732,11
+m011753,Then we can take a walk and enjoy the scenery in the park.,dailydialog,chat,dd_train_1086,13
+m008309,The time period is set on June 29th.,dailydialog,chat,dd_train_10349,8
+m089103,"Solve d Case : A Man Was Found Murdered On &lt;DECIMAL&gt; . &lt;#&gt; AfterNoon. 1,His wife called Police. 2,Police questioned everyone. 3,Wife: Sir,I was sleeping, when the murder took place. 4.Cook: I was cooking. 5.Gardener: I was picking vegetables. 6.House-Maid: I went 2 d post office. 7.Children: We went 2 play. 8.Neighbour: We went 2 a marriage. Police arrested d murderer Immediately. Who's It? Reply With Reason, If U r Brilliant.",sms,ham,sms_2408,71
+m089574,Cbe is really good nowadays:)lot of shop and showrooms:)city is shaping good.,sms,ham,sms_2885,12
+m088979,Whom you waited for yesterday,sms,ham,sms_2283,5
+m090515,I'm thinking that chennai forgot to come for auction..,sms,ham,sms_3836,9
+m091926,Hmm thinking lor...,sms,ham,sms_5244,3
+m090866,Can ü send me a copy of da report?,sms,ham,sms_4180,9
+m091197,That sucks. So what do you got planned for your yo valentine? I am your yo valentine aren't I?,sms,ham,sms_4519,19
+m092580,"Superb Thought- ""Be grateful that u dont have everything u want. That means u still have an opportunity to be happier tomorrow than u are today."":-)",sms,ham,sms_896,26
+m089032,Which is weird because I know I had it at one point,sms,ham,sms_2336,12
+m064978,My family and I are going to dinner.,dailydialog,chat,dd_train_9065,8
+m051839,Are utilities included in the rent?,dailydialog,chat,dd_train_7144,6
+m090378,I see the letter B on my car,sms,ham,sms_37,8
+m071973,"Let's close the deal at $4800, OK?",dailydialog,chat,dd_validation_196,7
+m026909,I hope to do a little gardening. I find it very relaxing.,dailydialog,chat,dd_train_3325,12
+m025642,I'm not in the mood.,dailydialog,chat,dd_train_3107,5
+m059811,Absolutely not! You are highly contagious! You don't want to infect the rest of your co-workers do you? I recommend staying in bed for at least three days and drinking plenty of fluids so you don't get weak and dehydrated. You can catch up on all the latest TV shows and movies!,dailydialog,chat,dd_train_8313,52
+m021684,Are there many idioms in English?,dailydialog,chat,dd_train_2457,6
+m060263,Will that be cash or check?,dailydialog,chat,dd_train_8387,6
+m035686,Maybe our checker is faster at scanning the food.,dailydialog,chat,dd_train_481,9
+m092103,Oh yeah! And my diet just flew out the window,sms,ham,sms_5428,10
+m090839,Haf u eaten? Wat time u wan me 2 come?,sms,ham,sms_4155,10
+m091096,V skint too but fancied few bevies.waz gona go meet &othrs in spoon but jst bin watchng planet earth&sofa is v comfey; If i dont make it hav gd night,sms,ham,sms_4417,30
+m088731,Your account has been refilled successfully by INR &lt;DECIMAL&gt; . Your KeralaCircle prepaid account balance is Rs &lt;DECIMAL&gt; . Your Transaction ID is KR &lt;#&gt; .,sms,ham,sms_203,26
+m054345,"Well, with dial-up your internet is connected by your phone line.",dailydialog,chat,dd_train_7498,11
+m040696,Are you serious?,dailydialog,chat,dd_train_5515,3
+m006592,Just because you work for a week doesn't mean that you will be losing your benefits.,dailydialog,chat,dd_train_10100,16
+m091746,"Geeeee ... Your internet is really bad today, eh ?",sms,ham,sms_5059,10
+m089557,Smith waste da.i wanna gayle.,sms,ham,sms_2867,5
+m066870,"Yes, I can. Thank you so much.",dailydialog,chat,dd_train_9343,7
+m088608,And miss vday the parachute and double coins??? U must not know me very well...,sms,ham,sms_1901,15
+m057079,What about a two-bedroom house?,dailydialog,chat,dd_train_7919,5
+m089794,Tessy..pls do me a favor. Pls convey my birthday wishes to Nimya..pls dnt forget it. Today is her birthday Shijas,sms,ham,sms_3101,20
+m091460,Tension ah?what machi?any problem?,sms,ham,sms_478,4
+m089371,"That's cool, I'll come by like &lt;#&gt; ish",sms,ham,sms_2672,8
+m089596,"Ha. You don't know either. I did a a clever but simple thing with pears the other day, perfect for christmas.",sms,ham,sms_2906,21
+m088526,I'll probably be by tomorrow (or even later tonight if something's going on),sms,ham,sms_1821,13
+m067607,Do you know if it costs any money to take it?,dailydialog,chat,dd_train_9455,11
+m067806,It should all be sorted out within 5 working days after receipt of the required documents.,dailydialog,chat,dd_train_9484,16
+m007047,"By the way, how many days do we work every week?",dailydialog,chat,dd_train_10166,11
+m061705,Isn't it on the bookshelf?,dailydialog,chat,dd_train_8593,5
+m066815,Do you think I should lie in bed?,dailydialog,chat,dd_train_9333,8
+m091850,No but the bluray player can,sms,ham,sms_5161,6
+m021877,"I used to swim a lot, but now I'm taking gym classes.",dailydialog,chat,dd_train_2491,12
+m091561,The world's most happiest frnds never have the same characters... Dey just have the best understanding of their differences...,sms,ham,sms_4878,19
+m021445,You don't know that I have been over-protected by my mother these years. I am really about to leave the family and spread my wings.,dailydialog,chat,dd_train_2416,25
+m041269,Never! Do you know his new number?,dailydialog,chat,dd_train_5598,7
+m077220,"I just feel a little tired. You know, it took me 16 hours to get here.",dailydialog,chat,dd_validation_969,16
+m090162,Wherre's my boytoy ? :-(,sms,ham,sms_3482,5
+m089897,Oops my phone died and I didn't even know. Yeah I like it better.,sms,ham,sms_3209,14
+m090742,Hi di is yijue we're meeting at 7 pm at esaplanade tonight.,sms,ham,sms_4059,12
+m089738,"Ok. Not much to do here though. H&M Friday, cant wait. Dunno wot the hell im gonna do for another 3 weeks! Become a slob- oh wait, already done that!",sms,ham,sms_3048,30
+m091548,Nokia phone is lovly..,sms,ham,sms_4862,4
+m091181,So wat's da decision?,sms,ham,sms_4502,4
+m050915,I was laughing through the whole movie.,dailydialog,chat,dd_train_7007,7
+m046184,"Well, if it isn't the teacher's pet!",dailydialog,chat,dd_train_632,7
+m092318,"Nah it's straight, if you can just bring bud or drinks or something that's actually a little more useful than straight cash",sms,ham,sms_625,22
+m092465,Thanks for picking up the trash.,sms,ham,sms_776,6
+m088084,We're finally ready fyi,sms,ham,sms_1376,4
+m017646,Do you have concert halls in your city?,dailydialog,chat,dd_train_1775,8
+m061143,"The company provides labor insurance for all employees, as well as fine retirement policy.",dailydialog,chat,dd_train_8512,14
+m003663,"Let me see. Oh, yes, we have your reservation number.",dailydialog,chat,dd_test_621,10
+m092501,Where's my boytoy? I miss you ... What happened?,sms,ham,sms_816,9
+m089099,Jesus christ bitch I'm trying to give you drugs answer your fucking phone,sms,ham,sms_2404,13
+m088028,"Just sent again. Do you scream and moan in bed, princess?",sms,ham,sms_1321,11
+m061351,"Then, turn on the lamp, please.",dailydialog,chat,dd_train_8549,6
+m089629,Are you ok. What happen to behave like this,sms,ham,sms_2940,9
+m011098,"I apologize again for the cockroaches, sir. I hope you have a nice trip home.",dailydialog,chat,dd_train_10759,15
+m039191,"No, I always back up my files.",dailydialog,chat,dd_train_5292,7
+m092588,"I wonder if your phone battery went dead ? I had to tell you, I love you babe",sms,ham,sms_903,18
+m035019,"I'll never get over it. Oh, Harry, it was all so unnecessary. That man!! How could he do this to us after we'd put him up?",dailydialog,chat,dd_train_4696,26
+m087875,Well. Im computerless. Time to make some oreo truffles,sms,ham,sms_1165,9
+m088769,Pass dis to all ur contacts n see wat u get! Red;i'm in luv wid u. Blue;u put a smile on my face. Purple;u r realy hot. Pink;u r so swt. Orange;i thnk i lyk u. Green;i realy wana go out wid u. Yelow;i wnt u bck. Black;i'm jealous of u. Brown;i miss you Nw plz giv me one color,sms,ham,sms_2065,60
+m090631,"Sorry, went to bed early, nightnight",sms,ham,sms_3948,6
+m090711,"Yes, princess. Are you going to make me moan?",sms,ham,sms_4028,9
+m057385,When can I get high speed internet installed?,dailydialog,chat,dd_train_7966,8
+m055794,Can I make a phone call to a friend if I have a question?,dailydialog,chat,dd_train_7717,14
+m091440,"hey, looks like I was wrong and one of the kappa guys numbers is still on my phone, if you want I can text him and see if he's around",sms,ham,sms_4758,30
+m029468,How awful! Was he hurt?,dailydialog,chat,dd_train_3755,5
+m059003,"We eat a lot of sweet corn, broccoli and eggplant.",dailydialog,chat,dd_train_8198,10
+m090547,"Theoretically yeah, he could be able to come",sms,ham,sms_3867,8
+m090603,I wish! I don't think its gonna snow that much. But it will be more than those flurries we usually get that melt before they hit the ground. Eek! We haven't had snow since &lt;#&gt; before I was even born!,sms,ham,sms_3920,40
+m014628,I'm catching the 9 fifteen train tomorrow morning.,dailydialog,chat,dd_train_1277,8
+m075149,We use different spices but few people use recipes. They learn to cook by experience.,dailydialog,chat,dd_validation_664,15
+m058923,That sounds like my cat. She likes to scratch the couch with her claws.,dailydialog,chat,dd_train_8186,14
+m041961,"So, even if someone wasn't directly involved, they can become involved? Like the bank you cash it in?",dailydialog,chat,dd_train_5695,18
+m032581,"No. Actually, I'm based in Shanghai. I'm just here for the conference. So, T & D eh...",dailydialog,chat,dd_train_4273,17
+m092586,Probably money worries. Things are coming due and i have several outstanding invoices for work i did two and three months ago.,sms,ham,sms_901,22
+m090815,And by when you're done I mean now,sms,ham,sms_4131,8
+m029876,I bet nobody will care about it.,dailydialog,chat,dd_train_3820,7
+m088011,Those cocksuckers. If it makes you feel better ipads are worthless garbage novelty items and you should feel bad for even wanting one,sms,ham,sms_1301,23
+m020750,much better than it did yesterday.,dailydialog,chat,dd_train_230,6
+m027765,I like the feeling then that school is almost over!,dailydialog,chat,dd_train_3471,10
+m088305,Pls confirm the time to collect the cheque.,sms,ham,sms_1596,8
+m088447,K go and sleep well. Take rest:-).,sms,ham,sms_1739,7
+m046305,"Mr. Chen, are you sure you're taking BA - 007 back to Tokyo?",dailydialog,chat,dd_train_6339,13
+m035872,I think it's time we started driving.,dailydialog,chat,dd_train_4833,7
+m007804,"Miss, the air-conditioner in my room doesn't work.",dailydialog,chat,dd_train_10274,8
+m029263,"No, we walked. Why, do you need us to carry some stuff home later?",dailydialog,chat,dd_train_3716,14
+m017248,Is your helmet comfortable?,dailydialog,chat,dd_train_1711,4
+m091539,I liked your new house,sms,ham,sms_4853,5
+m049568,I'm waiting for our President to lower the gas prices.,dailydialog,chat,dd_train_6812,10
+m008030,I can come fix the pipe sometime tomorrow.,dailydialog,chat,dd_train_10309,8
+m092203,"Total disappointment, when I texted you was the craziest shit got :(",sms,ham,sms_5529,12
+m089547,Your gonna be the death if me. I'm gonna leave a note that says its all robs fault. Avenge me.,sms,ham,sms_2856,20
+m090200,Hanging out with my brother and his family,sms,ham,sms_3520,8
+m011963,"Double-room, please. It's for an American couple.",dailydialog,chat,dd_train_10889,7
+m087988,Are you there in room.,sms,ham,sms_128,5
+m015655,Are you nuts? What would my friends think if they see me in a hired car?,dailydialog,chat,dd_train_1449,16
+m057844,What do you mean? I bought this computer just three years ago!,dailydialog,chat,dd_train_8028,12
+m091838,K..then come wenever u lik to come and also tel vikky to come by getting free time..:-),sms,ham,sms_5150,17
+m064336,"Repair service, how may I help you?",dailydialog,chat,dd_train_8964,7
+m001613,How should I contact them?,dailydialog,chat,dd_test_330,5
+m067144,"Really? This is a nice office, but it's quite small.",dailydialog,chat,dd_train_9387,10
+m028914,"Bill, you know that work is not the same as exercise as it is stressful but not relaxing. And skipping meals will not help you lose weight. In fact your body will only store fat if you miss meals.",dailydialog,chat,dd_train_3667,39
+m030564,Sounds like fun.,dailydialog,chat,dd_train_3941,3
+m035959,Oh you're so kind!,dailydialog,chat,dd_train_4850,4
+m010775,"Well, you should have kept an eye on it.",dailydialog,chat,dd_train_10710,9
+m033620,"Eh, so so.",dailydialog,chat,dd_train_446,3
+m090505,I miss you so much I'm so desparate I have recorded the message you left for me the other day and listen to it just to hear the sound of your voice. I love you,sms,ham,sms_3825,35
+m089790,This is all just creepy and crazy to me.,sms,ham,sms_3099,9
+m091438,U wan 2 haf lunch i'm in da canteen now.,sms,ham,sms_4756,10
+m023114,Let's just go over all of it to double-check.,dailydialog,chat,dd_train_2688,9
+m023519,"Why? Are you kidding me? A guy like that is hard to find. Few boys are so caring, so patient, and did I mention he is hottie?",dailydialog,chat,dd_train_2754,27
+m062204,Not yet. What happened?,dailydialog,chat,dd_train_8666,4
+m090628,"Until 545 lor... Ya, can go 4 dinner together...",sms,ham,sms_3945,9
+m029357,Mr. Black has been getting a little on the side.,dailydialog,chat,dd_train_3734,10
+m090619,You need to get up. Now.,sms,ham,sms_3936,6
+m066434,It's certainly a pretty dress. I can ring you up at the register over here.,dailydialog,chat,dd_train_9280,15
+m087786,"alright, I'll make sure the car is back tonight",sms,ham,sms_1071,9
+m025071,Is there anything as good as a hot fudge sundae?,dailydialog,chat,dd_train_3011,10
+m092316,MAKE SURE ALEX KNOWS HIS BIRTHDAY IS OVER IN FIFTEEN MINUTES AS FAR AS YOU'RE CONCERNED,sms,ham,sms_623,16
+m065907,"Sorry, darling, I forgot.",dailydialog,chat,dd_train_9202,4
+m076928,I have a reservation for a single with bath.,dailydialog,chat,dd_validation_931,9
+m007958,"Gosh, it's already 10. Stay here if you like.",dailydialog,chat,dd_train_10298,9
+m089803,Today is ACCEPT DAY..U Accept me as? Brother Sister Lover Dear1 Best1 Clos1 Lvblefrnd Jstfrnd Cutefrnd Lifpartnr Belovd Swtheart Bstfrnd No rply means enemy,sms,ham,sms_311,24
+m087784,"Aight, I'll hit you up when I get some cash",sms,ham,sms_107,10
+m088578,"Aight, I'll text you when I'm back",sms,ham,sms_1871,7
+m090345,Ha... U jus ate honey ar? So sweet...,sms,ham,sms_3666,8
+m036314,"Life is like a box of chocolates, you never know what you're gonna get.",dailydialog,chat,dd_train_490,14
+m087753,"naughty little thought: 'its better to flirt, flirt n flirt, rather than loving someone n gettin hurt, hurt n hurt...:-) Gud nyt",sms,ham,sms_1038,22
+m039957,She must be a good wife.,dailydialog,chat,dd_train_540,6
+m006701,"Oh, that will be great. Thank you so much. Please help me to double-check the name list. I have to make sure they are all correct.",dailydialog,chat,dd_train_10116,26
+m070760,"Oh, a cat? Come on.",dailydialog,chat,dd_train_9925,5
+m090580,No. Thank you. You've been wonderful,sms,ham,sms_3898,6
+m052757,"Hello, I'm looking for a shop that sells inexpensive cashmere sweaters.",dailydialog,chat,dd_train_7263,11
+m090145,"Haha figures, well I found the piece and priscilla's bowl",sms,ham,sms_3466,10
+m092662,Dont hesitate. You know this is the second time she has had weakness like that. So keep i notebook of what she eat and did the day before or if anything changed the day before so that we can be sure its nothing,sms,ham,sms_978,43
+m053495,"I see you have several good ideas. Now, I just have a few questions about your C. V. I notice that there is a five-year gap between your last job and now.",dailydialog,chat,dd_train_7374,32
+m088266,Good sleep is about rhythm. The person has to establish a rhythm that the body will learn and use. If you want to know more :-),sms,ham,sms_1557,26
+m017902,What are you worried about?,dailydialog,chat,dd_train_1816,5
+m068840,"Waiter, please make out the bill.",dailydialog,chat,dd_train_9630,6
+m090459,Well there's not a lot of things happening in Lindsay on New years *sighs* Some bars in Ptbo and the blue heron has something going,sms,ham,sms_378,25
+m090784,"Did I forget to tell you ? I want you , I need you, I crave you ... But most of all ... I love you my sweet Arabian steed ... Mmmmmm ... Yummy",sms,ham,sms_41,34
+m091978,Are u coming to the funeral home,sms,ham,sms_5298,7
+m092331,"What will we do in the shower, baby?",sms,ham,sms_639,8
+m062632,Do you have any job placement services at EDD?,dailydialog,chat,dd_train_8724,9
+m089616,Im done. Just studyn in library,sms,ham,sms_2927,6
+m089556,What I'm saying is if you haven't explicitly told nora I know someone I'm probably just not gonna bother,sms,ham,sms_2865,19
+m044811,"Well, I have to provide some of my information, right?",dailydialog,chat,dd_train_612,10
+m074822,I asked a few people who are already living in places near the university and they said it would cost about one hundred pounds a month.,dailydialog,chat,dd_validation_618,26
+m087894,"Yo, you around? Just got my car back",sms,ham,sms_1185,8
+m091665,Some of them told accenture is not confirm. Is it true.,sms,ham,sms_498,11
+m092538,Stop the story. I've told him i've returned it and he's saying i should not re order it.,sms,ham,sms_855,18
+m088333,"Ah, well that confuses things, doesn't it?",sms,ham,sms_1624,7
+m062603,And what did you decide?,dailydialog,chat,dd_train_8719,5
+m065025,"Yes, souvenirs that I can take home and add to my collection.",dailydialog,chat,dd_train_9070,12
+m090945,Pls dont forget to study,sms,ham,sms_4262,5
+m088130,Do you work all this week ?,sms,ham,sms_1422,7
+m092458,"I'm nt goin, got somethin on, unless they meetin 4 dinner lor... Haha, i wonder who will go tis time...",sms,ham,sms_767,20
+m023824,"Besides the growth of these matchmaker sites, do you have any stats on success rates? Are people out there finding true and lasting love through the Internet",dailydialog,chat,dd_train_2811,27
+m027848,"Oh, yes. I should be there some time next spring.",dailydialog,chat,dd_train_3481,10
+m090010,Eh sorry leh... I din c ur msg. Not sad already lar. Me watching tv now. U still in office?,sms,ham,sms_3321,20
+m033140,"I know, I know. I am really trying, but I don't have the willpower to just quit. I can't fight with the urge to reach for my pack of smokes in the morning with coffee or after lunch! Please understand?",dailydialog,chat,dd_train_4375,40
+m019179,"In that case, we can choose the Youth Hotel. It's a good choice, clean and economic.",dailydialog,chat,dd_train_2027,16
+m089476,"Just arrived, see you in a couple days &lt;3",sms,ham,sms_2784,9
+m052569,"Apples and pears, one kilo for each af them, please.",dailydialog,chat,dd_train_7239,10
+m092386,"Aight, you close by or still down around alex's place?",sms,ham,sms_697,10
+m065544,"Could you work for us in another state, if need be?",dailydialog,chat,dd_train_9142,11
+m088314,Have you heard about that job? I'm going to that wildlife talk again tonight if u want2come. Its that2worzels and a wizzle or whatever it is?!,sms,ham,sms_1604,26
+m091624,What class of &lt;#&gt; reunion?,sms,ham,sms_494,5
+m076838,Yeah! I just started my training today and I'm not really sure where to begin.,dailydialog,chat,dd_validation_92,15
+m092127,This girl does not stay in bed. This girl doesn't need recovery time. Id rather pass out while having fun then be cooped up in bed,sms,ham,sms_545,26
+m004205,"A good rest is all you need, and drink more water. I'll write you a prescription.",dailydialog,chat,dd_test_7,16
+m091994,Here got ur favorite oyster... N got my favorite sashimi... Ok lar i dun say already... Wait ur stomach start rumbling...,sms,ham,sms_5314,21
+m088172,Kinda. First one gets in at twelve! Aah. Speak tomo,sms,ham,sms_1462,10
+m091267,I wanted to wish you a Happy New Year and I wanted to talk to you about some legal advice to do with when Gary and I split but in person. I'll make a trip to Ptbo for that. I hope everything is good with you babe and I love ya :),sms,ham,sms_4589,52
+m091008,That seems unnecessarily hostile,sms,ham,sms_4327,4
+m092654,"It wont b until 2.15 as trying 2 sort house out, is that ok?",sms,ham,sms_970,14
+m088220,"Hey sweet, I was wondering when you had a moment if you might come to me ? I want to send a file to someone but it won't go over yahoo for them because their connection sucks, remember when you set up that page for me to go to and download the format disc ? Could you tell me how to do that ? Or do you know some other way to download big files ? Because they can download stuff directly from the internet. Any help would be great, my prey ... *teasing kiss*",sms,ham,sms_1513,95
+m089851,Are you up for the challenge? I know i am :),sms,ham,sms_3160,11
+m091004,Sorry . I will be able to get to you. See you in the morning.,sms,ham,sms_4323,15
+m091649,I want to see your pretty pussy...,sms,ham,sms_4964,7
+m089074,Where are you?when wil you reach here?,sms,ham,sms_238,7
+m089386,There r many model..sony ericson also der.. &lt;#&gt; ..it luks good bt i forgot modl no,sms,ham,sms_2687,16
+m089478,Yeah get the unlimited,sms,ham,sms_2786,4
+m092623,K:)k.are you in college?,sms,ham,sms_938,4
+m048438,What is this test for?,dailydialog,chat,dd_train_6645,5
+m089320,Lol! Nah wasn't too bad thanks. Its good to b home but its been quite a reality check. Hows ur day been? Did u do anything with website?,sms,ham,sms_2622,28
+m025777,Is he an easy grader?,dailydialog,chat,dd_train_3132,5
+m092176,Now get step 2 outta the way. Congrats again.,sms,ham,sms_5501,9
+m042311,what were you doing when it crashed?,dailydialog,chat,dd_train_5747,7
+m004946,Don't you agree that all the thieves should be punished by cutting off their fingers?,dailydialog,chat,dd_test_824,15
+m088629,No current and food here. I am alone also,sms,ham,sms_1922,9
+m089875,Good morning pookie pie! Lol hope I didn't wake u up,sms,ham,sms_3185,11
+m088090,Please reserve ticket on saturday eve from chennai to thirunelvali and again from tirunelvali to chennai on sunday eve...i already see in net..no ticket available..i want to book ticket through tackle ..,sms,ham,sms_1384,32
+m089137,"Although i told u dat i'm into baig face watches now but i really like e watch u gave cos it's fr u. Thanx 4 everything dat u've done today, i'm touched...",sms,ham,sms_244,32
+m089225,"Mmmmm ... I loved waking to your words this morning ! I miss you too, my Love. I hope your day goes well and you are happy. I wait for us to be together again",sms,ham,sms_2528,35
+m061422,"Well, there is air-conditioning. Did you see that window air conditioner there? The problem is that the window unit isn't powerful enough.",dailydialog,chat,dd_train_8558,22
+m091322,"Sorry, I'll call later ok bye",sms,ham,sms_464,6
+m031517,"Hi, Mary! You're here already. Where's Harry?",dailydialog,chat,dd_train_410,7
+m075355,"Well, if it's not a problem. Then here you go.",dailydialog,chat,dd_validation_703,10
+m010216,"I'm afraid so, yes. There is always some risk on the buyer's part.",dailydialog,chat,dd_train_10630,13
+m088613,ELLO BABE U OK?,sms,ham,sms_1908,4
+m030355,Wouldn't you like some more chicken?,dailydialog,chat,dd_train_3901,6
+m088017,I jokin oni lar.. Ü busy then i wun disturb ü.,sms,ham,sms_1309,11
+m088100,"Thk shld b can... Ya, i wana go 4 lessons... Haha, can go for one whole stretch...",sms,ham,sms_1393,17
+m032252,"Oh, not too bad, but I've got to stay in bed.",dailydialog,chat,dd_train_4220,11
+m028337,"Yes, but do you have a prescription with you?",dailydialog,chat,dd_train_3562,9
+m088326,"K, makes sense, btw carlos is being difficult so you guys are gonna smoke while I go pick up the second batch and get gas",sms,ham,sms_1617,25
+m092420,Dunno y u ask me.,sms,ham,sms_730,5
+m087893,Am i that much bad to avoid like this?,sms,ham,sms_1184,9
+m043019,Does this suit come in other color?,dailydialog,chat,dd_train_5846,7
+m089590,"Dear,shall mail tonite.busy in the street,shall update you tonite.things are looking ok.varunnathu edukkukayee raksha ollu.but a good one in real sense.",sms,ham,sms_290,21
+m090369,You still coming tonight?,sms,ham,sms_3690,4
+m015225,We went to Europe.,dailydialog,chat,dd_train_1378,4
+m016140,You're pulling my leg! She must be thirty years younger than Leo. Talk about robbing the cradle!,dailydialog,chat,dd_train_1538,17
+m090700,Eek that's a lot of time especially since American Pie is like 8 minutes long. I can't stop singing it.,sms,ham,sms_4018,20
+m089384,Yupz... I've oredi booked slots 4 my weekends liao...,sms,ham,sms_2685,9
+m089866,Havent still waitin as usual... Ü come back sch oredi?,sms,ham,sms_3177,10
+m037738,"She does, doesn't she! I read she's twenty-nine, but she must be at least forty.",dailydialog,chat,dd_train_5095,15
+m070585,"It's a shame. Will this afternoon be all right? But I can only spare you an hour and a half today, from four o'clock.",dailydialog,chat,dd_train_9900,24
+m087967,Am also doing in cbe only. But have to pay.,sms,ham,sms_1258,10
+m088790,Dude how do you like the buff wind.,sms,ham,sms_2087,8
+m091294,Wat time ü finish?,sms,ham,sms_4612,4
+m087880,"Yeah, we can probably swing by once my roommate finishes up with his girl",sms,ham,sms_1171,14
+m070216,"So far I haven't met any particular kind. However, I may rule out those who prefer chatting to working.",dailydialog,chat,dd_train_9842,19
+m016463,"So, what programs do you have on your laptop?",dailydialog,chat,dd_train_1591,9
+m028458,what kind of course are you looking for?,dailydialog,chat,dd_train_3585,8
+m028524,I have no idea. Tell me.,dailydialog,chat,dd_train_3597,6
+m016560,"Yes, it's Mel Gibson.",dailydialog,chat,dd_train_1605,4
+m092217,Yeah it's jus rite...,sms,ham,sms_5543,4
+m009057,What's the gate number?,dailydialog,chat,dd_train_10467,4
+m066843,Of course you can if you like it.,dailydialog,chat,dd_train_934,8
+m090033,Oh great. I.ll disturb him more so that we can talk.,sms,ham,sms_3345,11
+m089187,K ill drink.pa then what doing. I need srs model pls send it to my mail id pa.,sms,ham,sms_2488,18
+m016020,"Hey, what's up?",dailydialog,chat,dd_train_1515,3
+m089220,Misplaced your number and was sending texts to your old number. Wondering why i've not heard from you this year. All the best in your mcat. Got this number from my atlanta friends,sms,ham,sms_2521,33
+m090513,Let's pool our money together and buy a bunch of lotto tickets. If we win I get &lt;#&gt; % u get &lt;#&gt; %. Deal?,sms,ham,sms_3832,24
+m022608,Yes. It says the hike was a result of purchase rush in the fourth quarter on expectations of tightening politics.,dailydialog,chat,dd_train_261,20
+m006474,"Mix a little soya sauce, vinegar and sliced ginger on this plate and dip the meat in it before eating.",dailydialog,chat,dd_train_10084,20
+m091402,"Yup. Anything lor, if u dun wan it's ok...",sms,ham,sms_4722,9
+m089360,Do you know when dad will be back?,sms,ham,sms_2662,8
+m015720,I hope it stays like this.,dailydialog,chat,dd_train_1460,6
+m088470,"Got ur mail Dileep.thank you so muchand look forward to lots of support...very less contacts here,remember one venugopal you mentioned.tomorrow if not late,i shall try to come up till there.goodnight dear.",sms,ham,sms_1762,31
+m091005,Aight well keep me informed,sms,ham,sms_4324,5
+m090512,I agree. So i can stop thinkin about ipad. Can you please ask macho the same question.,sms,ham,sms_3831,17
+m091675,"Kate jackson rec center before 7ish, right?",sms,ham,sms_499,7
+m012665,"Could you come and help me mend the computer, Neel?",dailydialog,chat,dd_train_10985,10
+m092540,Going to take your babe out ?,sms,ham,sms_857,7
+m088883,Oh god. I'm gonna Google nearby cliffs now.,sms,ham,sms_2188,8
+m091815,Cuz ibored. And don wanna study,sms,ham,sms_5129,6
+m091406,"There'll be a minor shindig at my place later tonight, you interested?",sms,ham,sms_4726,12
+m090428,Ü neva tell me how i noe... I'm not at home in da aft wat...,sms,ham,sms_3748,15
+m088791,"""alright babe, justthought id sayhey! how u doin?nearly the endof me wk offdam nevamind!We will have 2Hook up sn if uwant m8? loveJen x.""",sms,ham,sms_2088,24
+m052219,You're so thoughtful!,dailydialog,chat,dd_train_7192,3
+m067846,So how did you like the restaurant?,dailydialog,chat,dd_train_9492,7
+m029845,"First, you need to have the list of books for your class. Do you have that?",dailydialog,chat,dd_train_3817,16
+m088037,First answer my question.,sms,ham,sms_133,4
+m090213,Prepare to be pounded every night...,sms,ham,sms_3532,6
+m089525,Thanx 4 sending me home...,sms,ham,sms_2832,5
+m063566,We'd like you to execute the first order by the 31 st.,dailydialog,chat,dd_train_8859,12
+m091182,Wot is u up 2 then bitch?,sms,ham,sms_4503,7
+m061491,"Ok, I'll see you later.",dailydialog,chat,dd_train_8567,5
+m002123,how many more games are left this season?,dailydialog,chat,dd_test_395,8
+m089419,I'm working technical support :)voice process.,sms,ham,sms_2722,6
+m030303,I'm quite sure. I've always loved working with children.,dailydialog,chat,dd_train_3892,9
+m089167,I asked you to call him now ok,sms,ham,sms_247,8
+m051580,How do you feel about this restaurant?,dailydialog,chat,dd_train_7100,7
+m091932,"K I'm leaving soon, be there a little after 9",sms,ham,sms_5251,10
+m088912,"Goodmorning, today i am late for 2hrs. Because of back pain.",sms,ham,sms_2214,11
+m051079,"Could you show me your ID, Please?",dailydialog,chat,dd_train_7030,7
+m041821,I really like how that sounds.,dailydialog,chat,dd_train_5677,6
+m019820,I want to say goodbye. I'm leaving for America tomorrow.,dailydialog,chat,dd_train_215,10
+m091543,yes baby! I need to stretch open your pussy!,sms,ham,sms_4857,9
+m088441,Doing project w frens lor.,sms,ham,sms_1731,5
+m022147,Is the entrance charge expensive?,dailydialog,chat,dd_train_2533,5
+m092186,Lol they were mad at first but then they woke up and gave in.,sms,ham,sms_5511,14
+m015905,I'Ve brought a tape with lots of children's songs on it.,dailydialog,chat,dd_train_1493,11
+m028018,"Well. Since you'd like an honest answer, I will tell you the truth.",dailydialog,chat,dd_train_3513,13
+m020054,Cool! Each contact comes in its own saline solution?,dailydialog,chat,dd_train_2193,9
+m091849,I will come with karnan car. Please wait till 6pm will directly goto doctor.,sms,ham,sms_5160,14
+m039311,But you didn't tell me in the interview.,dailydialog,chat,dd_train_5309,8
+m017485,But you look depressed.,dailydialog,chat,dd_train_1748,4
+m035499,Chicken soup again?,dailydialog,chat,dd_train_4776,3
+m073295,"Let me see. I quoted your delivery in three months, didn't I?",dailydialog,chat,dd_validation_390,12
+m046295,I hope you voted for him.,dailydialog,chat,dd_train_6338,6
+m092429,U can call me now...,sms,ham,sms_74,5
+m090760,"God picked up a flower and dippeditinaDEW, lovingly touched itwhichturnedinto u, and the he gifted tomeandsaid,THIS FRIEND IS 4U",sms,ham,sms_4076,19
+m040211,"Yes, you're on time. Are you often late?",dailydialog,chat,dd_train_5442,8
+m090048,Can... I'm free...,sms,ham,sms_3364,3
+m060177,But I prefer burnt bread.,dailydialog,chat,dd_train_8373,5
+m039174,"For the Savings Deposit you could actually get more. You see, in time deposit, the interest rate is 1.58% after the 20% interest tax. So, technically you could get more than a third more.",dailydialog,chat,dd_train_5290,34
+m066803,"Oh, anything up to 3 or 4 months for surface mail. It depends on the sailing of the ships. Airmail would only take 1 to 2 weeks.",dailydialog,chat,dd_train_9330,27
+m060470,I haven't received my credit card bill yet.,dailydialog,chat,dd_train_8413,8
+m088094,Hope ur head doesn't hurt 2 much ! Am ploughing my way through a pile of ironing ! Staying in with a chinky tonight come round if you like.,sms,ham,sms_1388,29
+m090355,Whos this am in class:-),sms,ham,sms_3676,5
+m033762,Serious? Only the proof of my address.,dailydialog,chat,dd_train_4479,7
+m092337,"Watching cartoon, listening music &amp; at eve had to go temple &amp; church.. What about u?",sms,ham,sms_646,16
+m042830,The museum doesn't open today.,dailydialog,chat,dd_train_5816,5
+m089941,Come to medical college at 7pm ......forward it da,sms,ham,sms_3253,9
+m028891,You're right. Life isn't always like the movies.,dailydialog,chat,dd_train_3660,8
+m066380,It is. Our customers really like it. Do you have any other questions about your new accounts?,dailydialog,chat,dd_train_9270,17
+m007852,Your lease isn't up yet.,dailydialog,chat,dd_train_10281,5
+m052310,The first bus you need to get on is the 268.,dailydialog,chat,dd_train_7206,11
+m089433,Really? I crashed out cuddled on my sofa.,sms,ham,sms_2737,8
+m057356,Just a sec I'm just gonna vacuum this rug real fast.,dailydialog,chat,dd_train_7961,11
+m087960,Ü predict wat time ü'll finish buying?,sms,ham,sms_125,7
+m092117,"""What are youdoing later? Sar xxx""",sms,ham,sms_5440,6
+m061474,"I am a student and want to live in Haitian, so that I can live close to my school. I like to play soccer and I like a quiet apartment so I can study.",dailydialog,chat,dd_train_8563,34
+m069994,I propose a toast to your pleasant tour in China.,dailydialog,chat,dd_train_9812,10
+m067308,It is a bit lower than I expected. But I can accept that. What are the working hours?,dailydialog,chat,dd_train_9412,18
+m091196,"Men always needs a beautiful, intelligent, caring, loving, adjustable, cooperative wife. But the law allows only one wife....",sms,ham,sms_4518,18
+m017653,"Yeah, sounds like fun. I can wear my new pink bikini.",dailydialog,chat,dd_train_1776,11
+m067908,OK. May I see your ID card? ( B passed his ID card. ) Please wait for a moment. Let me go and check the account. ( A few minutes later. ) We have locked your card. You can come here to renew the account and get a new card a week later. Your money will not be lost.,dailydialog,chat,dd_train_9500,59
+m091901,3 pa but not selected.,sms,ham,sms_5215,5
+m090989,At home watching tv lor.,sms,ham,sms_431,5
+m063622,Be careful of yourself.,dailydialog,chat,dd_train_8867,4
+m089268,Hey. For me there is no leave on friday. Wait i will ask my superior and tell you..,sms,ham,sms_2569,18
+m054686,"Are you serious? You studied mathematics at college for four years, and now you have a job working with your hands!",dailydialog,chat,dd_train_7551,21
+m039792,"Hello, Mr Kowalski?",dailydialog,chat,dd_train_5374,3
+m033455,I wonder how long this weather can last.,dailydialog,chat,dd_train_4432,8
+m089978,My tuition is at 330. Hm we go for the 1120 to 1205 one? Do you mind?,sms,ham,sms_3291,17
+m051995,These are from Mexico.,dailydialog,chat,dd_train_7165,4
+m017071,Yeah. There's nobody in sight.,dailydialog,chat,dd_train_1683,5
+m088575,Today my system sh get ready.all is well and i am also in the deep well,sms,ham,sms_1869,16
+m050355,"Yes, assuming there's been no damage to the apartment. Before you move in, you can make a list of any marks, scratches, and so forth that are already there.",dailydialog,chat,dd_train_6929,29
+m044629,And how well can you speak them?,dailydialog,chat,dd_train_609,7
+m090578,Yes. Last practice,sms,ham,sms_3896,3
+m091110,Oic... I saw him too but i tot he din c me... I found a group liao...,sms,ham,sms_443,17
+m091019,Yes when is the appt again?,sms,ham,sms_4339,6
+m025038,I'm sorry. Has it been bothering you?,dailydialog,chat,dd_train_3007,7
+m009633,"I am going to add a second drug for now, Lisinopril, which is an ACE inhibitor.",dailydialog,chat,dd_train_10546,16
+m055502,"Well, if I were you, I'd go to see the doctor. That might help. And you'd better stay in bed today instead of going to work.",dailydialog,chat,dd_train_7675,26
+m062316,so did i. I ran the ideas by a few people before the meeting and their ideas seemed to have the supports of some people.,dailydialog,chat,dd_train_8682,25
+m087778,Ok. Not sure what time tho as not sure if can get to library before class. Will try. See you at some point! Have good eve.,sms,ham,sms_1063,26
+m092381,"Sorry to trouble u again. Can buy 4d for my dad again? 1405, 1680, 1843. All 2 big 1 small, sat n sun. Thanx.",sms,ham,sms_692,24
+m090684,K...k...when will you give treat?,sms,ham,sms_4000,5
+m060525,Just myself. What is the rate?,dailydialog,chat,dd_train_8418,6
+m090266,If you were/are free i can give. Otherwise nalla adi entey nattil kittum,sms,ham,sms_3589,13
+m068119,Sure. I've even e-mailed some people who had bought from the person who sold this bag.,dailydialog,chat,dd_train_9531,16
+m022258,He won the first place!,dailydialog,chat,dd_train_2551,5
+m087944,Lol ok. I'll snatch her purse too.,sms,ham,sms_1234,7
+m088417,Was doing my test earlier. I appreciate you. Will call you tomorrow.,sms,ham,sms_1708,12
+m090641,Where is that one day training:-),sms,ham,sms_3958,6
+m010973,"Yes. If people can not communicate with each other easily, they can not understand each other's way of thinking.",dailydialog,chat,dd_train_10739,19
+m013798,wait! You can't do so many things at the same time. What exactly do you want?,dailydialog,chat,dd_train_1148,16
+m091293,Just glad to be talking to you.,sms,ham,sms_4611,7
+m016859,"Alright. Buy it then. I won't buy anything. Well, maybe I'll buy some Cognac.",dailydialog,chat,dd_train_1646,14
+m091423,"I keep seeing weird shit and bein all ""woah"" then realising it's actually reasonable and I'm all ""oh""",sms,ham,sms_4741,18
+m089991,Stop calling everyone saying I might have cancer. My throat hurts to talk. I can't be answering everyones calls. If I get one more call I'm not babysitting on Monday,sms,ham,sms_3303,30
+m088006,"K so am I, how much for an 8th? Fifty?",sms,ham,sms_1298,10
+m001566,Is this a duty-free shop?,dailydialog,chat,dd_test_325,5
+m092069,"All done, all handed in. Don't know if mega shop in asda counts as celebration but thats what i'm doing!",sms,ham,sms_5395,20
+m003461,Wonderful! How much is the ticket?,dailydialog,chat,dd_test_59,6
+m091778,What type of stuff do you sing?,sms,ham,sms_5091,7
+m090689,", ow u dey.i paid 60,400thousad.i told u would call .",sms,ham,sms_4006,11
+m089036,Cheers for the message Zogtorius. Ive been staring at my phone for an age deciding whether to text or not.,sms,ham,sms_2340,20
+m088850,Hi kindly give us back our documents which we submitted for loan from STAPATI,sms,ham,sms_2153,14
+m035053,Let's look at the newspaper.,dailydialog,chat,dd_train_470,5
+m018344,I know he has brought great trouble to you. A million thanks.,dailydialog,chat,dd_train_1902,12
+m002101,No time to worry. We have to dispose of this evidence.,dailydialog,chat,dd_test_390,11
+m044284,Are you tired after class?,dailydialog,chat,dd_train_6033,5
+m014604,Don't worry yourself too much.,dailydialog,chat,dd_train_1271,5
+m091152,Wa... U so efficient... Gee... Thanx...,sms,ham,sms_4472,6
+m089506,Mm so you asked me not to call radio,sms,ham,sms_2811,9
+m042457,"Oh, my god! We get off at the wrong stop. I'm so sorry, honey.",dailydialog,chat,dd_train_5769,14
+m051970,What was your call about?,dailydialog,chat,dd_train_7161,5
+m014169,"so, how's your course going? Do you like it?",dailydialog,chat,dd_train_1204,9
+m020988,Today is the old couple's golden wedding.,dailydialog,chat,dd_train_2337,7
+m092672,I'm in office now . I will call you &lt;#&gt; min:),sms,ham,sms_987,11
+m039064,"With a Type B Account, it cannot be directly involved in any transaction and it cannot be applied to any external withdrawal service.",dailydialog,chat,dd_train_5274,23
+m012432,"Yes, we can pack the goods according to your instructions.",dailydialog,chat,dd_train_10951,10
+m090500,"Yeah sure, give me a couple minutes to track down my wallet",sms,ham,sms_382,12
+m092490,K I'll be there before 4.,sms,ham,sms_805,6
+m046086,That's right. Now try on this one. It's size 41.,dailydialog,chat,dd_train_6309,10
+m043627,I'll have steak.,dailydialog,chat,dd_train_5936,3
+m061807,So you can prove you are a man.,dailydialog,chat,dd_train_8608,8
+m028351,"I'm a student, and I have a part-time job, too.",dailydialog,chat,dd_train_3564,10
+m045781,"Yes, I want to restate one more time the importance of reinventing our company's image to appeal to different customer bases. I want to end with a true story that has to do exactly with what we've been talking about today...",dailydialog,chat,dd_train_6266,41
+m092243,Having lunch:)you are not in online?why?,sms,ham,sms_557,6
+m088570,I'll let you know when it kicks in,sms,ham,sms_1864,8
+m024982,I'm most grateful.,dailydialog,chat,dd_train_2996,3
+m088820,I hope you know I'm still mad at you.,sms,ham,sms_2120,9
+m089424,No i am not having not any movies in my laptop,sms,ham,sms_2727,11
+m090050,I am waiting for your call sir.,sms,ham,sms_3367,7
+m038827,"Certainly, what time will you come back?",dailydialog,chat,dd_train_5240,7
+m087755,"wow. You're right! I didn't mean to do that. I guess once i gave up on boston men and changed my search location to nyc, something changed. Cuz on my signin page it still says boston.",sms,ham,sms_104,36
+m088707,S....s...india going to draw the series after many years in south african soil..,sms,ham,sms_2004,13
+m089131,"Indians r poor but India is not a poor country. Says one of the swiss bank directors. He says that "" &lt;#&gt; lac crore"" of Indian money is deposited in swiss banks which can be used for 'taxless' budget for &lt;#&gt; yrs. Can give &lt;#&gt; crore jobs to all Indians. From any village to Delhi 4 lane roads. Forever free power suply to more than &lt;#&gt; social projects. Every citizen can get monthly &lt;#&gt; /- for &lt;#&gt; yrs. No need of World Bank &amp; IMF loan. Think how our money is blocked by rich politicians. We have full rights against corrupt politicians. Itna forward karo ki pura INDIA padhe.g.m.""",sms,ham,sms_2434,109
+m020874,that'd be great. what time should I meet you there?,dailydialog,chat,dd_train_2318,10
+m061466,I know. I intend to go to the store today.,dailydialog,chat,dd_train_8562,10
+m072451,I haven't heard anything.,dailydialog,chat,dd_validation_265,4
+m051809,"I just checked in, and there's a problem with my room.",dailydialog,chat,dd_train_7138,11
+m091018,on a Tuesday night r u 4 real,sms,ham,sms_4338,8
+m088745,Ü dun wan to watch infernal affair?,sms,ham,sms_2042,7
+m036608,"Oh! It means that I'm going to take only a few clothes, so I didn't have to carry a heavy suitcase.",dailydialog,chat,dd_train_4939,21
+m088888,Thankyou so much for the call. I appreciate your care.,sms,ham,sms_2192,10
+m014915,"Okay, let's make a toast.",dailydialog,chat,dd_train_1324,5
+m065190,I see. What are the options? I suppose airmail is faster and more expensive than surface mail.,dailydialog,chat,dd_train_9094,17
+m061787,What's the difference between the two?,dailydialog,chat,dd_train_8606,6
+m054635,How long is the bus ride?,dailydialog,chat,dd_train_7544,6
+m051212,But it's also a sort of exercise and it's good to your health.,dailydialog,chat,dd_train_705,13
+m088211,Ill be there on &lt;#&gt; ok.,sms,ham,sms_1504,6
+m029553,Certainly! I suppose you dance often.,dailydialog,chat,dd_train_3771,6
+m062349,How much is this shirt?,dailydialog,chat,dd_train_8686,5
+m029634,Anything you'd rather not have?,dailydialog,chat,dd_train_3786,5
+m092339,No prob. I will send to your email.,sms,ham,sms_649,8
+m091945,Did you see that film:),sms,ham,sms_5264,5
+m088546,Yeah. I got a list with only u and Joanna if I'm feeling really anti social,sms,ham,sms_1841,16
+m091382,I liked the new mobile,sms,ham,sms_4702,5
+m088814,"Yeah, don't go to bed, I'll be back before midnight",sms,ham,sms_2114,10
+m088824,"Sorry im getting up now, feel really bad- totally rejected that kinda me thing.",sms,ham,sms_2126,14
+m087781,No my mum went 2 dentist.,sms,ham,sms_1066,6
+m047176,Can I have it delivered the day after tomorrow?,dailydialog,chat,dd_train_6470,9
+m070146,I'm never coming back.,dailydialog,chat,dd_train_9835,4
+m092018,My birthday is on feb &lt;#&gt; da. .,sms,ham,sms_5339,8
+m089096,Hi! This is Roger from CL. How are you?,sms,ham,sms_2401,9
+m027486,We have a live show of a football match this Friday night.,dailydialog,chat,dd_train_3425,12
+m048624,Are you ready to order? May I suggest a veal?,dailydialog,chat,dd_train_6674,10
+m021599,Because it is convenient and good for environmental protection.,dailydialog,chat,dd_train_2441,9
+m029097,I am frigid I can't be there on time.,dailydialog,chat,dd_train_3692,9
+m074266,How things have changed now!,dailydialog,chat,dd_validation_529,5
+m091087,"Awesome, plan to get here any time after like &lt;#&gt; , I'll text you details in a wee bit",sms,ham,sms_4408,19
+m052197,"Yes, go down the fifth street. You won't miss it.",dailydialog,chat,dd_train_7190,10
+m016751,Usually it's at least five days and four nights.,dailydialog,chat,dd_train_163,9
+m018095,Were your parents upset that they weren't there to see you get married?,dailydialog,chat,dd_train_1854,13
+m088013,"FRAN I DECIDED 2 GO N E WAY IM COMPLETELY BROKE AN KNACKERED I GOT UP BOUT 3 C U 2MRW LOVE JANX P.S THIS IS MY DADS FONE, -NO CREDIT",sms,ham,sms_1303,31
+m087954,No shoot me. I'm in the docs waiting room. :/,sms,ham,sms_1244,10
+m074678,"Thank you for waiting. It takes another ten to fifteen minutes, I'm afraid.",dailydialog,chat,dd_validation_593,13
+m092533,"I call you later, don't have network. If urgnt, sms me.",sms,ham,sms_85,11
+m090709,&lt;#&gt; in mca. But not conform.,sms,ham,sms_4026,6
+m090093,Only once then after ill obey all yours.,sms,ham,sms_3412,8
+m089589,Ahhh. Work. I vaguely remember that! What does it feel like? Lol,sms,ham,sms_29,12
+m092422,No he didn't. Spring is coming early yay!,sms,ham,sms_732,8
+m090392,Wat u doing there?,sms,ham,sms_3713,4
+m047990,"If you sort out all of the paperwork today, you could have your loan by the end of the week.",dailydialog,chat,dd_train_6580,20
+m002370,"Of course! Everything at Helen's is overpriced, and they sell things that you can find at almost every other clothing store! Why didn't you shop around?",dailydialog,chat,dd_test_426,26
+m089314,"Sir, hope your day is going smoothly. i really hoped i wont have to bother you about this. I have some bills that i can't settle this month. I am out of all extra cash. I know this is a challenging time for you also but i have to let you know.",sms,ham,sms_2615,52
+m012308,"No, I thought it too dull. Also I didn't think it was challenging enough.",dailydialog,chat,dd_train_10937,14
+m089663,"I'll text carlos and let you know, hang on",sms,ham,sms_2975,9
+m088971,Cold. Dont be sad dear,sms,ham,sms_2274,5
+m022141,Didn't you notice the roses everywhere?,dailydialog,chat,dd_train_2532,6
+m071185,"Yeah. He makes a work put plan depending on the areas I want to work on, or the muscles I want to build. Like for example in order to get better muscle tone in my abs, pecs and biceps, he makes me work out with free weights. Then for my quads, calves and hamstrings, I do leg lifts or squats.",dailydialog,chat,dd_train_9982,60
+m015928,Literature and economy.,dailydialog,chat,dd_train_1499,3
+m089786,Have you emigrated or something? Ok maybe 5.30 was a bit hopeful...,sms,ham,sms_3095,12
+m045304,Are you going to the party on Saturday?,dailydialog,chat,dd_train_62,8
+m090263,I sent your maga that money yesterday oh.,sms,ham,sms_3584,8
+m062328,Great. Would you like coffee or tea with that?,dailydialog,chat,dd_train_8683,9
+m090677,R u in this continent?,sms,ham,sms_3996,5
+m069812,When can I move into my new house?,dailydialog,chat,dd_train_9785,8
+m091448,if you text on your way to cup stop that should work. And that should be BUS,sms,ham,sms_4766,17
+m090996,Captain is in our room:),sms,ham,sms_4316,5
+m015365,Where did you go there.,dailydialog,chat,dd_train_1404,5
+m017474,"Hey, young man, you are so deep today.",dailydialog,chat,dd_train_1745,8
+m092594,WHITE FUDGE OREOS ARE IN STORES,sms,ham,sms_909,6
+m088712,"I can't keep going through this. It was never my intention to run you out, but if you choose to do that rather than keep the room clean so *I* don't have to say no to visitors, then maybe that's the best choice. Yes, I wanted you to be embarassed, so maybe you'd feel for once how I feel when i have a friend who wants to drop buy and i have to say no, as happened this morning. I've tried everything. I don't know what else to do.",sms,ham,sms_2010,89
+m091078,But i have to. I like to have love and arrange.,sms,ham,sms_440,11
+m041453,"Okay, I'll do that, but my crown was just put on last year. Will my dental insurance cover the work?",dailydialog,chat,dd_train_5625,20
+m009911,How do I know if it's ripe?,dailydialog,chat,dd_train_10589,7
+m090886,Are you happy baby ? Are you alright ? Did you take that job ? I hope your fine. I send you a kiss to make you smile from across the sea ... *kiss* *kiss*,sms,ham,sms_4203,35
+m092000,"Good morning, my Love ... I go to sleep now and wish you a great day full of feeling better and opportunity ... You are my last thought babe, I LOVE YOU *kiss*",sms,ham,sms_5320,33
+m021397,That's a long time! Was the weather OK?,dailydialog,chat,dd_train_2407,8
+m070067,Oh! What bad luck! How can I get to the Theater?,dailydialog,chat,dd_train_9822,11
+m088943,No management puzzeles.,sms,ham,sms_2245,3
+m092454,"We are at grandmas. Oh dear, u still ill? I felt Shit this morning but i think i am just hungover! Another night then. We leave on sat.",sms,ham,sms_762,28
+m092177,Love has one law; Make happy the person you love. In the same way friendship has one law; Never make ur friend feel alone until you are alive.... Gud night,sms,ham,sms_5502,30
+m089139,"Great. I'm in church now, will holla when i get out",sms,ham,sms_2441,11
+m091760,As in different styles?,sms,ham,sms_5072,4
+m066445,"Sure... first you're going to have to buy a ticket to ride on the subway. The Wudaokou station is on the lightrail, so you'll have to transfer. Be sure you buy a combination ticket for the regular subway and the lightrail. It should cost you 5 yuan.",dailydialog,chat,dd_train_9281,47
+m091651,"A few people are at the game, I'm at the mall with iouri and kaila",sms,ham,sms_4966,15
+m070108,Is it? I have no idea if I'm so late. I must be off now.,dailydialog,chat,dd_train_983,15
+m091966,Sent me ur email id soon,sms,ham,sms_5286,6
+m091141,This is wishing you a great day. Moji told me about your offer and as always i was speechless. You offer so easily to go to great lengths on my behalf and its stunning. My exam is next friday. After that i will keep in touch more. Sorry.,sms,ham,sms_4461,48
+m091042,"Don't Think About ""What u Have Got"" Think About ""How to Use It That You Have Got"" gooD ni8",sms,ham,sms_4362,19
+m047854,Are you referring to KC getting her head stuck in the pant leg?,dailydialog,chat,dd_train_6561,13
+m072092,I doubt that.,dailydialog,chat,dd_validation_210,3
+m044959,"Mmm, smells good. Sure better than my instant. But please don't tell me this is another coffee-themed pitch. I thought I told you...",dailydialog,chat,dd_train_6146,23
+m024012,What's on the test?,dailydialog,chat,dd_train_2842,4
+m091145,"""CHEERS FOR CALLIN BABE.SOZI CULDNT TALKBUT I WANNATELL U DETAILS LATER WENWECAN CHAT PROPERLY X""",sms,ham,sms_4466,15
+m022062,Congratulations. That's great!,dailydialog,chat,dd_train_2520,3
+m030043,Ii is distinguished for the strength of law and foreign languages studies..,dailydialog,chat,dd_train_3846,12
+m044019,What time would you like your wake-up call?,dailydialog,chat,dd_train_5994,8
+m020199,"OK, can I bring a date with me?",dailydialog,chat,dd_train_2217,8
+m049527,I see. Is this yours?,dailydialog,chat,dd_train_6805,5
+m057748,"I realize that, and I can do all that when I wake up in five minutes.",dailydialog,chat,dd_train_8013,16
+m036610,Tell me then.,dailydialog,chat,dd_train_494,3
+m060986,"I'm sorry to disturb you, Mr. Crane.",dailydialog,chat,dd_train_8492,7
+m015356,"Yes. And you're Paul, right? Paul Hill?",dailydialog,chat,dd_train_1402,7
+m091429,"When you just put in the + sign, choose my number and the pin will show. Right?",sms,ham,sms_4748,17
+m088635,Hi :)finally i completed the course:),sms,ham,sms_193,6
+m006761,How much for these autographed Elvis records?,dailydialog,chat,dd_train_10126,7
+m092607,When u wana see it then,sms,ham,sms_921,6
+m021121,I am on my way out to a New Year's banquet. How do I look? Is my make-up OK?,dailydialog,chat,dd_train_2360,19
+m050025,"No, everthing. Those things for sure, but also labor problems, raw materials, new subcontractors, mergers, in short, anything and everything. So I can make a fully informed decision.",dailydialog,chat,dd_train_6879,28
+m089016,On the way to office da..,sms,ham,sms_2319,6
+m091643,"Ahhhh...just woken up!had a bad dream about u tho,so i dont like u right now :) i didnt know anything about comedy night but i guess im up for it.",sms,ham,sms_4957,30
+m021955,"Yes. But if I have any more soup, I think I'll die.",dailydialog,chat,dd_train_2506,12
+m027552,"Sure. Mom, I can take care of you.",dailydialog,chat,dd_train_3437,8
+m090645,I sent lanre fakeye's Eckankar details to the mail box,sms,ham,sms_3961,10
+m020409,"The university computer system saves extra places, in class 287 for comp lit students. I can give you a special code. When you register by phone, you can use the code to get into the class.",dailydialog,chat,dd_train_2249,36
+m091433,"If you're still up, maybe leave the credit card so I can get gas when I get back like he told me to",sms,ham,sms_4751,23
+m088828,Later i guess. I needa do mcat study too.,sms,ham,sms_2131,9
+m040954,"Usually if your white count is off, the doctor suspects an infection.",dailydialog,chat,dd_train_5552,12
+m039700,"Fill out this exchange memo, please.",dailydialog,chat,dd_train_5364,6
+m092239,Why don't you wait 'til at least wednesday to see if you get your .,sms,ham,sms_5566,15
+m016632,Just so-so. Where did you get it?,dailydialog,chat,dd_train_1613,7
+m043369,"People who are honest, dedicate to their work and have integrity.",dailydialog,chat,dd_train_5899,11
+m013180,"Hi, are you Catherine?",dailydialog,chat,dd_train_11058,4
+m092445,When did you get to the library,sms,ham,sms_754,7
+m014201,Then why isn't there a notice?,dailydialog,chat,dd_train_1207,6
+m003271,That still leaves a gap of 20 dollars. Let's meet each other half-away again and split the difference; I think this is a price we can both be satisfied with.,dailydialog,chat,dd_test_561,30
+m047246,Fine. Actually I am a little tired too. Want some water?,dailydialog,chat,dd_train_6478,11
+m006206,"Pete! Nice to see you Well, on top the norm, you know, wife and kids and work, I'Ve actually gotten into doing some trading.",dailydialog,chat,dd_train_10043,24
+m090880,Can not use foreign stamps in this country.,sms,ham,sms_4195,8
+m088752,U call me alter at 11 ok.,sms,ham,sms_205,7
+m056140,What will you up to this weekend?,dailydialog,chat,dd_train_7774,7
+m075599,How can we get up there?,dailydialog,chat,dd_validation_741,6
+m091964,I have gone into get info bt dont know what to do,sms,ham,sms_5284,12
+m022546,"I like traveling for pleasure to get places for vacation for instance. But I don't like traveling to work, waiting for buses, or...",dailydialog,chat,dd_train_26,23
+m024042,you are right. It is giving me a real headache. I feel like I'm between a rock and a hard place.,dailydialog,chat,dd_train_2846,21
+m090414,Old Orchard near univ. How about you?,sms,ham,sms_3734,7
+m077401,"Jingdezhen? Oh, I know it. Isn't it called the capital of porcelain?",dailydialog,chat,dd_validation_999,12
+m074838,Get the jam and butter while you are in there! Oh! And don't forget the syrup!,dailydialog,chat,dd_validation_621,16
+m089079,Your pussy is perfect!,sms,ham,sms_2384,4
+m073032,"Oh, I am very sorry about that. It's our fault. I will arrange someone to correct it immediately.",dailydialog,chat,dd_validation_35,18
+m092614,Oh all have to come ah?,sms,ham,sms_929,6
+m040053,"I'm sorry, this is our rock bottom price.",dailydialog,chat,dd_train_5416,8
+m073142,Thank you for your advice. I'll have a try.,dailydialog,chat,dd_validation_367,9
+m069751,"Hello. Can I speak to Alice, please?",dailydialog,chat,dd_train_9777,7
+m013245,Cycling during weekends? Do you me riding on the mountainous countryside just the neighboring towns?,dailydialog,chat,dd_train_11066,15
+m091662,Yar... I tot u knew dis would happen long ago already.,sms,ham,sms_4976,11
+m015700,My older sister Judy will be here soon to help. She already has a boy and a girl of her own...,dailydialog,chat,dd_train_1458,21
+m091863,"Aight, text me tonight and we'll see what's up",sms,ham,sms_5174,9
+m063402,"There's a car waiting for you just outside the door. Right this way, please.",dailydialog,chat,dd_train_8838,14
+m090187,"Camera quite good, 10.1mega pixels, 3optical and 5digital dooms. Have a lovely holiday, be safe and i hope you hav a good journey! Happy new year to you both! See you in a couple of weeks!",sms,ham,sms_3509,36
+m089688,"Wait that's still not all that clear, were you not sure about me being sarcastic or that that's why x doesn't want to live with us",sms,ham,sms_30,26
+m091985,"I can. But it will tell quite long, cos i haven't finish my film yet...",sms,ham,sms_5305,15
+m091705,Hey gals...U all wanna meet 4 dinner at nìte?,sms,ham,sms_5017,9
+m087761,"Come round, it's .",sms,ham,sms_1046,4
+m088191,"(I should add that I don't really care and if you can't I can at least get this dude to fuck off but hey, your money if you want it)",sms,ham,sms_1486,30
+m045515,How much are you withdrawing today?,dailydialog,chat,dd_train_6228,6
+m024078,Did you see the fashion awards last night?,dailydialog,chat,dd_train_2853,8
+m091308,Jus finish blowing my hair. U finish dinner already?,sms,ham,sms_4625,9
+m089153,Left dessert. U wan me 2 go suntec look 4 u?,sms,ham,sms_2455,11
+m042743,Mr CK Chen contacted me this morning and asked me to come in for the remittance.,dailydialog,chat,dd_train_5803,16
+m092569,Yoyyooo u know how to change permissions for a drive in mac. My usb flash drive,sms,ham,sms_885,16
+m050288,"Yes, sir. Just as the sign says. How many?",dailydialog,chat,dd_train_6919,9
+m088378,So now my dad is gonna call after he gets out of work and ask all these crazy questions.,sms,ham,sms_1668,19
+m088522,Well i will watch shrek in 3D!!B),sms,ham,sms_1818,7
+m090390,ARE YOU IN TOWN? THIS IS V. IMPORTANT,sms,ham,sms_3711,8
+m022346,I think it is centrally controlled. They control it at the main desk.,dailydialog,chat,dd_train_2564,13
+m088923,Alrite jod hows the revision goin? Keris bin doin a smidgin. N e way u wanna cum over after college?xx,sms,ham,sms_2226,20
+m088270,"Single line with a big meaning::::: ""Miss anything 4 ur ""Best Life"" but, don't miss ur best life for anything... Gud nyt...",sms,ham,sms_1560,22
+m092512,Hey. You got any mail?,sms,ham,sms_828,5
+m090738,dont make ne plans for nxt wknd coz she wants us to come down then ok,sms,ham,sms_4055,16
+m016314,"If I won the Pools, I'd go round the world.",dailydialog,chat,dd_train_1572,10
+m005808,I see. It must be worth going to.,dailydialog,chat,dd_test_983,8
+m089619,Where wuld I be without my baby? The thought alone mite break me and I dont wanna go crazy but everyboy needs his lady xxxxxxxx,sms,ham,sms_2930,25
+m030261,"Well, that's for all. Excellent!",dailydialog,chat,dd_train_3886,5
+m091378,Don no da:)whats you plan?,sms,ham,sms_4699,5
+m072230,"Hi, Bob. What can I do for you?",dailydialog,chat,dd_validation_233,8
+m052460,How can I tell if they're ripe?,dailydialog,chat,dd_train_7223,7
+m091393,Big brother's really scraped the barrel with this shower of social misfits,sms,ham,sms_4714,12
+m091232,"""SYMPTOMS"" when U are in love: ""1.U like listening songs 2.U get stopped where u see the name of your beloved 3.U won't get angry when your",sms,ham,sms_4553,27
+m089795,Pathaya enketa maraikara pa',sms,ham,sms_3102,4
+m089370,Yes. They replied my mail. I'm going to the management office later. Plus will in to bank later also.or on wednesday.,sms,ham,sms_2671,21
+m031172,Are the ceremony and reception held in the same place?,dailydialog,chat,dd_train_4043,10
+m017538,"Yes, me too.",dailydialog,chat,dd_train_1755,3
+m025197,Shall we have a game together some day?,dailydialog,chat,dd_train_3034,8
+m090479,I taught that Ranjith sir called me. So only i sms like that. Becaus hes verifying about project. Prabu told today so only pa dont mistake me..,sms,ham,sms_380,27
+m021299,Doesn't sound promising.,dailydialog,chat,dd_train_2389,3
+m088278,I'm leaving my house now...,sms,ham,sms_157,5
+m077126,I really appreciate your help.,dailydialog,chat,dd_validation_956,5
+m089395,And whenever you and i see we can still hook up too.,sms,ham,sms_2696,12
+m003132,"Sure, just a moment.... I'm sorry no one answer the phone.",dailydialog,chat,dd_test_541,11
+m089965,Its a great day. Do have yourself a beautiful one.,sms,ham,sms_3278,10
+m092063,How do friends help us in problems? They give the most stupid suggestion that Lands us into another problem and helps us forgt the previous problem,sms,ham,sms_5387,26
+m089534,BABE !!! I miiiiiiissssssssss you ! I need you !!! I crave you !!! :-( ... Geeee ... I'm so sad without you babe ... I love you ...,sms,ham,sms_2841,29
+m042256,"$520 a month? We don't often have apartments as inexpensive as that. We have one apartment for $599 a month, on Seventh Avenue. It's near the station.",dailydialog,chat,dd_train_5736,27
+m069322,OK. I never forget it.,dailydialog,chat,dd_train_9700,5
+m027379,"Yes, you are right. I love flowers and hence have taken to growing them. I take care of my flowers every day as if they are my good friends.",dailydialog,chat,dd_train_3409,29
+m088187,Ummma.will call after check in.our life will begin from qatar so pls pray very hard.,sms,ham,sms_148,15
+m056346,Show me the fastest way to get there.,dailydialog,chat,dd_train_7809,8
+m055643,I'd like to be fitted for a suit please.,dailydialog,chat,dd_train_7695,9
+m024358,There's a possibility. What do you say?,dailydialog,chat,dd_train_2898,7
+m089521,"Oh right, ok. I'll make sure that i do loads of work during the day! got a really nasty cough today and is dry n shot so that should really help it!",sms,ham,sms_2828,32
+m060033,"Sure. But there is a minimum charge of $60 for a service visit. If your freezer needs parts, there will be an additional charge.",dailydialog,chat,dd_train_8351,24
+m000563,I have one. We could share it. Which way are you going?,dailydialog,chat,dd_test_184,12
+m087793,How would my ip address test that considering my computer isn't a minecraft server,sms,ham,sms_108,14
+m092053,I don't want you to leave. But i'm barely doing what i can to stay sane. fighting with you constantly isn't helping.,sms,ham,sms_5378,22
+m046111,"I'm not sure, he didn't say when he wound return. If you'd like.you can leave him a message until he is back to you until the moment it's free.",dailydialog,chat,dd_train_6312,29
+m039634,I'm probably going to spend the day looking at cars.,dailydialog,chat,dd_train_5357,10
+m046283,"Yes, I did, thanks.",dailydialog,chat,dd_train_6336,4
+m039000,This is Ryan you are speaking with. What can I do for you?,dailydialog,chat,dd_train_5265,13
+m069085,It has never been worn. It was too small for me so I'm selling it.,dailydialog,chat,dd_train_9664,15
+m048552,OK. But I'm not familiar. I don't know the beginning part.,dailydialog,chat,dd_train_6663,11
+m027088,"Oh, hey, did you look in the classified ads?",dailydialog,chat,dd_train_3358,9
+m089884,"I av a new number, . Wil u only use this one,ta.",sms,ham,sms_3197,12
+m088147,"Arms fine, how's Cardiff and uni?",sms,ham,sms_1439,6
+m089377,Where in abj are you serving. Are you staying with dad or alone.,sms,ham,sms_2678,13
+m061046,It's at the corner of that street.,dailydialog,chat,dd_train_8499,7
+m091707,When can ü come out?,sms,ham,sms_502,5
+m088477,Ha... Both of us doing e same thing. But i got tv 2 watch. U can thk of where 2 go tonight or u already haf smth in mind...,sms,ham,sms_1770,29
+m012044,"That's good to know. Oh, listen! The band's playing our song.",dailydialog,chat,dd_train_109,11
+m089344,"Em, its olowoyey@ <URL> have a great time in argentina. Not sad about secretary, everything is a blessing",sms,ham,sms_2647,18
+m090051,Hey what are you doing. Y no reply pa..,sms,ham,sms_3368,9
+m042218,"I think, first of all, I would ask the consignee to produce survey report on loading, if they can't produce that I would suggest them to refer the case to their shipper. Meanwhile, bad weather could be agood excuse to refuse the responsibility.",dailydialog,chat,dd_train_5731,43
+m089324,Unni thank you dear for the recharge..Rakhesh,sms,ham,sms_2627,7
+m092188,"Just making dinner, you ?",sms,ham,sms_5514,5
+m092175,Why did I wake up on my own &gt;:(,sms,ham,sms_5500,9
+m029002,What about your friend Zoe,dailydialog,chat,dd_train_3678,5
+m011272,"The code is 880, the area code is 010 and the local number is 8824578 4.",dailydialog,chat,dd_train_10789,16
+m089660,U should make a fb list,sms,ham,sms_2971,6
+m090599,Ok. C u then.,sms,ham,sms_3917,4
+m092155,Really do hope the work doesnt get stressful. Have a gr8 day.,sms,ham,sms_5481,12
+m062290,Yeah. We should have more roads built.,dailydialog,chat,dd_train_8679,7
+m032344,You seem to be very hesitant about doing things.,dailydialog,chat,dd_train_4234,9
+m087924,"Yeah, probably but not sure. Ilol let u know, but personally I wuldnt bother, then again if ur goin to then I mite as well!!",sms,ham,sms_1214,25
+m089862,Do u still have plumbers tape and a wrench we could borrow?,sms,ham,sms_3173,12
+m026640,you see? You're becoming more decisive already!,dailydialog,chat,dd_train_3286,7
+m092292,Mind blastin.. No more Tsunamis will occur from now on.. Rajnikant stopped swimming in Indian Ocean..:-D,sms,ham,sms_601,16
+m015527,"You got it! I have a new job, I'm living in a new city, with new friends! This is my opportunity to make some small changes in the way I live my life.",dailydialog,chat,dd_train_1429,33
+m016420,Maybe you'll call his home.,dailydialog,chat,dd_train_1584,5
+m092504,Then why you not responding,sms,ham,sms_819,5
+m092397,Quite late lar... Ard 12 anyway i wun b drivin...,sms,ham,sms_708,10
+m089118,Err... Cud do. I'm going to at 8pm. I haven't got a way to contact him until then.,sms,ham,sms_2422,18
+m092082,Pls give her prometazine syrup. 5mls then &lt;#&gt; mins later feed.,sms,ham,sms_5406,11
+m074503,"Sorry, sir. It's not allowed in our hotel.",dailydialog,chat,dd_validation_568,8
+m090328,"Good afternoon sunshine! How dawns that day ? Are we refreshed and happy to be alive? Do we breathe in the air and smile ? I think of you, my love ... As always",sms,ham,sms_365,34
+m061665,Could we order later? We have five persons altogether and 2 of us are still on the way.,dailydialog,chat,dd_train_8588,18
+m090879,Ok i'm coming home now.,sms,ham,sms_4194,5
+m049724,I recommend the roast pork chops.,dailydialog,chat,dd_train_6834,6
+m022650,"That's okay, I'll take the stairs!",dailydialog,chat,dd_train_2615,6
+m091045,So what about you. What do you remember,sms,ham,sms_4365,8
+m092336,Allo! We have braved the buses and taken on the trains and triumphed. I mean we're in b'ham. Have a jolly good rest of week,sms,ham,sms_645,25
+m059131,"Great, do you have any for foreigners? I mean English version?",dailydialog,chat,dd_train_8215,11
+m090070,So u workin overtime nigpun?,sms,ham,sms_3388,5
+m087729,"Ya, told..she was asking wats matter?",sms,ham,sms_1015,6
+m053429,Thank you. I am glad we have come to an agreement at last.,dailydialog,chat,dd_train_7365,13
+m031996,"it's just we've been planning to go the beach for a while, and we decided we could both make it this weekend. Then out of nowhere she called me up, said her boyfriend had made plans and that she nee",dailydialog,chat,dd_train_4177,40
+m088517,"""Getting tickets 4 walsall tue 6 th march. My mate is getting me them on sat. ill pay my treat. Want 2 go. Txt bak .Terry""",sms,ham,sms_1813,26
+m091386,Wow so healthy. Old airport rd lor. Cant thk of anything else. But i'll b bathing my dog later.,sms,ham,sms_4707,19
+m072833,"Uh... yeah, right...",dailydialog,chat,dd_validation_316,3
+m017958,It's at 8: 00.,dailydialog,chat,dd_train_183,4
+m045033,I really need to go shopping.,dailydialog,chat,dd_train_6160,6
+m002335,"Well, I'll be glad to help you out. I can come out anytime on Tuesday or Thursday of next week.",dailydialog,chat,dd_test_420,20
+m088479,"Good afternoon sexy buns! How goes the job search ? I wake and you are my first thought as always, my love. I wish your fine and happy and know I adore you!",sms,ham,sms_1773,33
+m089234,That's y we haf to combine n c how lor...,sms,ham,sms_2538,10
+m089773,S.s:)i thinl role is like sachin.just standing. Others have to hit.,sms,ham,sms_3081,11
+m044503,"I'm terribly sorry, Mr Miller, but Mr. Zhang is really busy this week.",dailydialog,chat,dd_train_6067,13
+m088874,Oh k :)why you got job then whats up?,sms,ham,sms_2178,9
+m088457,Feel Yourself That You Are Always Happy.. Slowly It Becomes Your Habit &amp; Finally It Becomes Part Of Your Life.. Follow It.. Happy Morning &amp; Have A Happy Day:),sms,ham,sms_1749,29
+m075383,"You like it. Well, I'll gather in for you.",dailydialog,chat,dd_validation_707,9
+m088925,Oh k.k..where did you take test?,sms,ham,sms_2228,6
+m089474,Then its most likely called Mittelschmertz. Google it. If you dont have paracetamol dont worry it will go.,sms,ham,sms_2782,18
+m089913,Well that must be a pain to catch,sms,ham,sms_3224,8
+m089869,"Not really dude, have no friends i'm afraid :(",sms,ham,sms_318,9
+m000302,"That's why I came to your office today. We think for your model WE - 506 $590 would be reasonable, because air conditioners of the same kind sold by other companies are usually about 579-649.",dailydialog,chat,dd_test_141,35
+m018699,That's Anna for you. She keeps up the image of the stylish Italian woman. Here she comes.,dailydialog,chat,dd_train_1961,17
+m091736,Hmmm.still we dont have opener?,sms,ham,sms_5048,5
+m091681,My drive can only be read. I need to write,sms,ham,sms_4995,10
+m088061,"Goodnight, sleep well da please take care pa. Please.",sms,ham,sms_1354,9
+m092150,Where's mummy's boy ? Is he being good or bad ? Is he being positive or negative ? Why is mummy being made to wait? Hmmmm?,sms,ham,sms_5476,26
+m002302,Right. A reduction of 5% is acceptable.,dailydialog,chat,dd_test_417,7
+m046831,The final examination will be held at the end of this month. Have you made good preparation?,dailydialog,chat,dd_train_642,17
+m091944,I absolutely LOVE South Park! I only recently started watching the office.,sms,ham,sms_5263,12
+m092132,What???? Hello wats talks email address?,sms,ham,sms_5454,6
+m091852,Lol no. I just need to cash in my nitros. Hurry come on before I crash out!,sms,ham,sms_5163,17
+m052136,"We cannot reach a final decision until we have talked to all of the other five applicants. Anyhow, we'll contact you within this month. All right. Nice meeting you. Good-bye.",dailydialog,chat,dd_train_7183,30
+m092012,Dude im no longer a pisces. Im an aquarius now.,sms,ham,sms_5332,10
+m005068,"I don't think it's right, but I can understand why they might. Imagine how much pressure there would be to win for your country!",dailydialog,chat,dd_test_847,24
+m062683,"Well, there are a lot of storybooks upstairs in our children's section. Some are written for young children, others for teens. Maybe some of them will suit your needs.",dailydialog,chat,dd_train_8730,29
+m043198,"oh, I don't. they don't seem to take anything seriously. You never know when they are joking and when they are being serious.",dailydialog,chat,dd_train_5876,23
+m009574,It's a great car. It's very comfortable and it goes really fast.,dailydialog,chat,dd_train_1054,12
+m004616,For almost two years.,dailydialog,chat,dd_test_774,4
+m055354,"Yeah, I hate sitting in the front row.",dailydialog,chat,dd_train_7650,8
+m088985,Dont you have message offer,sms,ham,sms_2289,5
+m040998,They are already working three shifts a day to step up production as new orders keep pouring in.,dailydialog,chat,dd_train_5558,18
+m074597,Call me John. This is a great area of the city for shopping. There's a grocery store just around the corner.,dailydialog,chat,dd_validation_580,21
+m090339,Well i know Z will take care of me. So no worries.,sms,ham,sms_366,12
+m089041,"Hi this is yijue, can i meet u at 11 tmr?",sms,ham,sms_2346,11
+m090381,Oh...i asked for fun. Haha...take care. ü,sms,ham,sms_3701,7
+m089429,How dare you stupid. I wont tell anything to you. Hear after i wont talk to you:-.,sms,ham,sms_2733,17
+m092154,No probably &lt;#&gt; %.,sms,ham,sms_5480,4
+m060482,Oh. Thanks a million.,dailydialog,chat,dd_train_8414,4
+m089059,Ok then no need to tell me anything i am going to sleep good night,sms,ham,sms_2365,15
+m041174,"Eating here, please.",dailydialog,chat,dd_train_5583,3
+m060948,All right. When can I get it?,dailydialog,chat,dd_train_8484,7
+m091272,Right it wasnt you who phoned it was someone with a number like yours!,sms,ham,sms_4593,14
+m051084,Thank you. Can I get you some coffee or a cup of tea?,dailydialog,chat,dd_train_7031,13
+m058128,"Well, I don't think I can manage with it.",dailydialog,chat,dd_train_8064,9
+m067492,"Yeah, that's fine. Next Friday at 12 at Garden Hotel. I'll look forward to it.",dailydialog,chat,dd_train_9437,15
+m066580,It's not worth it.,dailydialog,chat,dd_train_9300,4
+m089716,I finished my lunch already. U wake up already?,sms,ham,sms_3027,9
+m057705,"I see. So, it's not for your company, it's for the prospective partner?",dailydialog,chat,dd_train_8004,13
+m088216,The wine is flowing and i'm i have nevering..,sms,ham,sms_151,9
+m089577,K I'll take care of it,sms,ham,sms_2888,6
+m031126,I am also wondering about the pay.,dailydialog,chat,dd_train_4032,7
+m088209,Host-based IDPS for linux systems.,sms,ham,sms_1501,5
+m075742,The one right at the back.,dailydialog,chat,dd_validation_764,6
+m042867,Where shall we go?,dailydialog,chat,dd_train_5822,4
+m007491,That's exactly what I was thinking of.,dailydialog,chat,dd_train_10226,7
+m025789,I'm not at all keen on this subject.,dailydialog,chat,dd_train_3133,8
+m088765,I did. One slice and one breadstick. Lol,sms,ham,sms_2061,8
+m041360,I'm not one for the games.,dailydialog,chat,dd_train_5609,6
+m090333,It has issues right now. Ill fix for her by tomorrow.,sms,ham,sms_3654,11
+m014966,I totally agree!,dailydialog,chat,dd_train_1330,3
+m021605,Did you bow back?,dailydialog,chat,dd_train_2442,4
+m092052,I cant pick the phone right now. Pls send a message,sms,ham,sms_5377,11
+m072259,"Hi, Rita, I'm just looking for a pair of shoes. I won't be here for long.",dailydialog,chat,dd_validation_237,16
+m004726,That's really a good idea. Taking a walk on the beach and lying in the sun are pretty good. I recommend you Qingdao or Dalian.,dailydialog,chat,dd_test_793,25
+m006770,"I am serious. Every morning I set my watch by the radio, but it still loses ten minutes.",dailydialog,chat,dd_train_10127,18
+m075659,"Yes, I will. Thanks a lot. Bye!",dailydialog,chat,dd_validation_75,7
+m089107,Ok... Thanx... Gd nite 2 ü too...,sms,ham,sms_2411,7
+m088918,But really quite funny lor wat... Then u shd haf run shorter distance wat...,sms,ham,sms_2221,14
+m091579,Send me the new number,sms,ham,sms_4894,5
+m091811,"Hi Chikku, send some nice msgs",sms,ham,sms_5125,6
+m092236,Get me out of this dump heap. My mom decided to come to lowes. BORING.,sms,ham,sms_5563,15
+m089895,At home also.,sms,ham,sms_3207,3
+m090181,says the &lt;#&gt; year old with a man and money. I'm down to my last &lt;#&gt; . Still waiting for that check.,sms,ham,sms_3502,22
+m091632,I'm already back home so no probably not,sms,ham,sms_4947,8
+m087780,"That's fine, I'll bitch at you about it later then",sms,ham,sms_1065,10
+m089037,I will take care of financial problem.i will help:),sms,ham,sms_2341,9
+m032551,A new film is on. Have you ever seen it?,dailydialog,chat,dd_train_4269,10
+m013997,"I feel much better, but I'm still worried about something.",dailydialog,chat,dd_train_1178,10
+m088304,Never blame a day in ur life. Good days give u happiness. Bad days give u experience. Both are essential in life! All are Gods blessings! good morning.:,sms,ham,sms_1595,28
+m015440,I want to buy a new camcorder for my trip this summer.,dailydialog,chat,dd_train_1417,12
+m016828,Okay. I'll pick you up around 6,dailydialog,chat,dd_train_1642,7
+m049696,I wonder if you agree that money is not happiness.,dailydialog,chat,dd_train_683,10
+m089769,There is no sense in my foot and penis.,sms,ham,sms_3078,9
+m091818,"Rose for red,red for blood,blood for heart,heart for u. But u for me.... Send tis to all ur friends.. Including me.. If u like me.. If u get back, 1-u r poor in relation! 2-u need some 1 to support 3-u r frnd 2 many 4-some1 luvs u 5+- some1 is praying god to marry u.:-) try it....",sms,ham,sms_5131,58
+m088807,I fetch yun or u fetch?,sms,ham,sms_2106,6
+m051712,What time should I come?,dailydialog,chat,dd_train_7120,5
+m057278,Can you speak English fluently?,dailydialog,chat,dd_train_7949,5
+m071592,How much is the monthly sticker?,dailydialog,chat,dd_validation_140,6
+m005902,"This first one, I have a question... This graph is marking the sales performance for our line of hair products, right? Can this line be right? It looks like our sales plummeted. I can't believe we did that poorly... If I remember correctly, sales went down slightly, but not as dramatically as the graph shows.",dailydialog,chat,dd_train_10000,55
+m090456,Ok... But bag again..,sms,ham,sms_3775,4
+m076475,"Hello, again. Did you discuss everything with your colleagues?",dailydialog,chat,dd_validation_867,9
+m018336,"Yeah, I'm very worried about his health.",dailydialog,chat,dd_train_190,7
+m046256,"Well, I'd like to reschedule my flight for the tomorrow morning one at 9:05. Is that possible?",dailydialog,chat,dd_train_6331,17
+m039852,"Just a moment, please. Yes, you can have a seat.",dailydialog,chat,dd_train_5382,10
+m088685,Hey i will be late... i'm at amk. Need to drink tea or coffee,sms,ham,sms_1983,14
+m046606,Just yesterday. I'm still getting used to it.,dailydialog,chat,dd_train_6384,8
+m035942,It's summer in Sydney so you have to bring your summer wear.,dailydialog,chat,dd_train_4846,12
+m087754,"Edison has rightly said, ""A fool can ask more questions than a wise man can answer"" Now you know why all of us are speechless during ViVa.. GM,GN,GE,GNT:-)",sms,ham,sms_1039,28
+m092560,Talk With Yourself Atleast Once In A Day...!!! Otherwise You Will Miss Your Best FRIEND In This WORLD...!!! -Shakespeare- SHESIL &lt;#&gt;,sms,ham,sms_875,21
+m090295,"Can you please ask macho what his price range is, does he want something new or used plus it he only interfued in the blackberry bold &lt;#&gt; or any bb",sms,ham,sms_3617,30
+m045086,"That is because if the seller has a realtor, their price will be higher. He will have to pay a commission to the realtor.",dailydialog,chat,dd_train_6168,24
+m090952,Beauty sleep can help ur pimples too.,sms,ham,sms_4270,7
+m088784,Where is it. Is there any opening for mca.,sms,ham,sms_2081,9
+m060743,Is there any training program for the employees to make a further study?,dailydialog,chat,dd_train_8447,13
+m067223,"Yeah, that's it.",dailydialog,chat,dd_train_94,3
+m091656,I will cme i want to go to hos 2morow. After that i wil cme. This what i got from her dear what to do. She didnt say any time,sms,ham,sms_4970,30
+m022432,Isn't it really cold there?,dailydialog,chat,dd_train_258,5
+m092536,No da if you run that it activate the full version da.,sms,ham,sms_853,12
+m031796,That's fabulous. Thank you.,dailydialog,chat,dd_train_4145,4
+m053353,"My friend's room? Oh, I see. Thanks a lot.",dailydialog,chat,dd_train_7355,9
+m089396,Nope but i'm going home now then go pump petrol lor... Like going 2 rain soon...,sms,ham,sms_2697,16
+m089108,"Come to me right now, Ahmad",sms,ham,sms_2412,6
+m090315,You know what hook up means right?,sms,ham,sms_3638,7
+m005479,"Oh, do you really think so?",dailydialog,chat,dd_test_920,6
+m057519,"Fine, Mr. Grant. Thanks for your time. I'll talk to you next week.",dailydialog,chat,dd_train_7984,13
+m091597,I am on the way to tirupur.,sms,ham,sms_4913,7
+m035000,"Without doubt, rock is trash.",dailydialog,chat,dd_train_4692,5
+m048808,"Economy, business class or first class ticket?",dailydialog,chat,dd_train_6697,7
+m041210,It must be hard being a father.,dailydialog,chat,dd_train_559,7
+m004908,Sure. It's probably a skiing show. Adam told me there are many skiing clubs whose members put on shows to attract more visitors.,dailydialog,chat,dd_test_818,23
+m087728,Just buy a pizza. Meat lovers or supreme. U get to pick.,sms,ham,sms_1014,12
+m010297,It's nine o'clock now. And I'll wait for him.,dailydialog,chat,dd_train_10643,9
+m090167,"Yeah, probably earlier than that",sms,ham,sms_3487,5
+m091538,Gain the rights of a wife.dont demand it.i am trying as husband too.Lets see,sms,ham,sms_4852,14
+m091074,Dear :-/ why you mood off. I cant drive so i brother to drive,sms,ham,sms_4397,14
+m051138,"Well, it has nothing to do with virus. The problem is your attachment is a bit larger. It has exceeded the e-mail capacity.",dailydialog,chat,dd_train_7039,23
+m063667,"Honey, please forgive me. There is lots of work to do. So, I forget your birthday.",dailydialog,chat,dd_train_8876,16
+m088725,Is there any movie theatre i can go to and watch unlimited movies and just pay once?,sms,ham,sms_2024,17
+m041456,Because that company's behavior is not in accordance with international law.,dailydialog,chat,dd_train_5626,11
+m055837,"Okay, let's go to the cafeteria.",dailydialog,chat,dd_train_7724,6
+m034172,Sure. It's an issue asking for everyone's participation.,dailydialog,chat,dd_train_4543,8
+m088182,"Will do, you gonna be at blake's all night? I might be able to get out of here a little early",sms,ham,sms_1474,21
+m045223,Did you take the job?,dailydialog,chat,dd_train_6186,5
+m089888,"Coffee cake, i guess...",sms,ham,sms_320,4
+m089631,"Hello. No news on job, they are making me wait a fifth week! Yeah im up for some woozles and weasels... In exeter still, but be home about 3.",sms,ham,sms_2943,29
+m092467,"""Hi its Kate it was lovely to see you tonight and ill phone you tomorrow. I got to sing and a guy gave me his card! xxx""",sms,ham,sms_778,27
+m090926,Detroit. The home of snow. Enjoy it.,sms,ham,sms_4242,7
+m003557,"Oh, do you? Good.",dailydialog,chat,dd_test_601,4
+m089753,Fine. Do you remember me.,sms,ham,sms_3063,5
+m087984,Wot u up 2 u weirdo?,sms,ham,sms_1276,6
+m013939,Fantastic! how was that?,dailydialog,chat,dd_train_1168,4
+m091162,No..its ful of song lyrics..,sms,ham,sms_4482,5
+m092428,Wish i were with you now!,sms,ham,sms_739,6
+m089004,"Aight that'll work, thanks",sms,ham,sms_2307,4
+m004804,Whose house warming party is it?,dailydialog,chat,dd_test_804,6
+m090992,It so happens that there r 2waxsto do wat you want. She can come and ill get her medical insurance. And she'll be able to deliver and have basic care. I'm currently shopping for the right medical insurance for her. So just give me til friday morning. Thats when i.ll see the major person that can guide me to the right insurance.,sms,ham,sms_4312,62
+m089235,The monthly amount is not that terrible and you will not pay anything till 6months after finishing school.,sms,ham,sms_2539,18
+m092377,Thanks love. But am i doing torch or bold.,sms,ham,sms_689,9
+m059438,Is the furniture at IKEA cheap?,dailydialog,chat,dd_train_8258,6
+m088246,How's it feel? Mr. Your not my real Valentine just my yo Valentine even tho u hardly play!!,sms,ham,sms_1537,18
+m089576,No probs hon! How u doinat the mo?,sms,ham,sms_2887,8
+m075776,"Hey, buddy, can't you see there's a line?",dailydialog,chat,dd_validation_77,8
+m019892,What'd he do?,dailydialog,chat,dd_train_2161,3
+m068626,"You won't play online games full of violence, will you?",dailydialog,chat,dd_train_96,10
+m091047,Mm yes dear look how i am hugging you both. :-P,sms,ham,sms_4367,11
+m092264,Waiting for your call.,sms,ham,sms_574,4
+m089672,"Tonight? Yeah, I'd be down for that",sms,ham,sms_2983,7
+m070731,I'm leaving on Sunday. We're going to Canada.,dailydialog,chat,dd_train_9921,8
+m008673,Kobe is a good player but I heard he is a womanizer.,dailydialog,chat,dd_train_1041,12
+m090299,I meant as an apology from me for texting you to get me drugs at &lt;#&gt; at night,sms,ham,sms_3621,18
+m091774,Omg if its not one thing its another. My cat has worms :/ when does this bad day end?,sms,ham,sms_5088,19
+m089325,I know I'm lacking on most of this particular dramastorm's details but for the most part I'm not worried about that,sms,ham,sms_2628,21
+m089027,Long beach lor. Expected... U having dinner now?,sms,ham,sms_2331,8
+m087885,"Did he say how fantastic I am by any chance, or anything need a bigger life lift as losing the will 2 live, do you think I would be the first person 2 die from N V Q?",sms,ham,sms_1177,38
+m008495,"I've got my money and my keys, so I'm ready.",dailydialog,chat,dd_train_10382,10
+m075004,"Well, what would you like to talk to me about?",dailydialog,chat,dd_validation_647,10
+m018140,We had a fantastic time.,dailydialog,chat,dd_train_1865,5
+m066294,But it seems like a good idea. All I have to do is first send some money to the person who sent me the letter. After that he'll tell me how to earn much more money.,dailydialog,chat,dd_train_926,36
+m008271,For each month you would have to pay $1050.,dailydialog,chat,dd_train_10345,9
+m089297,No i'm not gonna be able to. || too late notice. || i'll be home in a few weeks anyway. || what are the plans,sms,ham,sms_2597,25
+m089885,So its to be poking man everyday that they teach you in canada abi! How are you. Just saying hi.,sms,ham,sms_3198,20
+m050503,Is there a charge for that. I know other stores have a restocking fee.,dailydialog,chat,dd_train_6952,14
+m067655,"Yes, you could if it's kept intact. But don't you want to get a bigger size?",dailydialog,chat,dd_train_9462,16
+m092187,"It's reassuring, in this crazy world.",sms,ham,sms_5513,6
+m089717,You still at the game?,sms,ham,sms_3028,5
+m090074,"I'm in a meeting, call me later at",sms,ham,sms_3392,8
+m087918,Also maaaan are you missing out,sms,ham,sms_1209,6
+m089853,Mystery solved! Just opened my email and he's sent me another batch! Isn't he a sweetie,sms,ham,sms_3162,16
+m088871,"Hiya, had a good day? Have you spoken to since the weekend?",sms,ham,sms_2174,12
+m015139,Come on! This is work. Don't you think that would be a little weird?,dailydialog,chat,dd_train_1360,14
+m091026,Enjoy urself tmr...,sms,ham,sms_4346,3
+m088089,Its ok my arm is feeling weak cuz i got a shot so we can go another time,sms,ham,sms_1383,18
+m068259,"I see. What about the maximum purdy and rate, any change?",dailydialog,chat,dd_train_9550,11
+m041240,"Of course, we have.",dailydialog,chat,dd_train_5594,4
+m075616,Thank you. Can I offer you some refreshment?,dailydialog,chat,dd_validation_744,8
+m088937,U say leh... Of course nothing happen lar. Not say v romantic jus a bit only lor. I thk e nite scenery not so nice leh.,sms,ham,sms_224,26
+m091553,Okey dokey swashbuckling stuff what oh.,sms,ham,sms_4868,6
+m087958,Horrible gal. Me in sch doing some stuff. How come u got mc?,sms,ham,sms_1248,13
+m018617,"Miss, I'm very sorry for the delay, please enjoy this. Free a glass of wine for inconvenience. Again I'm terribly sorry to make you wait so long.",dailydialog,chat,dd_train_1950,27
+m091791,Nope thats fine. I might have a nap tho!,sms,ham,sms_5103,9
+m091846,"Sir, I need Velusamy sir's date of birth and company bank facilities details.",sms,ham,sms_5158,13
+m089945,Who were those people ? Were you in a tour ? I thought you were doing that sofa thing you sent me ? Your curious sugar,sms,ham,sms_3257,26
+m076170,"Yes, we shall. What size do you like?",dailydialog,chat,dd_validation_826,8
+m046848,Can you give me some idea of what you'd like?,dailydialog,chat,dd_train_6422,10
+m069892,Just a little. Has your toothache gone now?,dailydialog,chat,dd_train_9799,8
+m041460,"It's hard to tear myself away from your friendly people and your ancient country, but nothing lasts for ever. I have to go back home this time, but I'm sure I'll return very soon.",dailydialog,chat,dd_train_5627,34
+m088947,will you like to be spoiled? :),sms,ham,sms_2249,7
+m069355,"Yes, it is nice, but wait until you see the interior.",dailydialog,chat,dd_train_9705,11
+m090223,If you are not coughing then its nothing,sms,ham,sms_3542,8
+m090486,Dude while were makin those weirdy brownies my sister made awesome cookies. I took pics.,sms,ham,sms_3806,15
+m025719,Why are you walking to and fro in the room?,dailydialog,chat,dd_train_3122,10
+m088886,Yup i shd haf ard 10 pages if i add figures... Ü all got how many pages?,sms,ham,sms_2190,17
+m090470,"Are you sure you don't mean ""get here, we made you hold all the weed""",sms,ham,sms_3790,15
+m032458,"You know, I like traveling. I made good use of this long vacation and enjoyed myself.",dailydialog,chat,dd_train_4254,16
+m088311,K.then any other special?,sms,ham,sms_1601,4
+m089514,"""Wen u miss someone, the person is definitely special for u..... But if the person is so special, why to miss them, just Keep-in-touch"" gdeve..",sms,ham,sms_282,25
+m090165,Tell my bad character which u Dnt lik in me. I'll try to change in &lt;#&gt; . I ll add tat 2 my new year resolution. Waiting for ur reply.Be frank...good morning.,sms,ham,sms_3485,32
+m053622,I'll give it a try.,dailydialog,chat,dd_train_7392,5
+m089595,HI DARLIN I HOPE YOU HAD A NICE NIGHT I WISH I HAD COME CANT WAIT TO SEE YOU LOVE FRAN PS I WANT DIRTY ANAL SEX AND I WANT A 10 MAN GANG BANG,sms,ham,sms_2905,35
+m052488,I'm guessing that she's going to give me my invite today or tomorrow.,dailydialog,chat,dd_train_7228,13
+m091471,"K, can I pick up another 8th when you're done?",sms,ham,sms_479,10
+m091521,Yay can't wait to party together!,sms,ham,sms_4837,6
+m087826,Ok ill tell the company,sms,ham,sms_1111,5
+m053965,What do you know about our company?,dailydialog,chat,dd_train_7440,7
+m091201,DO U WANT 2 MEET UP 2MORRO,sms,ham,sms_4523,7
+m091865,"Very strange. and are watching the 2nd one now but i'm in bed. Sweet dreams, miss u",sms,ham,sms_5179,17
+m090950,SORRY IM STIL FUCKED AFTER LAST NITE WENT TOBED AT 430 GOT UP 4 WORK AT 630,sms,ham,sms_4268,17
+m018552,It sounds that sandstorms are trouble for everybody!,dailydialog,chat,dd_train_1940,8
+m044525,"Okay, you are all set, Mr. Armstrong. Enjoy your flight!",dailydialog,chat,dd_train_6071,10
+m017227,I can't sleep...,dailydialog,chat,dd_train_1709,3
+m047687,I see. You need the reference numbers? For each cheque?,dailydialog,chat,dd_train_6540,10
+m088541,Are you wet right now?,sms,ham,sms_1837,5
+m014298,"I see. Well, can I have a look at your phone? Unfortunately, this phone can't be used in the US, it's not compatible with our 3G network.",dailydialog,chat,dd_train_1220,27
+m018620,"Me? Oh, no. In fact, I took up dancing quite recently.",dailydialog,chat,dd_train_1951,11
+m003519,"Well, fruits and vegetables are very healthy.",dailydialog,chat,dd_test_597,7
+m092683,Yetunde i'm in class can you not run water on it to make it ok. Pls now.,sms,ham,sms_997,17
+m076858,Sounds great. That's just what I feel like having.,dailydialog,chat,dd_validation_923,9
+m014715,What are you going to major in?,dailydialog,chat,dd_train_1293,7
+m029608,Heineken and Budweiser. We have a two-for-one happy hour special.,dailydialog,chat,dd_train_3780,10
+m038746,"Alright, alright. I am happy to try more Chinese food. Will it be dim sum again?",dailydialog,chat,dd_train_5231,16
+m022254,See? It's going to be wonderful! Oh this wedding is going to be everything I ever dreamed of.,dailydialog,chat,dd_train_2550,18
+m090873,Dear got bus directly to calicut,sms,ham,sms_4188,6
+m089150,I know complain num only..bettr directly go to bsnl offc nd apply for it..,sms,ham,sms_2452,14
+m089791,Yeah he got in at 2 and was v apologetic. n had fallen out and she was actin like spoilt child and he got caught up in that. Till 2! But we won't go there! Not doing too badly cheers. You?,sms,ham,sms_31,41
+m039670,I don't think the green one fits her complexion. Do you have any skirts in light color or tan?,dailydialog,chat,dd_train_5361,19
+m089275,Now thats going to ruin your thesis!,sms,ham,sms_2576,7
+m090672,"Good evening Sir, Al Salam Wahleykkum.sharing a happy news.By the grace of God, i got an offer from Tayseer,TISSCO and i joined.Hope you are fine.Inshah Allah,meet you sometime.Rakhesh,visitor from India.",sms,ham,sms_399,30
+m088780,Hey hun-onbus goin 2 meet him. He wants 2go out 4a meal but I donyt feel like it cuz have 2 get last bus home!But hes sweet latelyxxx,sms,ham,sms_2078,28
+m089914,Sorry da thangam.it's my mistake.,sms,ham,sms_3225,5
+m088192,"Hello lover! How goes that new job? Are you there now? Are you happy? Do you think of me? I wake, my slave and send you a teasing kiss from across the sea",sms,ham,sms_1487,33
+m092582,"I'm used to it. I just hope my agents don't drop me since i've only booked a few things this year. This whole me in boston, them in nyc was an experiment.",sms,ham,sms_898,32
+m073620,What's a few?,dailydialog,chat,dd_validation_435,3
+m015623,"I believe that was a wedding present to both of us, Joanne. And you hardly ever use it!",dailydialog,chat,dd_train_1443,18
+m020039,"Yeah, especially since she got a promotion recently.",dailydialog,chat,dd_train_219,8
+m008759,Here's to our friendship and health!,dailydialog,chat,dd_train_10419,6
+m091088,Take care and sleep well.you need to learn to change in life.you only need to get CONVINCED on that.i will wait but no more conversations between us.GET CONVINCED by that time.Your family is over for you in many senses.respect them but not overemphasise.or u have no role in my life.,sms,ham,sms_4409,50
+m037371,May I have your name and room number?,dailydialog,chat,dd_train_5042,8
+m054879,"For the substantial regular customers, we offer 5% commissions.",dailydialog,chat,dd_train_7577,9
+m091510,I am going to sleep. I am tired of travel.,sms,ham,sms_4826,10
+m088033,Yeah jay's sort of a fucking retard,sms,ham,sms_1326,7
+m063476,Give me one more day.,dailydialog,chat,dd_train_8846,5
+m034985,"Yeah. Well, I'll see you this weekend.",dailydialog,chat,dd_train_469,7
+m089316,I went to ur hon lab but no one is there.,sms,ham,sms_2617,11
+m090726,What time do u get out?,sms,ham,sms_4043,6
+m090821,have you ever had one foot before?,sms,ham,sms_4137,7
+m070489,"Dude, are we on the right bus?",dailydialog,chat,dd_train_9886,7
+m012466,I think that it would look better with a better quality carpet.,dailydialog,chat,dd_train_10956,12
+m055375,Which direction were you coming from? And which direction were you going?,dailydialog,chat,dd_train_7653,12
+m091146,Hey u still at the gym?,sms,ham,sms_4467,6
+m041783,Good evening. How many people of your party?,dailydialog,chat,dd_train_5673,8
+m022209,hello. Where are you headed today?,dailydialog,chat,dd_train_2544,6
+m089804,Lol I was gonna last month. I cashed some in but I left &lt;#&gt; just in case. I was collecting more during the week cause they announced it on the blog.,sms,ham,sms_3110,31
+m042779,I need to open an account.,dailydialog,chat,dd_train_5809,6
+m023693,"Oh, it seems there is nothing that evening.",dailydialog,chat,dd_train_2787,8
+m092173,Do you know what Mallika Sherawat did yesterday? Find out now @ &lt;URL&gt;,sms,ham,sms_55,13
+m090624,Y ü wan to go there? C doctor?,sms,ham,sms_3940,8
+m027289,"The main product of Chende is various kinds of ferine mushroom and the almond. The mushroom tastes really good, and it is very different from the common mushrooms, and the snack made of almond is delicious.",dailydialog,chat,dd_train_3392,36
+m088020,U r too much close to my heart. If u go away i will be shattered. Plz stay with me.,sms,ham,sms_1312,20
+m031241,It's an excellent one. I like it very much.,dailydialog,chat,dd_train_4054,9
+m068548,There are passport processing center in many places. Visa is dealt with in embassies. You need to complete several forms and provide certain certificate.,dailydialog,chat,dd_train_9586,24
+m088650,I got lousy sleep. I kept waking up every 2 hours to see if my cat wanted to come in. I worry about him when its cold :(,sms,ham,sms_1944,28
+m045903,"Wonderful. That's just what I expect, where is my first place if I go there?",dailydialog,chat,dd_train_6282,15
+m089346,"Hi, can i please get a &lt;#&gt; dollar loan from you. I.ll pay you back by mid february. Pls.",sms,ham,sms_2649,19
+m092220,"I'm taking derek &amp; taylor to walmart, if I'm not back by the time you're done just leave the mouse on my desk and I'll text you when priscilla's ready",sms,ham,sms_5546,30
+m089044,That seems unnecessarily affectionate,sms,ham,sms_2349,4
+m017453,No. Please sit down.,dailydialog,chat,dd_train_1742,4
+m033505,Do you know something about Mount Tai?,dailydialog,chat,dd_train_4441,7
+m092064,I will be gentle baby! Soon you will be taking all &lt;#&gt; inches deep inside your tight pussy...,sms,ham,sms_5389,18
+m035281,And then what?,dailydialog,chat,dd_train_474,3
+m091840,"Happy new year to u and ur family...may this new year bring happiness , stability and tranquility to ur vibrant colourful life:):)",sms,ham,sms_5152,22
+m006959,"Waitress, can I have the bill, please?",dailydialog,chat,dd_train_10154,7
+m088427,"Sorry about earlier. Putting out fires.Are you around to talk after 9? Or do you actually have a life, lol!",sms,ham,sms_1717,20
+m008642,"I'd like to reserve a table for two, please.",dailydialog,chat,dd_train_10407,9
+m090961,I've reached home finally...,sms,ham,sms_4279,4
+m061526,"Hi, Karen. This is John Williams in the purchasing department. Can you check to see if there's a package down there for me?",dailydialog,chat,dd_train_8573,23
+m090232,I love you both too :-),sms,ham,sms_3552,6
+m088747,I can send you a pic if you like :),sms,ham,sms_2045,10
+m088370,"Yeah, where's your class at?",sms,ham,sms_1660,5
+m089301,"Gosh that , what a pain. Spose I better come then.",sms,ham,sms_2600,11
+m052246,It's very hot and that's why I'd like to smoke inside.,dailydialog,chat,dd_train_7195,11
+m088801,Both :) i shoot big loads so get ready!,sms,ham,sms_210,9
+m089086,"Thanks da thangam, i feel very very happy dear. I also miss you da.",sms,ham,sms_2393,14
