@@ -109,10 +109,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--splits", type=Path, required=True)
     ap.add_argument("--out", type=Path, required=True)
+    ap.add_argument("--pool", default="pool.csv",
+                    help="pool file inside --splits: pool.csv (keyword labels) or pool_llm.csv (LLM consensus)")
     args = ap.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
 
-    pool = pd.read_csv(args.splits / "pool.csv")
+    pool = pd.read_csv(args.splits / args.pool)
     tr, va, te = (pool[pool.split == s].reset_index(drop=True) for s in ["train", "val", "test"])
     nv = pd.read_csv(args.splits / "normal_val.csv")
     nt = pd.read_csv(args.splits / "normal_test.csv")
