@@ -8,11 +8,11 @@ reviewer, while keeping false alarms on normal chat under 2%.
 
 | Folder | Contents |
 |---|---|
-| `src/` | `prepare_data.py` (cleaning), `keyword_rules.py` (baseline 1 and training labels), `build_splits.py` (pool + splits), `train_lr.py` (TF-IDF logistic regression, baseline 2) |
+| `src/` | `prepare_data.py` (cleaning), `keyword_rules.py` (baseline 1 and training labels), `build_splits.py` (pool + splits), `train_lr.py` (TF-IDF logistic regression, baseline 2), `llm_label.py` (two-LLM labeling, label sheets, agreement) |
 | `data/raw/` | Nazario_5, UCI SMS Spam Collection, DailyDialog (zipped) |
 | `data/processed/` | `messages.csv`: 92,686 cleaned messages |
 | `data/splits/` | 2,000-message keyword-labeled pool (train/val/test) and held-out normal messages |
 | `results/` | Baseline metrics and test predictions |
-| `annotation/` | 30-message pilot sheet for the annotation guide |
+| `annotation/` | 30 pilot messages; `llm_guide.md`, the annotation guide as given to the labeling LLMs |
 
 Setup and run order: see `CLAUDE.md` (Commands section). Every step is seeded; reruns are identical.

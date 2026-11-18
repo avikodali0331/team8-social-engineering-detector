@@ -4,7 +4,7 @@ Social Engineering Detector (Team 8): load, clean, and unify the source datasets
 Output: one table of short messages with columns
     msg_id, text, source, source_label, group_id, n_words
 
-    source        nazario | sms | dailydialog | trec07
+    source        nazario | sms | dailydialog
     source_label  phishing | legit_email | spam | ham | chat
     group_id      the original email / dialogue / SMS the message came from.
                   Split by group_id so chunks of one email never land in both
@@ -16,7 +16,6 @@ Usage:
         --sms      raw/sms/SMSSpamCollection \
         --dailydialog raw/dd \
         --out      processed/messages.csv
-    # optional: --trec07 raw/naz/email_text.csv   (lowercased, no punctuation; off by default)
 
 Requires: pandas, datasketch  (pip install pandas datasketch)
 """
@@ -213,17 +212,6 @@ def load_dailydialog(folder: Path) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-def load_trec07(path: Path) -> pd.DataFrame:
-    df = pd.read_csv(path)
-    rows = []
-    for idx, r in df.iterrows():
-        label = "spam" if r["label"] == 1 else "ham"
-        for k, piece in enumerate(chunk_email(str(r["text"]))):
-            rows.append(dict(text=piece, source="trec07", source_label=label,
-                             group_id=f"trec_{idx}", part=k))
-    return pd.DataFrame(rows)
-
-
 # ---------------------------------------------------------------- dedup
 
 def dedup_key(text: str) -> str:
@@ -261,13 +249,10 @@ def main():
     ap.add_argument("--nazario", type=Path, required=True)
     ap.add_argument("--sms", type=Path, required=True)
     ap.add_argument("--dailydialog", type=Path, required=True, help="folder with train/validation/test.csv")
-    ap.add_argument("--trec07", type=Path, default=None, help="optional email_text.csv")
     ap.add_argument("--out", type=Path, required=True)
     args = ap.parse_args()
 
     parts = [load_nazario(args.nazario), load_sms(args.sms), load_dailydialog(args.dailydialog)]
-    if args.trec07:
-        parts.append(load_trec07(args.trec07))
     df = pd.concat(parts, ignore_index=True)
     log = {"raw_messages": df.groupby("source_label").size().to_dict()}
 

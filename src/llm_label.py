@@ -8,19 +8,19 @@ say no, that is the consensus label; anything else is left blank for a person.
 
 Subcommands
   label      call the models; results go to <run>/<provider>.jsonl (resumable)
-  merge      combine both models -> consensus.csv (+ per-model label CSVs);
+  merge      combine both models -> consensus.csv (+ per-model label CSVs) and
+             review.csv (rows a person must decide; --exclude drops the blind-check set);
              with --pool-out, also a pool.csv-shaped file with consensus labels
+  sheets     blind labeling sheets, one per person, every signal pre-filled 0
   agreement  Cohen's kappa per signal between any two label files
-             (human vs human, human vs LLM, LLM vs LLM)
+             (human vs human, human vs LLM consensus, LLM vs LLM)
 
-Uses
-  * pool (train/val/test): consensus labels replace the keyword labels for training.
-  * 190 of the 250 test messages: pre-labels; a person checks every row, closely
-    where needs_review = 1.
-  * pilot and the 60 kappa messages: label by hand FIRST, then run this and compare.
+Labeling plan (CLAUDE.md): LLMs label the pilot, pool and 250 test set. People review
+the pilot together, blind-label 60 of the 250 (before opening any LLM output for the
+250), and decide the review.csv rows of the other 190.
 
 Rules (CLAUDE.md): never change the guide or this prompt because of results on the
-250 hand-labeled messages. Each run records the guide's hash; a resumed run refuses
+250 test messages. Each run records the guide's hash; a resumed run refuses
 to mix labels made from different guide versions.
 
 Examples (PowerShell, PYTHONPATH=src):
@@ -48,6 +48,7 @@ SIGNALS = TRAINED + PROBE
 CHOICES = ["yes", "no", "unsure"]
 PROVIDERS = ["claude", "openai"]
 PROMPT_VERSION = "v1"
+SEED = 8
 DEFAULT_CLAUDE_MODEL = "claude-opus-5-5"
 
 _SIGNAL_SCHEMA = {
@@ -324,7 +325,15 @@ def cmd_merge(args):
         frame.to_csv(run / f"{p}_labels.csv", index=False)
     cons.to_csv(run / "consensus.csv", index=False)
 
-    print(f"\nconsensus.csv: {len(cons)} messages, {cons.needs_review.sum()} need review")
+    review = cons[cons.needs_review == 1]
+    if args.exclude:
+        hidden = set(pd.read_csv(args.exclude, dtype={"msg_id": str}).msg_id)
+        review = review[~review.msg_id.isin(hidden)]
+        print(f"review.csv leaves out the {len(hidden)} messages in {args.exclude}")
+    review[["msg_id", "text"] + SIGNALS + ["review_notes"]].to_csv(run / "review.csv", index=False)
+
+    print(f"\nconsensus.csv: {len(cons)} messages, {cons.needs_review.sum()} need review; "
+          f"review.csv: {len(review)} rows (fill the blank signal cells with 1 or 0)")
     print(agreement_table(per[PROVIDERS[0]], per[PROVIDERS[1]]).to_string(index=False))
 
     if args.pool_out:
@@ -340,6 +349,37 @@ def cmd_merge(args):
         print(f"\n{args.pool_out}: {len(pool)} rows with full consensus on the 5 trained signals; "
               f"dropped {len(dropped)} ({by})")
         print("positives per signal:", {s: int(pool[s].sum()) for s in TRAINED})
+
+
+# ------------------------------------------------------------------ sheets
+def cmd_sheets(args):
+    df = pd.read_csv(args.input, dtype={"msg_id": str})
+    if args.n and args.n < len(df):
+        if "source_label" in df:
+            from sklearn.model_selection import train_test_split
+            df, _ = train_test_split(df, train_size=args.n, stratify=df.source_label, random_state=SEED)
+        else:
+            df = df.sample(args.n, random_state=SEED)
+    df = df.sample(frac=1, random_state=SEED).reset_index(drop=True)  # same shuffled order for everyone
+
+    sheet = pd.DataFrame({"n": range(1, len(df) + 1), "msg_id": df.msg_id, "text": df.text})
+    for s in SIGNALS:
+        sheet[s] = 0
+    sheet["notes"] = ""
+    out = Path(args.out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    paths = [out.parent / f"{out.name}_{name}.csv" for name in args.names]
+    existing = [p for p in paths if p.exists()]
+    if existing and not args.force:
+        sys.exit(f"{', '.join(map(str, existing))} already exist (they may hold labels); "
+                 "use --force to overwrite")
+    for p in paths:
+        sheet.to_csv(p, index=False)
+    print(f"{len(sheet)} messages -> " + ", ".join(map(str, paths)))
+    if "source_label" in df:
+        print("by source:", df.source_label.value_counts().to_dict())
+    print("Each person fills only their own sheet, without seeing the other's or any LLM output:\n"
+          "  every signal starts at 0; type 1 where the message shows it; clear the cell if unsure.")
 
 
 # ------------------------------------------------------------------ agreement
@@ -406,7 +446,16 @@ def main():
     p.add_argument("--input", required=True, help="the same CSV given to label")
     p.add_argument("--run", required=True)
     p.add_argument("--pool-out", help="write a pool.csv-shaped file with consensus labels")
+    p.add_argument("--exclude", help="CSV with msg_id (e.g. a blind-check sheet) to leave out of review.csv")
     p.set_defaults(func=cmd_merge)
+
+    p = sub.add_parser("sheets", help="blind labeling sheets, pre-filled with 0")
+    p.add_argument("--input", required=True, help="CSV with msg_id and text (source_label used to stratify)")
+    p.add_argument("--n", type=int, help="sample this many messages (default: all)")
+    p.add_argument("--names", nargs="+", required=True, help="one sheet per person, e.g. avi vatsal")
+    p.add_argument("--out", required=True, help="path prefix, e.g. annotation/check60")
+    p.add_argument("--force", action="store_true", help="overwrite existing sheets")
+    p.set_defaults(func=cmd_sheets)
 
     p = sub.add_parser("agreement", help="Cohen's kappa per signal between two label files")
     p.add_argument("--a", required=True)
