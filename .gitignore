@@ -2,3 +2,4 @@ data/raw/*/
 results/*.joblib
 __pycache__/
 .venv/
+results/*/adapter/

@@ -6,7 +6,8 @@ Flags which of eight scam signals a short message shows (urgency, fake authority
 
 | Folder | Contents |
 |---|---|
-| `src/` | `prepare_data.py` (cleaning), `keyword_rules.py` (baseline 1 and training labels), `build_splits.py` (pool + splits), `sample_test250.py` (250-message primary test set), `train_lr.py` (TF-IDF logistic regression, baseline 2), `llm_label.py` (labeling in the Claude and ChatGPT apps: batches, reply checking, consensus, label sheets, agreement) |
+| `src/` | `prepare_data.py` (cleaning), `keyword_rules.py` (baseline 1 and training labels), `build_splits.py` (pool + splits), `sample_test250.py` (250-message primary test set), `train_lr.py` (TF-IDF logistic regression, baseline 2), `qwen_prompt.py` (Qwen zero-shot / few-shot yes-no scoring, thresholds, evaluation), `train_lora.py` (LoRA fine-tune with a classification head), `llm_label.py` (labeling in the Claude and ChatGPT apps: batches, reply checking, consensus, label sheets, agreement) |
+| `notebooks/` | `qwen_colab.ipynb`: few-shot and LoRA runs on a Colab GPU |
 | `data/raw/` | Nazario_5, UCI SMS Spam Collection, DailyDialog (zipped) |
 | `data/processed/` | `messages.csv`: 92,691 cleaned messages |
 | `data/splits/` | 2,000-message keyword-labeled pool (train/val/test), held-out normal messages, and the 250-message test set |
