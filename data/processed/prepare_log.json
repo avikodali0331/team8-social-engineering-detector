@@ -8,24 +8,24 @@
   },
   "after_cleaning": {
     "chat": 97206,
-    "ham": 4709,
-    "legit_email": 6241,
+    "ham": 4711,
+    "legit_email": 6242,
     "phishing": 6446,
     "spam": 744
   },
   "after_exact_dedup": {
-    "chat": 77776,
-    "ham": 4420,
-    "legit_email": 5639,
+    "chat": 77775,
+    "ham": 4423,
+    "legit_email": 5640,
     "phishing": 5115,
     "spam": 598
   },
   "after_near_dedup": {
     "chat": 77405,
-    "ham": 4415,
-    "legit_email": 5593,
-    "phishing": 4712,
-    "spam": 561
+    "ham": 4418,
+    "legit_email": 5595,
+    "phishing": 4710,
+    "spam": 563
   },
   "final_words_median_by_label": {
     "chat": 10.0,
@@ -35,10 +35,10 @@
     "spam": 25.0
   },
   "final_groups_by_label": {
-    "chat": 12980,
-    "ham": 4415,
+    "chat": 12978,
+    "ham": 4418,
     "legit_email": 1141,
-    "phishing": 1476,
-    "spam": 561
+    "phishing": 1471,
+    "spam": 563
   }
 }

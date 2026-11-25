@@ -41,8 +41,9 @@ Raw zips in `data/raw/` (unzip each into `data/raw/naz`, `data/raw/sms`, `data/r
 Nazario_5 (3,065 emails: 1,565 phishing / 1,500 legit; Kaggle file also has TREC07, unused),
 UCI SMS Spam Collection (5,574: 747 spam / 4,827 ham), DailyDialog (102,979 utterances, 13,118 dialogues).
 
-`src/prepare_data.py` → `data/processed/messages.csv`: 92,686 messages
-(phishing 4,712 · legit email 5,593 · spam 561 · ham 4,415 · chat 77,405).
+`src/prepare_data.py` → `data/processed/messages.csv`: 92,691 messages
+(phishing 4,710 · legit email 5,595 · spam 563 · ham 4,418 · chat 77,405). Rebuilt Nov 25; the Nov 18
+interim slides used the earlier build (92,686).
 Columns: msg_id, text, source, source_label, group_id, n_words.
 
 Cleaning decisions and why (keep them; each removes a shortcut that identifies the source):
@@ -55,19 +56,26 @@ Cleaning decisions and why (keep them; each removes a shortcut that identifies t
 - Quoted replies cut from legit emails. Emails split into ≤60-word chunks; subject is its own message.
 - Exact + near-duplicates removed (MinHash LSH, 0.8). TREC07 not used (lowercased, no punctuation).
 - Phone numbers are kept: they are real spam cues.
+- HTML entities decoded and leftover HTML tags stripped (Nov 25). The SMS corpus's placeholders
+  (`&lt;#&gt;` in 192 ham messages and no other source, `<DECIMAL>`, `<TIME>`) become ordinary values.
+  Typed-out credentials ("PASSWORD: …", "User Id is: …") are masked as `<SECRET>`.
 
 ## Splits — `src/build_splits.py` → `data/splits/`
 - `pool.csv`: 2,000 messages (800 phishing, 450 spam, 250 legit, 250 ham, 250 chat), keyword-labeled,
-  `split` column = train 1,600 / val 200 / test 200. Grouped by `group_id` (chunks of one email or
-  dialogue never cross splits), stratified by signal.
+  `split` column = train 1,599 / val 200 / test 201. Grouped by `group_id` (chunks of one email or
+  dialogue never cross splits), stratified by signal. Rules-v2 positives in train: URG 177, AUTH 233,
+  INFO 148, GIFT 116, TGTBT 89.
 - `normal_val.csv` / `normal_test.csv`: 1,000 + 1,000 held-out SMS ham + DailyDialog for false alarms.
-- The 30 pilot messages (`annotation/`) and their whole groups are excluded from everything.
-- `test250.csv` (`src/sample_test250.py`): the primary test set, 250 messages from unused groups
+- The 30 pilot messages (`annotation/`) and their whole groups are excluded from everything. They are
+  matched by text, dedup key or near-duplicate (`find_pilot_groups`), because a rerun of the cleaning can
+  keep a different copy of a duplicate (one pilot spam did; 31 groups are excluded). The pilot's own
+  msg_ids (in `annotation/` and `data/llm_labels/pilot`) are from the Nov 17 build.
+- `test250.csv` (`src/sample_test250.py`): the primary test set, 250 messages from 244 unused groups
   (phishing 100, all 105 remaining spam, legit 15, ham 15, chat 15), picked by source only (no rule or
-  model scores, so it doesn't favor the rules), shuffled. Keyword-rule estimate of positives: URG 42,
-  AUTH 28, INFO 21, GIFT 29, TGTBT 25; the rules miss many real info requests, so app labels should
-  give more. If a signal ends < 25 after labeling, top up with unused phishing before any method is scored.
-  Refuses to overwrite once it exists (`--force`).
+  model scores, so it doesn't favor the rules), shuffled. Resampled Nov 25 after the rebuild, before any
+  labeling. Rules-v2 estimate of positives: URG 45, AUTH 31, INFO 23, GIFT 22, TGTBT 24. The rules
+  under-count, so app labels should give more. If a signal ends < 25 after labeling, top up with unused
+  phishing before any method is scored (no spam is left). Refuses to overwrite once it exists (`--force`).
 
 ## Labeling plan — `src/llm_label.py` (decided Nov 18)
 Claude and ChatGPT only make labels (they stand in for annotators); they are never one of the compared
@@ -106,15 +114,19 @@ Consensus = both apps say 1 or both say 0; anything else is blank and goes to a 
 - The 60 blind-check messages are labeled by both people before anyone looks at app labels for the 250.
 - The 250 test set (which contains the 60 check set) and the 50 probes must be disjoint from the pool,
   the normal sets and the pilot.
-- If the cleaning changes, rerun all four scripts (prepare, splits, test250, LR); msg_ids shift, so match pilot messages by text.
+- If the cleaning changes, rerun all four scripts (prepare, splits, test250, LR) and remake the blank
+  sheets; msg_ids shift. Never once the 250 is being labeled.
+- Keyword rules are frozen at v2 (`annotation/rules_changelog.md`); no changes after labeling starts.
 
-## Status (Nov 17)
-Done: cleaning, keyword rules v1, pool + splits, LR baseline.
-LR on the 200-message keyword test split: macro P 0.87 / R 0.48 / F1 0.59; micro F1 0.61;
-false alarms on 1,000 held-out normal messages: LR 0.1%, rules 0.5%. Train log loss ~0.02 vs val
-~0.08–0.17 (overfitting). An earlier sample gave macro F1 0.66: with 12–21 positives per signal the
-test split is noisy. On the keyword split the rules score perfectly by construction; compare methods
-on the 250 test set. The LR often catches real signals the rules miss ("enter the link below: Login").
+## Status (Nov 25)
+Done: cleaning, keyword rules v2, pool + splits, LR baseline, 250 test set, blank blind sheets.
+LR (rules-v2 labels) on the 201-message keyword test split: macro P 0.85 / R 0.59 / F1 0.66; micro
+F1 0.70; false alarms on 1,000 held-out normal messages: LR 0.1%, rules 0.3%. Train log loss
+~0.02–0.04 vs val ~0.05–0.24 (overfitting). With 11–32 positives per signal the split is noisy.
+On the keyword split the rules score perfectly by construction; compare methods on the 250 test set.
+(Nov 18 interim numbers, from rules v1 and the earlier build: macro F1 0.59, rules 0.5% false alarms.)
+Side experiment parked on local branch `experiment/large-train` (LR on 81k keyword-labeled messages;
+built on the old data, rerun before using).
 
 Built Nov 18: `src/llm_label.py` (app workflow) + `annotation/llm_guide.md`.
 
@@ -124,9 +136,10 @@ on 27/30 messages (kappa 1.00 URG/INFO/GIFT, 0.90 AUTH; no TGTBT or probe-only p
 disagreements became rulings (AUTH brand notice, GIFT incoming-payment subject, TGTBT prize-draw entry),
 added to the guide doc's decision log and `llm_guide.md`. Models: Claude Opus 5.5 (High effort), GPT-6 Thinking (High).
 
-Guide frozen after the pilot rulings. 250 test set sampled Nov 18 (`data/splits/test250.csv`).
+Guide frozen after the pilot rulings. Nov 25 rebuild: cleaning fix (HTML, SMS placeholders,
+credentials) + rules v2, then splits, 250 test set, LR and blank sheets remade. Data and rules frozen.
 
-Not started (in order): blind-label 60 (`sheets`), kappa,
+Not started (in order): blind-label 60 (sheets in `annotation/`), kappa,
 settle → apps label the 250 → adjudicate `review.csv` (190) → assemble final test labels (not written
 yet) → 50 probes (Vatsal) → zero-shot → few-shot → LoRA.
 

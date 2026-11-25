@@ -7,7 +7,7 @@
     "chat": 15,
     "ham": 15
   },
-  "groups": 248,
+  "groups": 244,
   "groups_shared_with": {
     "pool": 0,
     "normal_val": 0,
@@ -15,14 +15,16 @@
     "pilot": 0
   },
   "keyword_rule_positives_estimate": {
-    "urgency": 42,
-    "fake_authority": 28,
-    "info_request": 21,
-    "gift_offer": 29,
-    "too_good_to_be_true": 25
+    "urgency": 45,
+    "fake_authority": 31,
+    "info_request": 23,
+    "gift_offer": 22,
+    "too_good_to_be_true": 24
   },
   "signals_below_target_by_rules": [
-    "info_request"
+    "info_request",
+    "gift_offer",
+    "too_good_to_be_true"
   ],
-  "messages_with_no_rule_signal": 151
+  "messages_with_no_rule_signal": 152
 }

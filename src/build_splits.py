@@ -18,17 +18,38 @@ Usage:
 """
 import argparse
 import json
+import re
 from pathlib import Path
 
 import pandas as pd
 from sklearn.model_selection import StratifiedGroupKFold
 
 from keyword_rules import SIGNALS, label_frame
+from prepare_data import NEAR_DUP_THRESHOLD, dedup_key
 
 SEED = 8
 POOL_QUOTAS = {"phishing": 800, "spam": 450, "legit_email": 250, "ham": 250, "chat": 250}
 MAX_PER_GROUP = {"phishing": 2}  # everything else: 1
 NORMAL_HELDOUT = 1000            # per held-out normal set
+
+
+def _shingles(text: str) -> set:
+    words = re.sub(r"[^a-z0-9<> ]+", " ", str(text).lower()).split()
+    return {" ".join(words[i:i + 3]) for i in range(len(words) - 2)}
+
+
+def find_pilot_groups(msgs: pd.DataFrame, pilot_texts) -> set:
+    """Groups holding a pilot message or a near-copy of one. Matching by exact text alone
+    misses a pilot message when a rerun of the cleaning keeps a different copy of a
+    duplicate (e.g. the same spam with different capitalization)."""
+    pilot_keys = {dedup_key(t) for t in pilot_texts}
+    pilot_sh = [s for s in (_shingles(t) for t in pilot_texts) if len(s) >= 6]
+    groups = set(msgs.loc[msgs.text.isin(set(pilot_texts)) | msgs.text.map(dedup_key).isin(pilot_keys), "group_id"])
+    for text, group in zip(msgs.text, msgs.group_id):
+        sh = _shingles(text)
+        if len(sh) >= 6 and any(len(sh & p) / len(sh | p) >= NEAR_DUP_THRESHOLD for p in pilot_sh):
+            groups.add(group)
+    return groups
 
 
 def sample_pool(msgs: pd.DataFrame) -> pd.DataFrame:
@@ -57,8 +78,7 @@ def main():
     args.out.mkdir(parents=True, exist_ok=True)
 
     msgs = pd.read_csv(args.messages)
-    pilot_texts = set(pd.read_csv(args.pilot)["text"])
-    pilot_groups = set(msgs.loc[msgs.text.isin(pilot_texts), "group_id"])
+    pilot_groups = find_pilot_groups(msgs, pd.read_csv(args.pilot)["text"].tolist())
     available = msgs[~msgs.group_id.isin(pilot_groups)]
 
     pool = label_frame(sample_pool(available))

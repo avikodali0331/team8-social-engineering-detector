@@ -7,40 +7,40 @@
     "chat": 250
   },
   "split_sizes": {
-    "train": 1600,
-    "val": 200,
-    "test": 200
+    "train": 1599,
+    "test": 201,
+    "val": 200
   },
   "positives_by_split": {
     "train": {
-      "urgency": 147,
-      "fake_authority": 180,
-      "info_request": 135,
-      "gift_offer": 101,
-      "too_good_to_be_true": 92
+      "urgency": 177,
+      "fake_authority": 233,
+      "info_request": 148,
+      "gift_offer": 116,
+      "too_good_to_be_true": 89
     },
     "val": {
-      "urgency": 19,
-      "fake_authority": 23,
-      "info_request": 16,
-      "gift_offer": 9,
-      "too_good_to_be_true": 12
+      "urgency": 22,
+      "fake_authority": 30,
+      "info_request": 18,
+      "gift_offer": 14,
+      "too_good_to_be_true": 11
     },
     "test": {
-      "urgency": 15,
-      "fake_authority": 21,
-      "info_request": 17,
-      "gift_offer": 13,
-      "too_good_to_be_true": 12
+      "urgency": 23,
+      "fake_authority": 32,
+      "info_request": 19,
+      "gift_offer": 16,
+      "too_good_to_be_true": 11
     }
   },
   "messages_with_no_signal_by_split": {
-    "train": 1154,
-    "val": 144,
-    "test": 142
+    "train": 1071,
+    "val": 134,
+    "test": 134
   },
   "groups_shared_across_splits": 0,
   "normal_val": 1000,
   "normal_test": 1000,
-  "pilot_groups_excluded": 30
+  "pilot_groups_excluded": 31
 }

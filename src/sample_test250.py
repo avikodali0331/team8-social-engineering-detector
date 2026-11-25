@@ -23,6 +23,7 @@ from pathlib import Path
 
 import pandas as pd
 
+from build_splits import find_pilot_groups
 from keyword_rules import SIGNALS, label_frame
 
 SEED = 8
@@ -33,12 +34,11 @@ COLUMNS = ["msg_id", "text", "source", "source_label", "group_id", "n_words"]
 
 
 def used_groups(msgs: pd.DataFrame, splits: Path, pilot: Path) -> dict:
-    pilot_texts = set(pd.read_csv(pilot)["text"])
     return {
         "pool": set(pd.read_csv(splits / "pool.csv")["group_id"]),
         "normal_val": set(pd.read_csv(splits / "normal_val.csv")["group_id"]),
         "normal_test": set(pd.read_csv(splits / "normal_test.csv")["group_id"]),
-        "pilot": set(msgs.loc[msgs.text.isin(pilot_texts), "group_id"]),
+        "pilot": find_pilot_groups(msgs, pd.read_csv(pilot)["text"].tolist()),
     }
 
 

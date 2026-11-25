@@ -22,6 +22,7 @@ Requires: pandas, datasketch  (pip install pandas datasketch)
 import argparse
 import ast
 import hashlib
+import html
 import io
 import json
 import re
@@ -46,11 +47,41 @@ URL_RE = re.compile(r"(https?://\S+|www\.\S+)", re.I)
 # bare domains like "monkey.org" or "paypal.com/login" (Nazario's inbox domain leaked through otherwise)
 DOMAIN_RE = re.compile(r"\b[\w-]+(\.[\w-]+)*\.(com|org|net|edu|gov|io|info|biz|co\.uk|uk|us|ca|de|ru|br)\b(/\S*)?", re.I)
 EMAIL_RE = re.compile(r"\b[\w.+-]+@[\w-]+\.[\w.-]+\b")
+# Leftover HTML in emails. Only real tag names, so "<Forwarded from 88877>" in an SMS survives.
+HTML_TAG_RE = re.compile(
+    r"</?(a|b|i|u|p|br|hr|em|strong|font|div|span|center|table|tbody|thead|tr|td|th|ul|ol|li|img|"
+    r"html|head|body|meta|title|style|script|link|h[1-6])\b[^<>]{0,300}>", re.I)
+# The SMS corpus replaced numbers, times, links and emails with placeholders ("&lt;#&gt;" in 192
+# ham messages and no other source). Put back ordinary values so they can't mark the source.
+SMS_PLACEHOLDERS = [(re.compile(r"<#>"), "10"), (re.compile(r"<DECIMAL>"), "2.5"),
+                    (re.compile(r"<TIME>"), "10:30"), (re.compile(r"<URL>"), "www.example.com"),
+                    (re.compile(r"<EMAIL>"), "name@example.com")]
+# Credentials typed out in emails ("PASSWORD: DAVISD84259"): keep the word, mask the value.
+SECRET_RE = re.compile(r"\b(password|passwd|pwd|passcode|pin|user ?name|user ?id|login)(\s+is)?\s*[:=]\s*(?!<)[^\s<]+",
+                       re.I)
+
+
+def strip_markup(text: str) -> str:
+    """Decode HTML entities, restore SMS placeholders, drop HTML tags."""
+    for _ in range(3):  # &lt; &gt; &amp; &nbsp; &#8220; ..., some double-encoded (&amp;amp;)
+        decoded = html.unescape(text)
+        if decoded == text:
+            break
+        text = decoded
+    for pat, value in SMS_PLACEHOLDERS:
+        text = pat.sub(value, text)
+    return HTML_TAG_RE.sub(" ", text)
+
+
+def mask_secrets(text: str) -> str:
+    """Run after URL/email masking, so "Login: <URL>" keeps its link placeholder."""
+    return SECRET_RE.sub(lambda m: f"{m.group(1)}{m.group(2) or ''}: <SECRET>", text)
 
 
 def normalize(text: str) -> str:
     """Same cleaning for every source, so formatting can't reveal the source."""
-    text = unicodedata.normalize("NFKC", str(text))  # nbsp -> space, fancy forms -> plain
+    text = strip_markup(str(text))
+    text = unicodedata.normalize("NFKC", text)  # nbsp -> space, fancy forms -> plain
     text = ZERO_WIDTH.sub("", text)
     text = text.translate(CURLY)  # one apostrophe/quote style for every source
     # Mask emails and URLs. Nazario phishing mentions the collector's own inbox
@@ -58,6 +89,7 @@ def normalize(text: str) -> str:
     text = EMAIL_RE.sub("<EMAIL>", text)
     text = URL_RE.sub("<URL>", text)
     text = DOMAIN_RE.sub("<URL>", text)
+    text = mask_secrets(text)
     return re.sub(r"\s+", " ", text).strip()
 
 
