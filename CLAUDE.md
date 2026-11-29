@@ -147,20 +147,22 @@ val; probe-only signals start at 0.5, then all 8 capped jointly at 2% on normal_
 a proposal pending Avi + Vatsal); `evaluate` scores one set with frozen thresholds. Runs on the local RTX
 2060 (6 GB): Qwen2.5-0.5B scores ~35 prompts/s in fp16; batched = unbatched within 0.006; greedy answers
 match score > 0.5 on 12/12.
-Zero-shot 1.5B on validation (Nov 25, local RTX 2060, fp16, batch 4; val 92 s, normal_val 434 s;
-batch 16 ran out of GPU memory with other apps open): `results/zeroshot/` (scores_val, scores_normal_val,
-thresholds.json). The model says Yes too often: share of normal_val scored > 0.5 is 7–36% for the trained
-signals, 17% age_probing, 13% secrecy. Ranking vs keyword labels on pool val: AUC 0.71 (AUTH) to
-0.93 (GIFT), AP 0.31–0.61. Thresholds end at 0.95–0.999. At those thresholds, val P/R: URG 0.83/0.23,
-AUTH 1.00/0.03, INFO 1.00/0.11, GIFT 0.80/0.29, TGTBT 0.45/0.82 (precision rule not met). normal_val
-2.0%, mostly age_probing (10) and secrecy (12) flags. Thresholds sit near 1, so each method's sets must be
-scored on the same hardware and dtype. Test sets not scored yet.
+A local 1.5B zero-shot validation run (Nov 25, RTX 2060) was discarded on Nov 29; all Qwen runs are done on
+Colab. What it showed, to check against the Colab run: the model says Yes too often, so thresholds end
+near 1 (0.95–0.999) and each method's sets must be scored on the same hardware and dtype.
 LLM deps: `requirements-llm.txt` (CUDA torch from the PyTorch index, then transformers, accelerate, peft).
 
-Built Nov 25, for Colab (`notebooks/qwen_colab.ipynb`: clones the private repo with a `GITHUB_TOKEN` Colab
-secret, runs few-shot + LoRA on validation, a guarded once-only test cell, saves to Drive and optionally pushes).
-Zero-shot stays local; few-shot and LoRA run on Colab (the local 6 GB card is too tight). Keep each method's sets
-on one GPU type.
+Decided Nov 27: the whole experiment runs on Colab (Pro), in three notebooks in `notebooks/`. Each clones the
+private repo with a `GITHUB_TOKEN` Colab secret and saves results to Drive + optionally commits them (`save()`):
+- `01_data_and_baselines` (CPU): rebuilds the data into `/content/rebuild` and compares it with the committed
+  data (never overwrites it; Nov 27 local run: all 5 files identical), then reruns the rules + LR baselines.
+- `02_qwen_validation` (GPU): zero-shot, few-shot, LoRA on pool val + normal_val, then `tune` for each.
+- `03_test_scoring` (GPU, same GPU type as 02): Part A pool test + normal_test for the 3 Qwen methods and a
+  comparison table (`results/comparison_pool_test.csv`); Part B test250/probes behind `RUN_B`, waiting for the
+  final labels file and for rules/LR scoring on the 250 (to be added with the label-assembly script).
+Guards in the scripts: scoring a test set needs `thresholds.json`; `tune` and LoRA `train` refuse once a test set
+is scored in that folder; scoring refuses a GPU type different from the one recorded (`--allow-other-gpu`).
+Labeling (app batches, sheets, agreement) stays on the laptop: it's file work around the chat apps.
 - Few-shot (`qwen_prompt.py score --shots 8 --out results/fewshot`): per trained signal 4 Yes + 4 No examples
   from the pool's train split by keyword label (seed 8, ≤ 40 words; 2 of the No examples from phishing/spam).
   Probe-only examples come from `data/fewshot/probe_examples.csv` (signal, text, label; not written yet, who
@@ -169,12 +171,13 @@ on one GPU type.
   dropout 0.05 on q/k/v/o, SEQ_CLS head on the last token (5 outputs), BCEWithLogitsLoss, AdamW 2e-4, 4 epochs,
   batch 8, max 256 tokens, 6% warmup + linear decay. fp32 weights + autocast (bf16 on Ampere+, fp16 + loss
   scaling on T4). The kept epoch is the best macro AP on pool val. Adapter in `results/lora/adapter/`
-  (gitignored; Drive). GPU runs are seeded but not bit-identical.
+  (~17 MB, committed so notebook 03 can load it). GPU runs are seeded but not bit-identical.
 - Both tested end to end with Qwen2.5-0.5B on small subsets locally (head reload verified); not yet run on 1.5B.
 
 Not started (in order): blind-label 60 (sheets in `annotation/`), kappa,
 settle → apps label the 250 → adjudicate `review.csv` (190) → assemble final test labels (not written
-yet) → 50 probes (Vatsal) → few-shot and LoRA on Colab (validation) → score all test sets once.
+yet) → 50 probes (Vatsal) → notebook 02 (all Qwen methods, validation) → notebook 03 (test sets, once).
+Notebooks 01–02 can run any time (they touch no test set).
 
 Known limitations for the report: phishing emails date 2015–2022 but legit emails 1992–2008 (era
 vocabulary confound); keyword labels encode the rules' bias; small test sets; DailyDialog is scripted.
@@ -188,12 +191,11 @@ python src\prepare_data.py --nazario data\raw\naz\Nazario_5.csv --sms data\raw\s
 python src\build_splits.py --messages data\processed\messages.csv --pilot annotation\pilot_sample_labeling.csv --out data\splits
 python src\sample_test250.py --messages data\processed\messages.csv --splits data\splits --pilot annotation\pilot_sample_labeling.csv
 python src\train_lr.py --splits data\splits --out results
-# Qwen zero-shot (needs requirements-llm.txt; CUDA torch first: pip install torch --index-url https://download.pytorch.org/whl/cu124)
+# Qwen methods: run notebooks 02 and 03 on Colab; the commands they run (needs requirements-llm.txt):
 python src\qwen_prompt.py score --sets val normal_val --out results\zeroshot
 python src\qwen_prompt.py tune --out results\zeroshot
 python src\qwen_prompt.py score --sets test normal_test --out results\zeroshot   # after tune; test250/probes once labeled
 python src\qwen_prompt.py evaluate --out results\zeroshot --set test
-# Few-shot and LoRA: run notebooks\qwen_colab.ipynb on Colab (same commands, from the repo)
 python src\qwen_prompt.py score --sets val normal_val --shots 8 --out results\fewshot
 python src\train_lora.py train --out results\lora
 python src\train_lora.py score --out results\lora --sets val normal_val

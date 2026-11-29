@@ -199,9 +199,38 @@ def load_set(name: str, splits: Path, probes: Path) -> pd.DataFrame:
     return pd.read_csv(path)
 
 
+TEST_SETS = ("test", "normal_test", "test250", "probes")
+
+
+def current_device() -> str:
+    import torch
+    return torch.cuda.get_device_name(0) if torch.cuda.is_available() else "cpu"
+
+
+def scored_test_sets(out: Path) -> list:
+    """Test sets already scored in this results folder (after that, thresholds are frozen)."""
+    return [s for s in TEST_SETS if (out / f"scores_{s}.csv").exists()]
+
+
+def check_same_device(meta_path: Path, allow: bool):
+    """Thresholds can sit near 1, so all of one method's sets must be scored on one GPU type."""
+    if not meta_path.exists():
+        return
+    before = json.loads(meta_path.read_text()).get("device")
+    now = current_device()
+    if before and before != now and not allow:
+        raise SystemExit(f"{meta_path.parent} was scored on {before}, this machine has {now}. Use the same GPU "
+                         f"type for every set of a method (Colab: Runtime > Change runtime type), "
+                         f"or pass --allow-other-gpu and say so in the report.")
+
+
 def cmd_score(args):
     rule, defs = load_definitions(args.guide)
     args.out.mkdir(parents=True, exist_ok=True)
+    tests = [s for s in args.sets if s in TEST_SETS]
+    if tests and not (args.out / "thresholds.json").exists():
+        raise SystemExit(f"Run tune on validation before scoring test sets {tests}.")
+    check_same_device(args.out / "prompt_meta.json", args.allow_other_gpu)
     examples = (load_or_choose_examples(args.out, args.splits, args.shots, args.probe_examples)
                 if args.shots else {s: [] for s in ALL_SIGNALS})
     scorer = None
@@ -247,6 +276,9 @@ def apply_cap(th: dict, normal: pd.DataFrame, signals: list) -> tuple[dict, floa
 
 
 def cmd_tune(args):
+    done = scored_test_sets(args.out)
+    if done and (args.out / "thresholds.json").exists():
+        raise SystemExit(f"Thresholds in {args.out} are frozen: test sets {done} were already scored with them.")
     val = pd.read_csv(args.out / "scores_val.csv")
     nv = pd.read_csv(args.out / "scores_normal_val.csv")
     labels = load_set("val", args.splits, args.probes).set_index("msg_id").loc[val.msg_id]
@@ -304,6 +336,7 @@ def main():
     p.add_argument("--batch-size", type=int, default=16)
     p.add_argument("--shots", type=int, default=0, help="few-shot examples per signal (method 4: 8)")
     p.add_argument("--probe-examples", type=Path, default=PROBE_EXAMPLES)
+    p.add_argument("--allow-other-gpu", action="store_true", help="score on a different GPU type than before")
     p.add_argument("--limit", type=int, default=None, help="score only the first N messages (testing)")
     p.add_argument("--force", action="store_true")
     p.set_defaults(fn=cmd_score)

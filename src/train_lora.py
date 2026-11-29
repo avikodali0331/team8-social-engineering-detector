@@ -33,7 +33,7 @@ import numpy as np
 import pandas as pd
 
 from keyword_rules import SIGNALS as TRAINED
-from qwen_prompt import MODEL, load_set
+from qwen_prompt import MODEL, TEST_SETS, check_same_device, load_set, scored_test_sets
 
 SEED = 8
 TARGET_MODULES = ["q_proj", "k_proj", "v_proj", "o_proj"]
@@ -82,6 +82,10 @@ def predict(torch, model, tok, texts, batch_size, max_len, device, amp) -> np.nd
 def cmd_train(args):
     from peft import LoraConfig, TaskType, get_peft_model
     from sklearn.metrics import average_precision_score
+    done = scored_test_sets(args.out)
+    if done:
+        raise SystemExit(f"{args.out} already has test scores {done}; retraining now would tune on test. "
+                         f"Use a new --out folder only if the report says so.")
     torch, tok, model, device, amp, gpu = setup(args.model)
     cfg = LoraConfig(task_type=TaskType.SEQ_CLS, r=args.r, lora_alpha=args.alpha, lora_dropout=args.dropout,
                      target_modules=TARGET_MODULES)  # SEQ_CLS also trains the new head ("score")
@@ -148,6 +152,10 @@ def cmd_train(args):
 
 def cmd_score(args):
     from peft import PeftModel
+    tests = [s for s in args.sets if s in TEST_SETS]
+    if tests and not (args.out / "thresholds.json").exists():
+        raise SystemExit(f"Run qwen_prompt.py tune --out {args.out} before scoring test sets {tests}.")
+    check_same_device(args.out / "train_log.json", args.allow_other_gpu)
     torch, tok, model, device, amp, gpu = setup(args.model)
     model = PeftModel.from_pretrained(model, args.out / "adapter").to(device)
     for name in args.sets:
@@ -191,6 +199,7 @@ def main():
     p.add_argument("--sets", nargs="+", required=True)
     p.add_argument("--batch-size", type=int, default=16)
     p.add_argument("--force", action="store_true")
+    p.add_argument("--allow-other-gpu", action="store_true", help="score on a different GPU type than training")
     p.set_defaults(fn=cmd_score)
 
     args = ap.parse_args()
