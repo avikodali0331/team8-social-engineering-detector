@@ -174,7 +174,14 @@ Labeling (app batches, sheets, agreement) stays on the laptop: it's file work ar
   (~17 MB, committed so notebook 03 can load it). GPU runs are seeded but not bit-identical.
 - Both tested end to end with Qwen2.5-0.5B on small subsets locally (head reload verified); not yet run on 1.5B.
 
-Not started (in order): blind-label 60 (sheets in `annotation/`), kappa,
+Blind check 60 (Nov 29): Avi's sheet is filled, but kept off `main` until Vatsal pushes his. It was pushed
+briefly (f30a2ad), then a blank was committed over it; the labels are in Avi's local file and f30a2ad, and
+are restored with `git add annotation/check60_avi.csv` once Vatsal is done. Vatsal's first sheet (Nov 26) was
+the pre-rebuild Nov 18 sheet (only 1 of its 60 messages is in the current 60), so it can't be used for kappa.
+It's kept in `annotation/old/check60_vatsal_nov18build.csv`, and the current blank is back in
+`check60_vatsal.csv`. Vatsal labels it without opening Avi's sheet or f30a2ad. If he saw it, the report says so.
+
+Not started (in order): Vatsal labels the current 60, kappa,
 settle → apps label the 250 → adjudicate `review.csv` (190) → assemble final test labels (not written
 yet) → 50 probes (Vatsal) → notebook 02 (all Qwen methods, validation) → notebook 03 (test sets, once).
 Notebooks 01–02 can run any time (they touch no test set).
