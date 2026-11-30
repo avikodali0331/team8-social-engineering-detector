@@ -18,6 +18,8 @@ Subcommands
   sheets     blind labeling sheets, one per person, every signal pre-filled 0
   agreement  Cohen's kappa per signal between any two label files
              (human vs human, human vs LLM consensus, LLM vs LLM)
+  settle     one row per cell two people disagree on (or left blank), with a `final` column to fill together
+  final      agreed cells + the filled settle sheet -> one final label file (e.g. check60_final.csv)
 
 Workflow for one set (see CLAUDE.md for the full labeling plan):
   1. batches --input X.csv --run data/llm_labels/X
@@ -363,6 +365,79 @@ def cmd_agreement(args):
         table.to_csv(args.out, index=False)
 
 
+# ------------------------------------------------------------------ settling two people's labels
+def person(path) -> str:
+    """check60_avi.csv -> avi"""
+    return Path(path).stem.split("_")[-1]
+
+
+def paired_sheets(a_path, b_path):
+    a = pd.read_csv(a_path, dtype={"msg_id": str})
+    b = pd.read_csv(b_path, dtype={"msg_id": str})
+    if list(a.msg_id) != list(b.msg_id):
+        sys.exit(f"{a_path} and {b_path} don't list the same messages in the same order")
+    la, lb = load_label_file(a_path), load_label_file(b_path)
+    return a, la, lb
+
+
+def open_cells(la, lb) -> list:
+    """(row, signal) where the two people differ or either left the cell blank (unsure)."""
+    cells = []
+    for i in range(len(la)):
+        for s in SIGNALS:
+            x, y = la.at[i, s], lb.at[i, s]
+            if pd.isna(x) or pd.isna(y) or x != y:
+                cells.append((i, s))
+    return cells
+
+
+def cmd_settle(args):
+    a, la, lb = paired_sheets(args.a, args.b)
+    na, nb = person(args.a), person(args.b)
+    rows = []
+    for i, s in open_cells(la, lb):
+        fmt = lambda v: "" if pd.isna(v) else int(v)
+        rows.append({"n": a.at[i, "n"] if "n" in a else i + 1, "msg_id": a.at[i, "msg_id"], "text": a.at[i, "text"],
+                     "signal": s, na: fmt(la.at[i, s]), nb: fmt(lb.at[i, s]), "final": "", "ruling": ""})
+    out = Path(args.out)
+    if out.exists() and not args.force:
+        sys.exit(f"{out} exists (it may hold decisions); use --force to overwrite")
+    pd.DataFrame(rows).to_csv(out, index=False)
+    print(f"{len(rows)} cells to settle in {len({r['msg_id'] for r in rows})} messages -> {out}")
+    print("For each row, decide together from the guide: type 1 or 0 in `final`; when the guide didn't settle it,\n"
+          "write the rule you used in `ruling` and add it to the guide's decision log. Then run `final`.")
+
+
+def cmd_final(args):
+    a, la, lb = paired_sheets(args.a, args.b)
+    sheet = pd.read_csv(args.sheet, dtype={"msg_id": str, "final": str}, keep_default_na=False)
+    decided = {}
+    for r in sheet.itertuples():
+        if r.final.strip() not in ("0", "1"):
+            sys.exit(f"{args.sheet}: message {r.msg_id}, {r.signal}: final is {r.final!r}; use 1 or 0")
+        decided[(r.msg_id, r.signal)] = int(r.final)
+    need = {(a.at[i, "msg_id"], s) for i, s in open_cells(la, lb)}
+    if need - set(decided):
+        sys.exit(f"{args.sheet} is missing {len(need - set(decided))} open cells, e.g. {sorted(need - set(decided))[:3]}; "
+                 f"remake it with `settle --force` (decisions in it are lost) or add the rows")
+    if set(decided) - need:
+        sys.exit(f"{args.sheet} has rows that aren't open cells: {sorted(set(decided) - need)[:3]}")
+    final = a[["msg_id"] + (["text"] if "text" in a else [])].copy()
+    for s in SIGNALS:
+        final[s] = [decided.get((m, s), la.at[i, s]) for i, m in enumerate(a.msg_id)]
+        final[s] = final[s].astype(int)
+    out = Path(args.out)
+    if out.exists() and not args.force:
+        sys.exit(f"{out} exists; use --force to overwrite")
+    final.to_csv(out, index=False)
+    na, nb = person(args.a), person(args.b)
+    sheet_rows = sheet.assign(final=sheet.final.astype(int))
+    for name in (na, nb):
+        kept = int((pd.to_numeric(sheet_rows[name], errors="coerce") == sheet_rows.final).sum())
+        print(f"{name}: final agrees on {kept} of {len(sheet_rows)} settled cells")
+    print(f"{len(final)} messages -> {out}; rulings written: {int((sheet.ruling.str.strip() != '').sum())}")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -399,6 +474,21 @@ def main():
     p.add_argument("--b", required=True)
     p.add_argument("--out")
     p.set_defaults(func=cmd_agreement)
+
+    p = sub.add_parser("settle", help="one row per cell two people disagree on (or left blank), to decide together")
+    p.add_argument("--a", required=True, help="first person's sheet, e.g. annotation/check60_avi.csv")
+    p.add_argument("--b", required=True, help="second person's sheet")
+    p.add_argument("--out", required=True, help="e.g. annotation/check60_settle.csv")
+    p.add_argument("--force", action="store_true", help="overwrite an existing settle sheet")
+    p.set_defaults(func=cmd_settle)
+
+    p = sub.add_parser("final", help="agreed cells + settled cells -> final labels (e.g. check60_final.csv)")
+    p.add_argument("--a", required=True)
+    p.add_argument("--b", required=True)
+    p.add_argument("--sheet", required=True, help="the filled settle sheet")
+    p.add_argument("--out", required=True, help="e.g. annotation/check60_final.csv")
+    p.add_argument("--force", action="store_true")
+    p.set_defaults(func=cmd_final)
 
     args = ap.parse_args()
     args.func(args)

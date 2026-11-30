@@ -183,6 +183,10 @@ TGTBT 0.53 (raw agreement 0.83–0.90); no probe-only positives from either pers
 Avi/Vatsal: URG 20/12, AUTH 16/8, INFO 11/4, GIFT 14/8, TGTBT 6/11. 33 of 60 messages and 42 cells disagree.
 Avi marks more on four signals, Vatsal more on TGTBT, which suggests systematic differences in reading the guide.
 Settling them should add decision-log rulings.
+Settle sheet (`annotation/check60_settle.csv`, from `llm_label.py settle`): one row per open cell (42 cells,
+33 messages: URG 10, AUTH 10, INFO 9, TGTBT 7, GIFT 6), with columns avi, vatsal, final (1/0, decided together
+from the guide) and ruling (the rule used, when the guide didn't settle it; it goes into the decision log).
+`llm_label.py final` then writes `check60_final.csv` (agreed cells + settled cells); it refuses blank decisions.
 
 Not started (in order): settle → apps label the 250 → adjudicate `review.csv` (190) → assemble final test labels (not written
 yet) → 50 probes (Vatsal) → notebook 02 (all Qwen methods, validation) → notebook 03 (test sets, once).
@@ -216,6 +220,8 @@ python src\llm_label.py merge --input annotation\pilot_sample_labeling.csv --run
 # 250 test set: blind sheets are filled before anyone opens the app labels below
 python src\llm_label.py sheets --input data\splits\test250.csv --n 60 --names avi vatsal --out annotation\check60
 python src\llm_label.py agreement --a annotation\check60_avi.csv --b annotation\check60_vatsal.csv
+python src\llm_label.py settle --a annotation\check60_avi.csv --b annotation\check60_vatsal.csv --out annotation\check60_settle.csv
+python src\llm_label.py final --a annotation\check60_avi.csv --b annotation\check60_vatsal.csv --sheet annotation\check60_settle.csv --out annotation\check60_final.csv
 python src\llm_label.py batches --input data\splits\test250.csv --run data\llm_labels\test250
 python src\llm_label.py parse --run data\llm_labels\test250
 python src\llm_label.py merge --input data\splits\test250.csv --run data\llm_labels\test250 --exclude annotation\check60_avi.csv
