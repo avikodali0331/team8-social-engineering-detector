@@ -1,0 +1,18 @@
+{
+  "thresholds": {
+    "urgency": 0.99509,
+    "fake_authority": 0.90192,
+    "info_request": 0.99371,
+    "gift_offer": 0.97631,
+    "too_good_to_be_true": 0.23092
+  },
+  "precision_rule_met_on_val": {
+    "urgency": true,
+    "fake_authority": true,
+    "info_request": true,
+    "gift_offer": true,
+    "too_good_to_be_true": true
+  },
+  "false_alarm_rate_normal_val": 0.0,
+  "note": "trained signals: best F1 with precision >= 0.80 on pool val (keyword labels); probe-only: start at 0.5; then all raised until <= 2% of normal_val is flagged"
+}
