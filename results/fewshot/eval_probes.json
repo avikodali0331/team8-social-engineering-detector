@@ -1,0 +1,41 @@
+{
+  "set": "probes",
+  "subset": null,
+  "messages": 50,
+  "thresholds": {
+    "urgency": 0.99418,
+    "fake_authority": 0.6584300009999999,
+    "info_request": 0.76066,
+    "gift_offer": 0.92192,
+    "too_good_to_be_true": 0.99014,
+    "age_probing": 0.5,
+    "secrecy": 0.5,
+    "platform_migration": 0.5
+  },
+  "probe_signals": {
+    "age_probing": {
+      "precision": 1.0,
+      "recall": 0.909,
+      "f1": 0.952,
+      "positives": 11,
+      "flagged": 10,
+      "pr_auc": 0.986
+    },
+    "secrecy": {
+      "precision": 0.625,
+      "recall": 0.909,
+      "f1": 0.741,
+      "positives": 11,
+      "flagged": 16,
+      "pr_auc": 0.808
+    },
+    "platform_migration": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.667,
+      "positives": 12,
+      "flagged": 6,
+      "pr_auc": 0.882
+    }
+  }
+}
