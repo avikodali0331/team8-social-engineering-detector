@@ -333,7 +333,12 @@ errors" graphs the report asks for; train loss is vs keyword labels, val vs app 
 test250 macro F1/AP with intervals, figR4 per-signal F1, figR5 PR curves with the frozen operating points, figR6 false
 alarms, figR7 quality vs cost, figR8 probes; `tables.md` has the numbers.
 
-Next: report and slides (Dec 2 cohort report, Dec 9 talk, Dec 13 report).
+Cohort-report deck (Nov 30, for Dec 2; local only, report/slides/ is gitignored, not on GitHub): `report/slides/Team8_cohort_report.pptx` (15 slides + 3 appendix, made for upload to
+Google Slides), built by `report/slides/build_deck.js` (pptxgenjs) from slide versions of the figures
+(`report/slides/make_slide_figs.py` → `report/slides/figs/`, no figure titles/footnotes). Speaker notes name the presenter
+(Avi 1–3, 6–7, 9–11; Vatsal 4–5, 8, 12–14; both 15).
+
+Next: report and final talk (Dec 9 talk, Dec 13 report).
 
 Known limitations for the report: phishing emails date 2015–2022 but legit emails 1992–2008 (era
 vocabulary confound); keyword labels encode the rules' bias; small test sets; DailyDialog is scripted.
