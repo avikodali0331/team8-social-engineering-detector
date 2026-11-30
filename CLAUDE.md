@@ -118,7 +118,7 @@ Consensus = both apps say 1 or both say 0; anything else is blank and goes to a 
   sheets; msg_ids shift. Never once the 250 is being labeled.
 - Keyword rules are frozen at v2 (`annotation/rules_changelog.md`); no changes after labeling starts.
 
-## Status (Nov 25)
+## Status (Nov 29)
 Done: cleaning, keyword rules v2, pool + splits, LR baseline, 250 test set, blank blind sheets.
 LR (rules-v2 labels) on the 201-message keyword test split: macro P 0.85 / R 0.59 / F1 0.66; micro
 F1 0.70; false alarms on 1,000 held-out normal messages: LR 0.1%, rules 0.3%. Train log loss
@@ -158,8 +158,12 @@ private repo with a `GITHUB_TOKEN` Colab secret and saves results to Drive + opt
   data (never overwrites it; Nov 27 local run: all 5 files identical), then reruns the rules + LR baselines.
 - `02_qwen_validation` (GPU): zero-shot, few-shot, LoRA on pool val + normal_val, then `tune` for each.
 - `03_test_scoring` (GPU, same GPU type as 02): Part A pool test + normal_test for the 3 Qwen methods and a
-  comparison table (`results/comparison_pool_test.csv`); Part B test250/probes behind `RUN_B`, waiting for the
-  final labels file and for rules/LR scoring on the 250 (to be added with the label-assembly script).
+  comparison table (`results/comparison_pool_test.csv`); Part B behind `RUN_B`: retrains LR (deterministic, into
+  `/content/lr`, checked against `results/lr_results.json`; `*.joblib` is gitignored), scores rules + LR
+  (`score_baselines.py` → `results/baselines/`) and the 3 Qwen methods on test250 with
+  `data/labels/test250_final.csv`, then all five again on the 60 check messages alone (`--subset
+  annotation/check60_final.csv --tag check60`), and probes once labeled (Qwen only); tables
+  `results/comparison_test250.csv`, `results/comparison_check60.csv`.
 Guards in the scripts: scoring a test set needs `thresholds.json`; `tune` and LoRA `train` refuse once a test set
 is scored in that folder; scoring refuses a GPU type different from the one recorded (`--allow-other-gpu`).
 Labeling (app batches, sheets, agreement) stays on the laptop: it's file work around the chat apps.
@@ -207,8 +211,20 @@ Consensus vs `check60_final` (cells where consensus exists): agreement URG 0.93 
 INFO 1.00 (57), GIFT 0.95 (58), TGTBT 0.90 (60; kappa 0.64, humans 12 positives vs consensus 8); none below
 the 90% rule, TGTBT exactly at it. Optimistic for INFO, since the Nov 29 ruling came from the 60.
 
-Not started (in order): adjudicate `review.csv` (47 rows) → assemble final test labels (not written
-yet) → 50 probes (Vatsal) → notebook 02 (all Qwen methods, validation) → notebook 03 (test sets, once).
+review.csv adjudicated (Nov 29, Avi): 62 open cells decided. Final 250 labels (`src/assemble_test_labels.py` →
+`data/labels/test250_final.csv` + `_summary.json`): check60 rows from `check60_final`, review rows from `review.csv`,
+the rest from consensus; `label_source` column says which. It checks review.csv covers exactly the open rows outside
+the check set and changes no agreed cell. Sources: consensus 143, check60 60, review 47 (24.7% of the 190 app-labeled
+messages needed a person). Positives: URG 71, AUTH 70, INFO 47, GIFT 59, TGTBT 29, AGE 1, SEC 0, PLAT 0 (all trained
+signals ≥ 25, no top-up). Probe-only signals are effectively absent from the 250, so they are measured on the probes.
+Per-signal kappa table: `results/label_agreement.csv` (`src/label_agreement.py`).
+Scoring on labeled test sets: `src/score_baselines.py` (rules + LR, frozen) and `qwen_prompt.py evaluate` take
+`--labels`, `--subset`/`--tag` (e.g. the 60 alone); both refuse to overwrite a result (`--force`). Tested on the
+pool test split only (LR numbers equal `lr_results.json`). `train_lr.py` now pickles `train_lr.Features`
+(older model files load via a shim in score_baselines).
+
+Not started (in order): 50 probes (Vatsal) + probe few-shot examples + probe threshold policy → notebook 02 (all
+Qwen methods, validation) → notebook 03 (Part A, then Part B: test sets, once).
 Notebooks 01–02 can run any time (they touch no test set).
 
 Known limitations for the report: phishing emails date 2015–2022 but legit emails 1992–2008 (era
@@ -245,5 +261,11 @@ python src\llm_label.py batches --input data\splits\test250.csv --run data\llm_l
 python src\llm_label.py parse --run data\llm_labels\test250
 python src\llm_label.py merge --input data\splits\test250.csv --run data\llm_labels\test250 --exclude annotation\check60_avi.csv
 python src\llm_label.py agreement --a annotation\check60_final.csv --b data\llm_labels\test250\consensus.csv
+python src\label_agreement.py --out results\label_agreement.csv   # per-signal kappa table: human-human, Claude-ChatGPT, consensus-humans
+python src\assemble_test_labels.py   # final 250 labels -> data\labels\test250_final.csv (after review.csv is filled)
+# Test-set scoring (notebook 03 Part B, once, after thresholds are frozen):
+python src\score_baselines.py --set test250 --labels data\labels\test250_final.csv
+python src\score_baselines.py --set test250 --labels data\labels\test250_final.csv --subset annotation\check60_final.csv --tag check60
+python src\qwen_prompt.py evaluate --out results\zeroshot --set test250 --labels data\labels\test250_final.csv
 ```
 All steps use seed 8; reruns are identical.

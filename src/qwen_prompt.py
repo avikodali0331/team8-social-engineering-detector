@@ -299,23 +299,45 @@ def cmd_tune(args):
     print(json.dumps(out, indent=2))
 
 
+def probe_report(lab: pd.DataFrame, P: pd.DataFrame, sc: pd.DataFrame, signals: list) -> dict:
+    """Precision / recall / F1 for signals scored one by one (probe-only signals)."""
+    from sklearn.metrics import average_precision_score, precision_recall_fscore_support
+    out = {}
+    for s in signals:
+        y = lab[s].astype(int)
+        p, r, f, _ = precision_recall_fscore_support(y, P[s], average="binary", zero_division=0)
+        out[s] = {"precision": round(p, 3), "recall": round(r, 3), "f1": round(f, 3),
+                  "positives": int(y.sum()), "flagged": int(P[s].sum()),
+                  "pr_auc": round(average_precision_score(y, sc[s]), 3) if y.any() else None}
+    return out
+
+
 def cmd_evaluate(args):
     from train_lr import report
     th = json.loads((args.out / "thresholds.json").read_text())["thresholds"]
-    sc = pd.read_csv(args.out / f"scores_{args.set}.csv")
-    result = {"set": args.set, "thresholds": th}
+    sc = pd.read_csv(args.out / f"scores_{args.set}.csv", dtype={"msg_id": str})
+    if args.subset:
+        keep = set(pd.read_csv(args.subset, dtype={"msg_id": str}).msg_id)
+        sc = sc[sc.msg_id.isin(keep)].reset_index(drop=True)
+    result = {"set": args.set, "subset": str(args.subset) if args.subset else None, "messages": len(sc),
+              "thresholds": th}
+    P = pd.DataFrame({s: (sc[s] >= th[s]).astype(int) for s in th})
     if args.set.startswith("normal"):
-        flags = pd.DataFrame({s: sc[s] >= th[s] for s in th})
-        result["false_alarm_rate"] = round(float(flags.any(axis=1).mean()), 4)
-        result["flags_by_signal"] = flags.sum().astype(int).to_dict()
+        result["false_alarm_rate"] = round(float(P.any(axis=1).mean()), 4)
+        result["flags_by_signal"] = P.sum().astype(int).to_dict()
     else:
-        lab = pd.read_csv(args.labels) if args.labels else load_set(args.set, args.splits, args.probes)
+        lab = (pd.read_csv(args.labels, dtype={"msg_id": str}) if args.labels
+               else load_set(args.set, args.splits, args.probes))
         lab = lab.set_index("msg_id").loc[sc.msg_id].reset_index()
-        trained = [s for s in TRAINED if s in lab.columns and lab[s].notna().all()]
-        if trained:
-            P = pd.DataFrame({s: (sc[s] >= th[s]).astype(int) for s in TRAINED})
-            result["trained_signals"] = report(lab[TRAINED], P, sc[TRAINED])
-    path = args.out / f"eval_{args.set}.json"
+        labeled = lambda s: s in lab.columns and s in th and lab[s].notna().all()
+        if all(labeled(s) for s in TRAINED):
+            result["trained_signals"] = report(lab[TRAINED].astype(int), P[TRAINED], sc[TRAINED])
+        probes = [s for s in PROBE if labeled(s)]
+        if probes:
+            result["probe_signals"] = probe_report(lab, P, sc, probes)
+    path = args.out / f"eval_{args.set}{'_' + args.tag if args.tag else ''}.json"
+    if path.exists() and not args.force:
+        raise SystemExit(f"{path} exists: this set was already evaluated (each test set is used once; --force).")
     path.write_text(json.dumps(result, indent=2))
     print(json.dumps(result, indent=2))
 
@@ -348,6 +370,10 @@ def main():
     p.add_argument("--set", required=True)
     p.add_argument("--labels", type=Path, default=None, help="labels CSV (msg_id + signal columns); "
                    "default: the pool's keyword labels for val/test")
+    p.add_argument("--subset", type=Path, default=None, help="only the messages listed in this CSV, "
+                   "e.g. annotation/check60_final.csv")
+    p.add_argument("--tag", default="", help="suffix for the result file, e.g. check60")
+    p.add_argument("--force", action="store_true", help="overwrite an existing eval file")
     p.set_defaults(fn=cmd_evaluate)
 
     args = ap.parse_args()

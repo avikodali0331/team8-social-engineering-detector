@@ -171,4 +171,5 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    import train_lr  # run from the module, so the saved model refers to train_lr.Features (loadable elsewhere)
+    train_lr.main()
