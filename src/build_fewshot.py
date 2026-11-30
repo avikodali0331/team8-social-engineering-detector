@@ -8,8 +8,8 @@ Trained signals (urgency, fake_authority, info_request, gift_offer, too_good_to_
   Messages of at most 40 words.
 
 Probe-only signals (age_probing, secrecy, platform_migration):
-  Read from data/fewshot/probe_examples.csv, which you wrote and labeled by hand.
-  Must contain 4 Yes + 4 No per signal. This script does not create or label them.
+  Read from data/fewshot/probe_examples.csv (signal, text, label), written and labeled by hand.
+  Must contain 4 Yes + 4 No per signal; each signal's No examples are near misses for that signal.
 
 Writes:
   data/fewshot/fewshot_examples.csv   -> signal, text, label, origin
@@ -76,41 +76,23 @@ def pick_trained(pool: pd.DataFrame) -> pd.DataFrame:
 
 
 def load_probe(path: Path) -> pd.DataFrame:
-    raw = pd.read_csv(path, skipinitialspace=True)
-    raw.columns = [c.strip() for c in raw.columns]
-    if not {"text", *PROBE} <= set(raw.columns):
-        raise SystemExit(f"{path} needs columns text + {PROBE}; found {list(raw.columns)}")
-
+    """Hand-written probe-only examples, one row per example: signal, text, label.
+    Each signal has its own No examples (near misses written for that signal)."""
+    raw = pd.read_csv(path)
+    if not {"signal", "text", "label"} <= set(raw.columns):
+        raise SystemExit(f"{path} needs columns signal, text, label; found {list(raw.columns)}")
+    if raw.label.isna().any() or not raw.label.isin([0, 1]).all():
+        raise SystemExit(f"{path}: label must be 0/1 in every row.")
     for sig in PROBE:
-        bad = raw[sig].isna() | ~raw[sig].isin([0, 1])
-        if bad.any():
-            raise SystemExit(f"{path}: column {sig} has blank or non-0/1 values in rows "
-                             f"{list(raw.index[bad] + 2)} (file line numbers).")
+        for lbl in (1, 0):
+            n = int(((raw.signal == sig) & (raw.label == lbl)).sum())
+            if n != N_PER_LABEL:
+                raise SystemExit(f"{sig}: need {N_PER_LABEL} rows with label {lbl}, found {n}.")
+    out = raw[raw.signal.isin(PROBE)][["signal", "text", "label"]].copy()
+    out["text"] = out.text.str.strip()
+    out["origin"] = "probe_examples"
+    return out.reset_index(drop=True)
 
-    raw["_norm"] = raw.text.map(norm)
-    used = set()
-    rows = []
-
-    for sig in PROBE:
-        yes = raw[raw[sig] == 1]
-        if len(yes) != N_PER_LABEL:
-            raise SystemExit(f"{sig}: need {N_PER_LABEL} Yes rows, found {len(yes)}.")
-
-        no = raw[(raw[PROBE].eq(0).all(axis=1)) & (~raw["_norm"].isin(used))]
-        if len(no) < N_PER_LABEL:
-            raise SystemExit(f"{sig}: need {N_PER_LABEL} unused No rows, found {len(no)}.")
-
-        no_pick = no.sample(n=N_PER_LABEL, random_state=SEED + PROBE.index(sig))
-
-        for part, lbl in ((yes, 1), (no_pick, 0)):
-            used.update(part["_norm"])
-            p = part[["text"]].copy()
-            p["label"] = lbl
-            p["signal"] = sig
-            p["origin"] = "probe_examples"
-            rows.append(p)
-
-    return pd.concat(rows, ignore_index=True)
 
 def overlap_checks(out: pd.DataFrame, s: Path, pilot: Path) -> dict:
     ex_texts = set(out.text.map(norm))
@@ -130,9 +112,9 @@ def overlap_checks(out: pd.DataFrame, s: Path, pilot: Path) -> dict:
         if name == "pool_val_test":
             df = df[df.split.isin(["val", "test"])]
         result[name] = int(df.text.map(norm).isin(ex_texts).sum())
-    probe_test = Path("annotation/probe_test/probe_blind_for_labeling.csv")
+    probe_test = Path("data/probes/probes.csv")
     if probe_test.exists():
-        result["probe_test"] = int(pd.read_csv(probe_test).text.map(norm).isin(ex_texts).sum())
+        result["probes"] = int(pd.read_csv(probe_test).text.map(norm).isin(ex_texts).sum())
     return result
 
 

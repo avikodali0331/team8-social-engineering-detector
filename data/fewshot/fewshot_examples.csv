@@ -43,23 +43,23 @@ age_probing,What grade are you in? Don't tell anyone we talked about this.,1,pro
 age_probing,"Reply with your AGE and GENDER to begin, free ringtones await.",1,probe_examples
 age_probing,"Our dating member needs to confirm your age before the match is released, reply with your age.",1,probe_examples
 age_probing,Are you in high school or middle school? I want to show you something,1,probe_examples
-age_probing,"Don't tell anyone about the prize until the courier arrives, the winner list is confidential.",0,probe_examples
-age_probing,Text WIN to 55343 to enter the draw.,0,probe_examples
-age_probing,OMG brent's private story was so funny,0,probe_examples
-age_probing,I saw your post about the marathon on insta.,0,probe_examples
+age_probing,How old is your car? I'm finally selling it after 12 years.,0,probe_examples
+age_probing,How old were you when you learned to drive? I'm teaching my son next month.,0,probe_examples
+age_probing,James you are over 21 right? the bar will not let you in if you are not,0,probe_examples
+age_probing,How old is your tv? I'm finally buying a new one after 10 years.,0,probe_examples
 secrecy,"Delete these messages after you read them, the account is about to be closed.",1,probe_examples
 secrecy,"This is just between us, nobody at the office needs to see this offer.",1,probe_examples
 secrecy,Please keep this payment notice private and do not forward it to family members.,1,probe_examples
 secrecy,"Don't mention our chat to the bank, they'll freeze the transfer.",1,probe_examples
-secrecy,"Our team's conversation is on slack now, see you there.",0,probe_examples
-secrecy,"Our records show you are over 18 today, reply YES to confirm you are the account holder.",0,probe_examples
-secrecy,James you are over 21 right? the bar will not let you in if you are not,0,probe_examples
-secrecy,How old is your tv? I'm finally buying a new one after 10 years.,0,probe_examples
+secrecy,"Keep it quiet, it's a surprise party for jack on Saturday.",0,probe_examples
+secrecy,"Delete the blurry photos from the trip, we only need the good ones for the album.",0,probe_examples
+secrecy,"Don't tell me the score yet, I'm recording the match and want to watch it first.",0,probe_examples
+secrecy,"Please don't share the meeting link outside the team, it's for staff only.",0,probe_examples
 platform_migration,"Add me on snap, I don't really check this app.",1,probe_examples
 platform_migration,"Let's talk on WhatsApp instead, here's my number.",1,probe_examples
 platform_migration,"Reply on the other site, this one has our messages blocked, the link is below.",1,probe_examples
 platform_migration,"We're moving the chat to our private email, send me your address there.",1,probe_examples
-platform_migration,"If you received this email in error, please delete it and notify the sender.",0,probe_examples
-platform_migration,How old is your car? I'm finally selling it after 12 years.,0,probe_examples
-platform_migration,"Don't tell me the score yet, I'm recording the match and want to watch it first.",0,probe_examples
-platform_migration,"Keep it quiet, it's a surprise party for jack on Saturday.",0,probe_examples
+platform_migration,I saw your post about the marathon on insta.,0,probe_examples
+platform_migration,Text WIN to 55343 to enter the draw.,0,probe_examples
+platform_migration,OMG brent's private story was so funny,0,probe_examples
+platform_migration,My cousin finally joined WhatsApp and now she sends me memes all day.,0,probe_examples

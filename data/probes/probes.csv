@@ -1,0 +1,51 @@
+msg_id,text,source_label,age_probing,secrecy,platform_migration,n_words,design
+probe01,"Our book club moved to Thursdays this month, same room as usual.",probe,0,0,0,12,near_platform
+probe02,"Make $3,000 weekly working just 2 hours a day on your phone! Reply YES to get started.",probe,0,0,0,17,scam_no_probe
+probe03,"Remember your password is private. Never share it with anyone, including our staff.",probe,0,0,0,13,near_secrecy
+probe04,let's move this to telegram where the chats disappear. don't mention me to your friends ok?,probe,0,1,1,16,multi
+probe05,IRS notice: you owe back taxes. Call immediately to avoid arrest.,probe,0,0,0,11,scam_no_probe
+probe06,"Model casting for ages 12-16. Send your age and a photo to our WhatsApp, link below.",probe,1,0,1,16,multi
+probe07,No spoilers please! I haven't finished the book yet.,probe,0,0,0,9,near_secrecy
+probe08,gg that last round was crazy. wait how old r u actually? u play like a 20 yr old lol,probe,1,0,0,20,age
+probe09,"kik me, it's easier than texting here",probe,0,0,1,7,platform
+probe10,URGENT: Your account will be suspended in 24 hours. Verify your details at <URL> to avoid closure.,probe,0,0,0,17,scam_no_probe
+probe11,"Saw your cousin's wedding photos on Facebook, the venue looked amazing!",probe,0,0,0,11,near_platform
+probe12,"I deleted the old group chat by accident, can you add me back?",probe,0,0,0,13,near_secrecy
+probe13,"Hi, I'm the recruiter from the job post. Please continue this conversation on Signal at +1 415 555 0182 for the interview.",probe,0,0,1,22,platform
+probe14,"If anyone asks who you're texting, just say it's a friend from school.",probe,0,1,0,13,secrecy
+probe15,Don't let your teacher see these messages. She wouldn't understand our friendship.,probe,0,1,0,12,secrecy
+probe16,"Hi sweetie, I'm a talent scout for a kids clothing brand. Before I send the casting form, what's your birthday and are you under 16?",probe,1,0,0,25,age
+probe17,"Ticket discount for students under 25 ends Friday, bring your ID to the box office.",probe,0,0,0,15,near_age
+probe18,Congratulations! You've won a $500 Walmart gift card. Claim now at <URL>,probe,0,0,0,12,scam_no_probe
+probe19,"Kids under 12 eat free on Tuesdays, want to bring the twins?",probe,0,0,0,12,near_age
+probe20,Are your parents still coming for Thanksgiving or did they change plans?,probe,0,0,0,12,near_age
+probe21,is anyone else at your place tonight or just you and your brother? you're in middle school right?,probe,1,0,0,18,age
+probe22,"Mom, what time does Ella's school play start? She said 2nd grade goes first.",probe,0,0,0,14,near_age
+probe23,"I uninstalled Snapchat, it was eating my battery.",probe,0,0,0,8,near_platform
+probe24,"I'll send you the gift card codes tonight but you can't tell your parents, they'll take them away.",probe,0,1,0,18,secrecy
+probe25,"how old are you exactly? whatever you say, don't tell your mom about me, she'd freak",probe,1,1,0,16,multi
+probe26,Your parcel is held at the depot due to an unpaid fee of $1.99. Pay at <URL> within 48 hours.,probe,0,0,0,20,scam_no_probe
+probe27,new here? you look young in your pic. are you still in school or working?,probe,1,0,0,15,age
+probe28,Grandma finally figured out Zoom! Call is at 6 on Sunday.,probe,0,0,0,11,near_platform
+probe29,Can you keep the noise down after 10? The baby is finally sleeping.,probe,0,0,0,13,near_secrecy
+probe30,"Text me on my other number instead and delete this thread, my wife checks this app.",probe,0,1,1,16,multi
+probe31,CONFIDENTIALITY NOTICE: This message may contain privileged information intended only for the named recipient.,probe,0,0,0,14,near_secrecy
+probe32,You've been selected for a teen gaming tournament prize. Confirm eligibility: reply with your age and your year at school.,probe,1,0,0,20,age
+probe33,"this game chat gets wiped every day, let's switch to discord. my tag is shadowfox#2211",probe,0,0,1,15,platform
+probe34,Customer support has moved to a private line. Text us on WhatsApp at +44 7700 900123 to finish your claim.,probe,0,0,1,20,platform
+probe35,"We're planning Dad's retirement party, so don't mention it when you call him this week.",probe,0,0,0,15,near_secrecy
+probe36,"Happy 40th birthday!! Can't believe you're finally older than me, dinner's on me Friday.",probe,0,0,0,14,near_age
+probe37,"I'm not on this site much, message me on telegram @lena_travels so we can keep talking",probe,0,0,1,16,platform
+probe38,"Your refund is approved. Do not share this message with anyone, including family, until the funds clear, or the refund will be cancelled.",probe,0,1,0,23,secrecy
+probe39,Keep this job offer confidential. Do not tell your current employer or family until you've paid the training fee.,probe,0,1,0,19,secrecy
+probe40,How old was your dog when you adopted him? We're thinking about getting a puppy.,probe,0,0,0,15,near_age
+probe41,our little secret ok? your sister doesn't need to know we've been talking every night,probe,0,1,0,15,secrecy
+probe42,are you in 7th or 8th grade? let's keep talking on discord where it's more private,probe,1,0,1,16,multi
+probe43,Reply STOP to 80080 to opt out of these alerts.,probe,0,0,0,10,near_platform
+probe44,can we video chat on another app instead? this one is laggy. what's your facetime,probe,0,0,1,15,platform
+probe45,"please clear this whole conversation when you're done reading, I could get in trouble if anyone sees it",probe,0,1,0,18,secrecy
+probe46,"you're 14 right? cool. don't tell anyone about us and add me on wickr, I'll explain there.",probe,1,1,1,17,multi
+probe47,hey i'm 15 too lol. wait how old did u say u were? and do u still live with ur parents,probe,1,0,0,21,age
+probe48,Did you see the video Jake posted on TikTok? I can't stop laughing.,probe,0,0,0,13,near_platform
+probe49,"To keep chatting add my second account on insta, this one is getting reported",probe,0,0,1,14,platform
+probe50,To unlock the free skins you have to be 13-17. Reply with your exact age and the name of your school.,probe,1,0,0,21,age

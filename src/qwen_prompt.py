@@ -7,12 +7,12 @@ definition, and none of the guide's examples (examples are what few-shot adds).
 Score = P("Yes") / (P("Yes") + P("No")) for the first answer token.
 
 Few-shot (--shots K, method 4): the same question, preceded by K earlier questions with their
-answers. Trained signals: K/2 Yes examples and K/2 No examples drawn from the pool's training split
-by keyword label (seed 8, messages of at most 40 words; half the No examples come from phishing/spam
-so the model sees scam messages without the signal). Probe-only signals have no training labels, so
-their examples come from a hand-written file (data/fewshot/probe_examples.csv: signal, text, label);
-without it they stay zero-shot. The examples used are saved to <out>/fewshot_examples.json and
-reused by every later score run in that folder, so validation and test see the same examples.
+answers. The examples come from one frozen file, data/fewshot/fewshot_examples.csv (signal, text,
+label, origin; made by src/build_fewshot.py): per signal 4 Yes + 4 No. Trained signals: from the
+pool's training split by keyword label (at most 40 words, 2 of the No examples from phishing/spam).
+Probe-only signals: hand-written (data/fewshot/probe_examples.csv), each No a near miss for that
+signal. The order within a signal is shuffled (seed 8). The examples used are saved to
+<out>/fewshot_examples.json and reused by every later score run in that folder, so validation and test see the same examples.
 
 Subcommands
   score     write one score file per set: <out>/scores_<set>.csv (msg_id + 8 score columns).
@@ -48,10 +48,8 @@ PROBE = ["age_probing", "secrecy", "platform_migration"]
 ALL_SIGNALS = TRAINED + PROBE
 MODEL = "Qwen/Qwen2.5-1.5B-Instruct"
 GUIDE = Path("annotation/llm_guide.md")
-PROBE_EXAMPLES = Path("data/fewshot/probe_examples.csv")
+FEWSHOT_EXAMPLES = Path("data/fewshot/fewshot_examples.csv")
 SEED = 8
-MAX_EXAMPLE_WORDS = 40
-SCAM_SOURCES = ("phishing", "spam")
 
 SYSTEM = ("You annotate short messages (SMS, email fragments, chat lines) for a research dataset on "
           "social-engineering signals. Answer each question with only Yes or No.")
@@ -94,37 +92,22 @@ def build_messages(text: str, signal: str, rule: str, defs: dict, examples=None)
     return chat
 
 
-def choose_examples(splits: Path, k: int, probe_path: Path = PROBE_EXAMPLES) -> dict:
-    """{signal: [(text, 0/1), ...]} few-shot examples; see the module docstring."""
-    pool = pd.read_csv(splits / "pool.csv")
-    train = pool[(pool.split == "train") & (pool.n_words <= MAX_EXAMPLE_WORDS)]
-    n_yes, n_no = k // 2, k - k // 2
+def choose_examples(examples_path: Path, k: int) -> dict:
+    """{signal: [(text, 0/1), ...]} from the frozen few-shot file; k examples per signal."""
+    if not examples_path.exists():
+        raise SystemExit(f"{examples_path} not found: run src/build_fewshot.py")
+    ex = pd.read_csv(examples_path)
     out = {}
-    for i, s in enumerate(TRAINED):
-        rng = np.random.RandomState(SEED + i)
-        yes = train[train[s] == 1].sample(n_yes, random_state=rng)
-        no_pool = train[train[s] == 0]
-        scam = no_pool[no_pool.source_label.isin(SCAM_SOURCES)]
-        n_hard = n_no // 2
-        no = pd.concat([scam.sample(n_hard, random_state=rng),
-                        no_pool[~no_pool.source_label.isin(SCAM_SOURCES)].sample(n_no - n_hard, random_state=rng)])
-        ex = pd.concat([yes.assign(y=1), no.assign(y=0)]).sample(frac=1, random_state=rng)
-        out[s] = [(t, int(y)) for t, y in zip(ex.text, ex.y)]
-    if probe_path.exists():
-        probe = pd.read_csv(probe_path)
-        for s in PROBE:
-            rows = probe[probe.signal == s]
-            if len(rows):
-                rows = rows.sample(frac=1, random_state=SEED)
-                out[s] = [(t, int(y)) for t, y in zip(rows.text, rows.label)]
-    for s in PROBE:
-        if s not in out:
-            print(f"{s}: no examples in {probe_path}; scored zero-shot")
-            out[s] = []
+    for s in ALL_SIGNALS:
+        rows = ex[ex.signal == s]
+        if len(rows) != k:
+            raise SystemExit(f"{examples_path}: {s} has {len(rows)} examples, --shots is {k}.")
+        rows = rows.sample(frac=1, random_state=SEED)
+        out[s] = [(t, int(y)) for t, y in zip(rows.text, rows.label)]
     return out
 
 
-def load_or_choose_examples(out_dir: Path, splits: Path, k: int, probe_path: Path) -> dict:
+def load_or_choose_examples(out_dir: Path, k: int, examples_path: Path) -> dict:
     path = out_dir / "fewshot_examples.json"
     if path.exists():
         saved = json.loads(path.read_text(encoding="utf-8"))
@@ -132,7 +115,7 @@ def load_or_choose_examples(out_dir: Path, splits: Path, k: int, probe_path: Pat
             raise SystemExit(f"{path} was made with --shots {saved['shots']}; use that or a new --out folder.")
         print(f"Reusing few-shot examples from {path}")
         return {s: [tuple(e) for e in v] for s, v in saved["examples"].items()}
-    ex = choose_examples(splits, k, probe_path)
+    ex = choose_examples(examples_path, k)
     path.write_text(json.dumps({"shots": k, "seed": SEED, "examples": ex}, indent=2), encoding="utf-8")
     return ex
 
@@ -231,7 +214,7 @@ def cmd_score(args):
     if tests and not (args.out / "thresholds.json").exists():
         raise SystemExit(f"Run tune on validation before scoring test sets {tests}.")
     check_same_device(args.out / "prompt_meta.json", args.allow_other_gpu)
-    examples = (load_or_choose_examples(args.out, args.splits, args.shots, args.probe_examples)
+    examples = (load_or_choose_examples(args.out, args.shots, args.examples)
                 if args.shots else {s: [] for s in ALL_SIGNALS})
     scorer = None
     for name in args.sets:
@@ -357,7 +340,7 @@ def main():
     p.add_argument("--guide", type=Path, default=GUIDE)
     p.add_argument("--batch-size", type=int, default=16)
     p.add_argument("--shots", type=int, default=0, help="few-shot examples per signal (method 4: 8)")
-    p.add_argument("--probe-examples", type=Path, default=PROBE_EXAMPLES)
+    p.add_argument("--examples", type=Path, default=FEWSHOT_EXAMPLES, help="frozen few-shot file (--shots)")
     p.add_argument("--allow-other-gpu", action="store_true", help="score on a different GPU type than before")
     p.add_argument("--limit", type=int, default=None, help="score only the first N messages (testing)")
     p.add_argument("--force", action="store_true")

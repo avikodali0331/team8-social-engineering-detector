@@ -22,14 +22,15 @@
     "urgency|1": 4
   },
   "trained_source": "pool.csv split=train, keyword labels",
-  "probe_source": "data/fewshot/probe_examples.csv",
-  "sha256": "49e981734d712641bd3effe64f14866731951f67fa85b29bc8ced558a0d13f82",
-  "probe_examples_sha256": "edf8e60a9a964477feada5220a466d73117ee183216e57cb180aaac839183eb7",
+  "probe_source": "data\\fewshot\\probe_examples.csv",
+  "sha256": "efdf4d3716f82fd3b36f5d0c01a55491681629efc147087b20863ed5c36308d3",
+  "probe_examples_sha256": "d3ac17ab321b99bfad182074620bfcb647aaa47ef71f35361243b02071e056f3",
   "overlap_checks": {
     "test250": 0,
     "pool_val_test": 0,
     "normal_val": 0,
     "normal_test": 0,
-    "pilot": 0
+    "pilot": 0,
+    "probes": 0
   }
 }

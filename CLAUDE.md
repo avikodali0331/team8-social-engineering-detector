@@ -143,8 +143,7 @@ Built Nov 25: `src/qwen_prompt.py` (methods 3–4). One yes/no prompt per messag
 the guide's core rule + that signal's definition (no examples; few-shot will add them via
 `build_messages(examples=...)`). Score = P(Yes)/(P(Yes)+P(No)) on the first answer token. `score` →
 `results/<method>/scores_<set>.csv`; `tune` → `thresholds.json` (trained signals: the LR policy on pool
-val; probe-only signals start at 0.5, then all 8 capped jointly at 2% on normal_val; this probe policy is
-a proposal pending Avi + Vatsal); `evaluate` scores one set with frozen thresholds. Runs on the local RTX
+val; probe-only signals start at 0.5, then all 8 capped jointly at 2% on normal_val); `evaluate` scores one set with frozen thresholds. Runs on the local RTX
 2060 (6 GB): Qwen2.5-0.5B scores ~35 prompts/s in fp16; batched = unbatched within 0.006; greedy answers
 match score > 0.5 on 12/12.
 A local 1.5B zero-shot validation run (Nov 25, RTX 2060) was discarded on Nov 29; all Qwen runs are done on
@@ -167,10 +166,8 @@ private repo with a `GITHUB_TOKEN` Colab secret and saves results to Drive + opt
 Guards in the scripts: scoring a test set needs `thresholds.json`; `tune` and LoRA `train` refuse once a test set
 is scored in that folder; scoring refuses a GPU type different from the one recorded (`--allow-other-gpu`).
 Labeling (app batches, sheets, agreement) stays on the laptop: it's file work around the chat apps.
-- Few-shot (`qwen_prompt.py score --shots 8 --out results/fewshot`): per trained signal 4 Yes + 4 No examples
-  from the pool's train split by keyword label (seed 8, ≤ 40 words; 2 of the No examples from phishing/spam).
-  Probe-only examples come from `data/fewshot/probe_examples.csv` (signal, text, label; not written yet, who
-  writes it is undecided); without it they stay zero-shot. Examples saved to `fewshot_examples.json`, reused.
+- Few-shot (`qwen_prompt.py score --shots 8 --out results/fewshot`): 4 Yes + 4 No per signal from the frozen
+  `data/fewshot/fewshot_examples.csv` (see below). Examples used are saved to `fewshot_examples.json`, reused.
 - LoRA (`src/train_lora.py train|score --out results/lora`, then `qwen_prompt.py tune/evaluate`): r=16, α=32,
   dropout 0.05 on q/k/v/o, SEQ_CLS head on the last token (5 outputs), BCEWithLogitsLoss, AdamW 2e-4, 4 epochs,
   batch 8, max 256 tokens, 6% warmup + linear decay. fp32 weights + autocast (bf16 on Ampere+, fp16 + loss
@@ -223,8 +220,26 @@ Scoring on labeled test sets: `src/score_baselines.py` (rules + LR, frozen) and 
 pool test split only (LR numbers equal `lr_results.json`). `train_lr.py` now pickles `train_lr.Features`
 (older model files load via a shim in score_baselines).
 
-Not started (in order): 50 probes (Vatsal) + probe few-shot examples + probe threshold policy → notebook 02 (all
-Qwen methods, validation) → notebook 03 (Part A, then Part B: test sets, once).
+Few-shot examples, frozen Nov 30: `src/build_fewshot.py` (Vatsal) → `data/fewshot/fewshot_examples.csv` (signal, text,
+label, origin; 4 Yes + 4 No per signal, 64 rows) + `fewshot_meta.json` (sha256, exact-overlap checks: 0 with test250,
+pool val/test, normal sets, pilot, probes). Trained signals: pool train by keyword label (≤ 40 words, one per group,
+2 of the No from phishing/spam). Probe-only signals: `data/fewshot/probe_examples.csv` (signal, text, label), Vatsal's
+24 hand-written messages, each No assigned to the signal it was written as a near miss for. Changed by Claude (Nov 30)
+without a human ruling: 4 No examples replaced because they were borderline or near-copied a test250 message ("over 18,
+confirm account holder", prize-secrecy, Slack move, email disclaimer). `qwen_prompt.py --shots 8` reads only this file
+(`--examples`), shuffled within signal (seed 8). 4 of the 40 trained examples are SMS-spam templates close to test250
+messages (word Jaccard 0.6–0.86), as in the pool itself; a known limitation shared with LR/LoRA training.
+Probe-only threshold policy (start 0.5, then the joint 2% cap) used as implemented.
+
+50 probes written by Claude (Nov 30), not Vatsal: `data/probes/probes.csv` (msg_id probe01–50, text, source_label=probe,
+age_probing, secrecy, platform_migration = intended labels, n_words, design = which group it was written for), shuffled
+with seed 8. 27 messages carry a probe signal (7 per signal alone + 6 with two or three), giving positives AGE 11,
+SEC 11, PLAT 12; 23 near misses (6 per signal + 5 scams with only trained signals). Checked: no exact or near copy (max
+word Jaccard 0.38) of any message in messages.csv, the guide's quoted examples or the few-shot files. Only probe-only
+signals are labeled (evaluate reports probe_signals only; baselines aren't scored on probes). No human label check
+(decided Nov 30, for time); the report says the probes and their labels are synthetic, written by Claude.
+
+Next: notebook 02 (all Qwen methods, validation) → notebook 03 (Part A, then Part B: test250 + probes, once).
 Notebooks 01–02 can run any time (they touch no test set).
 
 Known limitations for the report: phishing emails date 2015–2022 but legit emails 1992–2008 (era
