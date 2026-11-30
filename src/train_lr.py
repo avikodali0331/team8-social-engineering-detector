@@ -3,16 +3,22 @@ Baseline 2: TF-IDF + one-vs-rest logistic regression (Team 8).
 
   1. Fit TF-IDF (word 1-2 grams + character 3-5 grams) on the training split.
   2. Train one logistic regression per signal; pick C on validation (mean PR-AUC).
-  3. Tune one threshold per signal on validation:
+  3. Tune one threshold per signal on validation (keyword labels, or app labels with --val-labels,
+     where a blank cell leaves that message out for that signal):
        best F1 with precision >= 0.80 (else best F1, flagged),
        then raise thresholds until <= 2% of held-out normal messages are flagged.
   4. Score once on the keyword-labeled test split and the held-out normal test set.
 
+Training and scoring times go to <out>/lr_timing.json (not lr_results.json, which must be reproducible).
+
 Usage:
     python train_lr.py --splits splits/ --out results/
+    python train_lr.py --splits splits/ --out results/ --val-labels data/llm_labels/poolval/consensus.csv
 """
 import argparse
 import json
+import platform
+import time
 from pathlib import Path
 
 import joblib
@@ -46,6 +52,24 @@ class Features:
 
     def transform(self, texts):
         return hstack([self.word.transform(texts), self.char.transform(texts)]).tocsr()
+
+
+def load_val_labels(path, msg_ids) -> pd.DataFrame:
+    """Labels of the trained signals for msg_ids (in that order) from a CSV with msg_id + signal columns,
+    e.g. the app consensus for pool val. A blank cell (the apps disagreed or were unsure) means no label:
+    that message is left out for that signal when picking C, thresholds or the LoRA epoch."""
+    lab = pd.read_csv(path, dtype={"msg_id": str}).drop_duplicates("msg_id").set_index("msg_id")
+    ids = [str(m) for m in msg_ids]
+    missing = [m for m in ids if m not in lab.index]
+    if missing:
+        raise SystemExit(f"{path} has no row for {len(missing)} validation messages, e.g. {missing[:3]}")
+    return lab.loc[ids, SIGNALS].apply(pd.to_numeric).reset_index(drop=True)
+
+
+def labeled(y: pd.Series):
+    """Boolean mask of labeled rows and the labels there as ints."""
+    m = y.notna().values
+    return m, y[m].astype(int).values
 
 
 def fit_models(X, Y, C):
@@ -111,6 +135,8 @@ def main():
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--pool", default="pool.csv",
                     help="pool file inside --splits: pool.csv (keyword labels) or pool_llm.csv (LLM consensus)")
+    ap.add_argument("--val-labels", type=Path,
+                    help="labels for pool val (msg_id + signals, blanks allowed) instead of its keyword labels")
     args = ap.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
 
@@ -119,7 +145,10 @@ def main():
     nv = pd.read_csv(args.splits / "normal_val.csv")
     nt = pd.read_csv(args.splits / "normal_test.csv")
 
+    yva = load_val_labels(args.val_labels, va.msg_id) if args.val_labels else va[SIGNALS]
+    t_fit = time.perf_counter()
     feats = Features().fit(tr.text)
+    feat_seconds = time.perf_counter() - t_fit
     Xtr, Xva, Xte = feats.transform(tr.text), feats.transform(va.text), feats.transform(te.text)
     Xnv, Xnt = feats.transform(nv.text), feats.transform(nt.text)
 
@@ -127,29 +156,40 @@ def main():
     c_search = {}
     for C in C_GRID:
         sc = scores(fit_models(Xtr, tr, C), Xva)
-        c_search[C] = float(np.mean([average_precision_score(va[s], sc[s]) for s in SIGNALS]))
+        c_search[C] = float(np.mean([average_precision_score(labeled(yva[s])[1], sc[s][labeled(yva[s])[0]])
+                                     for s in SIGNALS]))
     C = max(c_search, key=c_search.get)
+    t_final = time.perf_counter()
     models = fit_models(Xtr, tr, C)
+    fit_seconds = time.perf_counter() - t_final
 
     # training vs validation error (log loss per signal)
     sc_tr, sc_va = scores(models, Xtr), scores(models, Xva)
     losses = {s: {"train_log_loss": round(log_loss(tr[s], sc_tr[s], labels=[0, 1]), 4),
-                  "val_log_loss": round(log_loss(va[s], sc_va[s], labels=[0, 1]), 4)} for s in SIGNALS}
+                  "val_log_loss": round(log_loss(labeled(yva[s])[1], sc_va[s][labeled(yva[s])[0]], labels=[0, 1]), 4)}
+              for s in SIGNALS}
 
     # thresholds on validation
     th0, met = {}, {}
     for s in SIGNALS:
-        th0[s], met[s] = best_threshold(va[s].values, sc_va[s].values)
+        m, y = labeled(yva[s])
+        th0[s], met[s] = best_threshold(y, sc_va[s].values[m])
     th, fa_val = apply_false_alarm_cap(th0, scores(models, Xnv))
 
+    search_seconds = time.perf_counter() - t_fit
+
     # one pass on the test sets
-    sc_te = scores(models, Xte)
+    t_pred = time.perf_counter()
+    sc_te = scores(models, feats.transform(te.text))
+    pred_seconds = time.perf_counter() - t_pred
     P_te = predict(sc_te, th)
     fa_lr = float(predict(scores(models, Xnt), th).any(axis=1).mean())
     rules_nt = label_frame(nt)
     fa_rules = float(rules_nt[SIGNALS].any(axis=1).mean())
 
     results = {
+        "val_labels": str(args.val_labels) if args.val_labels else "keyword",
+        "val_labeled_per_signal": {s: int(yva[s].notna().sum()) for s in SIGNALS},
         "C": C, "c_search_val_mean_pr_auc": {str(k): round(v, 4) for k, v in c_search.items()},
         "thresholds": {s: round(float(th[s]), 4) for s in SIGNALS},
         "precision_rule_met_on_val": met,
@@ -167,6 +207,14 @@ def main():
         preds[f"lr_score_{s}"] = sc_te[s].round(4).values
     preds.to_csv(args.out / "lr_test_predictions.csv", index=False)
     joblib.dump({"features": feats, "models": models, "thresholds": th}, args.out / "lr_model.joblib")
+    timing = {"machine": f"{platform.processor() or platform.machine()} (CPU)",
+              "train_seconds": round(feat_seconds + fit_seconds, 2),
+              "train_seconds_incl_c_search_and_tuning": round(search_seconds, 2),
+              "n_train": len(tr), "predict_seconds_pool_test": round(pred_seconds, 3), "n_pool_test": len(te),
+              "ms_per_message": round(1000 * pred_seconds / len(te), 3),
+              "note": "train = fitting TF-IDF + the 5 logistic regressions at the chosen C; "
+                      "predict includes the TF-IDF transform"}
+    (args.out / "lr_timing.json").write_text(json.dumps(timing, indent=2))
     print(json.dumps(results, indent=2))
 
 

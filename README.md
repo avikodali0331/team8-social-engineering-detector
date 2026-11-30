@@ -14,7 +14,7 @@ Flags which of eight scam signals a short message shows (urgency, fake authority
 | `data/fewshot/` | Frozen few-shot examples (4 Yes + 4 No per signal) and the hand-written probe-only examples |
 | `data/probes/` | `probes.csv`: 50 synthetic test messages for the probe-only signals |
 | `data/labels/` | `test250_final.csv`: final labels for the 250 (human check set, app consensus, reviewed rows) |
-| `data/llm_labels/` | App labeling runs (pilot, test250): batches, replies, consensus, review |
+| `data/llm_labels/` | App labeling runs (pilot, test250, poolval = the 200 validation messages): batches, replies, consensus, review |
 | `results/` | Baseline metrics and test predictions; `label_agreement.csv` (per-signal kappa for the test-set labels) |
 | `annotation/` | 30 pilot messages; `llm_guide.md`, the annotation guide as given to the labeling LLMs; blank blind-check sheets (`check60_*.csv`); `rules_changelog.md` |
 

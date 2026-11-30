@@ -35,6 +35,8 @@ Project board (timeline, owners): https://claude.ai/artifact/PwYcyC3W9uYCaQnVdkL
 
 Thresholds (all score-based methods), tuned on validation only: best F1 with precision ≥ 0.80, then
 raise thresholds until ≤ 2% of held-out normal messages are flagged (keep the 2% cap if both can't hold).
+Since Nov 30 the precision/F1 step (and LR's C, LoRA's epoch) uses the apps' consensus labels for pool val
+(`--val-labels data/llm_labels/poolval/consensus.csv`), not the keyword labels; see Status.
 
 ## Data
 Raw zips in `data/raw/` (unzip each into `data/raw/naz`, `data/raw/sms`, `data/raw/dd`):
@@ -92,7 +94,8 @@ Consensus = both apps say 1 or both say 0; anything else is blank and goes to a 
    apps or between them) becomes a ruling in the guide's decision log. Freeze the guide, refresh
    `llm_guide.md`; a guide change needs a new `--run` folder (`parse` warns if the guide changed).
 2. Pool (2,000): keeps its keyword labels for training (no app labeling: ~160 batches is too much hand
-   work). Optional later: relabel the 200 validation messages in the apps (`merge --pool-out`,
+   work). Done Nov 30 for the 200 validation messages (`data/llm_labels/poolval`), used via `--val-labels`
+   (blank consensus cells left out, no human review); the older route was (`merge --pool-out`,
    `train_lr.py --pool`).
 3. Blind check (60 of the 250): `sheets` makes one pre-filled sheet per person (all 0; type 1 where a
    signal is present; clear the cell if unsure). Each labels alone, before anyone opens app output for
@@ -118,7 +121,7 @@ Consensus = both apps say 1 or both say 0; anything else is blank and goes to a 
   sheets; msg_ids shift. Never once the 250 is being labeled.
 - Keyword rules are frozen at v2 (`annotation/rules_changelog.md`); no changes after labeling starts.
 
-## Status (Nov 29)
+## Status (Nov 30)
 Done: cleaning, keyword rules v2, pool + splits, LR baseline, 250 test set, blank blind sheets.
 LR (rules-v2 labels) on the 201-message keyword test split: macro P 0.85 / R 0.59 / F1 0.66; micro
 F1 0.70; false alarms on 1,000 held-out normal messages: LR 0.1%, rules 0.3%. Train log loss
@@ -169,7 +172,8 @@ Labeling (app batches, sheets, agreement) stays on the laptop: it's file work ar
 - Few-shot (`qwen_prompt.py score --shots 8 --out results/fewshot`): 4 Yes + 4 No per signal from the frozen
   `data/fewshot/fewshot_examples.csv` (see below). Examples used are saved to `fewshot_examples.json`, reused.
 - LoRA (`src/train_lora.py train|score --out results/lora`, then `qwen_prompt.py tune/evaluate`): r=16, α=32,
-  dropout 0.05 on q/k/v/o, SEQ_CLS head on the last token (5 outputs), BCEWithLogitsLoss, AdamW 2e-4, 4 epochs,
+  dropout 0.05 on q/k/v/o, SEQ_CLS head on the last token (5 outputs), BCEWithLogitsLoss, AdamW 2e-4, 8 epochs
+  (4 in the first Nov 30 run),
   batch 8, max 256 tokens, 6% warmup + linear decay. fp32 weights + autocast (bf16 on Ampere+, fp16 + loss
   scaling on T4). The kept epoch is the best macro AP on pool val. Adapter in `results/lora/adapter/`
   (~17 MB, committed so notebook 03 can load it). GPU runs are seeded but not bit-identical.
@@ -239,8 +243,35 @@ word Jaccard 0.38) of any message in messages.csv, the guide's quoted examples o
 signals are labeled (evaluate reports probe_signals only; baselines aren't scored on probes). No human label check
 (decided Nov 30, for time); the report says the probes and their labels are synthetic, written by Claude.
 
-Next: notebook 02 (all Qwen methods, validation) → notebook 03 (Part A, then Part B: test250 + probes, once).
-Notebooks 01–02 can run any time (they touch no test set).
+Notebook 02 run on Colab (Nov 30, NVIDIA L4; zero-shot/few-shot fp16, LoRA bf16 autocast): commits 308b2db, dec90d1,
+e33fa80. Colab's torchao 0.10 breaks recent peft (ImportError in LoRA); the install cell now uninstalls it.
+Bug fixed (163a3e5): `tune` rounded thresholds to 5 decimals, which put a capped threshold back on the normal message's
+score (zero-shot flagged 2.3% of normal_val, few-shot 2.1%); thresholds are now stored unrounded.
+Validation against keyword labels (macro F1 at the frozen thresholds / best F1 without the precision floor / macro
+AP): zero-shot 0.31 / 0.55 / 0.48, few-shot 0.41 / 0.58 / 0.48, LoRA 0.62 / 0.79 / 0.79 (4 epochs, AP still rising,
+val loss up after epoch 2). The 2% cap was not the bottleneck; the precision ≥ 0.80 floor measured against keyword
+labels was. Zero-shot's top keyword "false positives" include real signals the rules miss (personal-details request,
+Apple ID "issues with your information", webmail expiry), but the 1.5B model also scores almost any spam high on every
+signal. Zero-shot probe-only signals flag secrecy on 47 of 200 pool val messages.
+
+Decided Nov 30 (before any test set was scored): relabel the 200 pool val messages in the apps and retune all
+score-based methods on those labels; LoRA retrained for 8 epochs; record training and scoring times.
+- `data/llm_labels/poolval`: `pool_val.csv` (the 200, shuffled seed 8), 8 batches of 25, same guide (sha 2b28ab6ab6a4)
+  and project_instructions.md as the 250, model names prefilled from the 250 run (check they match).
+- `--val-labels` in `train_lr.py` (C + thresholds), `qwen_prompt.py tune`, `train_lora.py train` (epoch choice).
+  A blank consensus cell (disagreement or unsure) leaves that message out for that signal. Results record
+  `val_labels` and `val_labeled_per_signal`. With keyword labels LR reproduces `lr_results.json` exactly (+ 2 keys).
+- `train_lora.py train` deletes the folder's old val scores, thresholds and timing first (they belong to the old adapter).
+- Timing: `train_lr.py` → `results/lr_timing.json` (kept out of lr_results.json so that stays reproducible);
+  `train_lora.py` logs train vs val seconds per epoch + totals in `train_log.json`; every score run adds
+  `<out>/timing.json` (seconds, ms per message, device; model load excluded). Notebook 03 Part A builds
+  `results/method_cost.csv` (training time; ms per message on normal_test). LR timing is CPU, Qwen GPU; say so.
+  Zero-/few-shot val timings from the first run were mostly lost (only few-shot normal_val: 1,221 s on the L4).
+- Tested locally (fake labels, Qwen2.5-0.5B, 40 messages); not yet run with real labels.
+Steps: label the 8 batches in both apps → `parse` → `merge` → LR retrain locally with `--val-labels` (commit
+results/lr_*) → notebook 02 again (zero-/few-shot skip scoring and only retune; LoRA retrains) → notebook 03.
+
+Next: app labels for pool val → LR + notebook 02 retune → notebook 03 (Part A, then Part B: test250 + probes, once).
 
 Known limitations for the report: phishing emails date 2015–2022 but legit emails 1992–2008 (era
 vocabulary confound); keyword labels encode the rules' bias; small test sets; DailyDialog is scripted.
@@ -253,16 +284,19 @@ $env:PYTHONPATH="src"
 python src\prepare_data.py --nazario data\raw\naz\Nazario_5.csv --sms data\raw\sms\SMSSpamCollection --dailydialog data\raw\dd --out data\processed\messages.csv
 python src\build_splits.py --messages data\processed\messages.csv --pilot annotation\pilot_sample_labeling.csv --out data\splits
 python src\sample_test250.py --messages data\processed\messages.csv --splits data\splits --pilot annotation\pilot_sample_labeling.csv
-python src\train_lr.py --splits data\splits --out results
+python src\train_lr.py --splits data\splits --out results --val-labels data\llm_labels\poolval\consensus.csv
 # Qwen methods: run notebooks 02 and 03 on Colab; the commands they run (needs requirements-llm.txt):
 python src\qwen_prompt.py score --sets val normal_val --out results\zeroshot
-python src\qwen_prompt.py tune --out results\zeroshot
+python src\qwen_prompt.py tune --out results\zeroshot --val-labels data\llm_labels\poolval\consensus.csv
 python src\qwen_prompt.py score --sets test normal_test --out results\zeroshot   # after tune; test250/probes once labeled
 python src\qwen_prompt.py evaluate --out results\zeroshot --set test
 python src\qwen_prompt.py score --sets val normal_val --shots 8 --out results\fewshot
-python src\train_lora.py train --out results\lora
+python src\train_lora.py train --out results\lora --epochs 8 --val-labels data\llm_labels\poolval\consensus.csv
 python src\train_lora.py score --out results\lora --sets val normal_val
-python src\qwen_prompt.py tune --out results\lora
+python src\qwen_prompt.py tune --out results\lora --val-labels data\llm_labels\poolval\consensus.csv
+# Pool val relabeling (Nov 30): batches made; paste, save replies, then
+python src\llm_label.py parse --run data\llm_labels\poolval
+python src\llm_label.py merge --input data\llm_labels\poolval\pool_val.csv --run data\llm_labels\poolval
 # App labeling: batches -> paste into the apps, save replies -> parse (repeat until clean) -> merge
 python src\llm_label.py batches --input annotation\pilot_sample_labeling.csv --run data\llm_labels\pilot
 python src\llm_label.py parse --run data\llm_labels\pilot

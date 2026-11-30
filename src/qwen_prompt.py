@@ -18,10 +18,12 @@ Subcommands
   score     write one score file per set: <out>/scores_<set>.csv (msg_id + 8 score columns).
             Sets: val, test (pool splits), normal_val, normal_test, test250, probes.
   tune      thresholds from validation only (pool val + normal_val), the same policy as the LR:
-              trained signals: best F1 with precision >= 0.80 on pool val (keyword labels);
+              trained signals: best F1 with precision >= 0.80 on pool val (keyword labels, or the
+              app labels given with --val-labels; a blank cell leaves that message out for that signal);
               probe-only signals: no labeled validation data, so start at 0.5 (Yes more likely than No);
               then raise thresholds until <= 2% of normal_val messages trip any of the 8 signals.
             Writes <out>/thresholds.json. Prompts and thresholds are frozen after this.
+            score also adds each set's run time to <out>/timing.json (model loading not included).
   evaluate  score one set against a labels file with the frozen thresholds. Each test set is
             used once (the 250 and the probes only after their labels are final).
 
@@ -29,7 +31,7 @@ Usage (PowerShell, from the project folder, with $env:PYTHONPATH="src"):
     python src\qwen_prompt.py score --sets val normal_val test normal_test --out results\zeroshot
     python src\qwen_prompt.py score --sets val normal_val --shots 8 --out results\fewshot
     python src\qwen_prompt.py tune --out results\fewshot
-    python src\qwen_prompt.py tune --out results\zeroshot
+    python src\qwen_prompt.py tune --out results\zeroshot --val-labels data\llm_labels\poolval\consensus.csv
     python src\qwen_prompt.py evaluate --out results\zeroshot --set test
 """
 import argparse
@@ -42,7 +44,7 @@ import numpy as np
 import pandas as pd
 
 from keyword_rules import SIGNALS as TRAINED
-from train_lr import MAX_FALSE_ALARM, best_threshold
+from train_lr import MAX_FALSE_ALARM, best_threshold, labeled, load_val_labels
 
 PROBE = ["age_probing", "secrecy", "platform_migration"]
 ALL_SIGNALS = TRAINED + PROBE
@@ -207,6 +209,15 @@ def check_same_device(meta_path: Path, allow: bool):
                          f"or pass --allow-other-gpu and say so in the report.")
 
 
+def record_timing(out: Path, name: str, n_messages: int, n_prompts: int, seconds: float, device: str):
+    """Adds one set's scoring time to <out>/timing.json (for comparing the methods' cost)."""
+    path = out / "timing.json"
+    t = json.loads(path.read_text()) if path.exists() else {}
+    t[name] = {"messages": n_messages, "prompts": n_prompts, "seconds": round(seconds, 1),
+               "ms_per_message": round(1000 * seconds / max(n_messages, 1), 1), "device": device}
+    path.write_text(json.dumps(t, indent=2))
+
+
 def cmd_score(args):
     rule, defs = load_definitions(args.guide)
     args.out.mkdir(parents=True, exist_ok=True)
@@ -232,7 +243,9 @@ def cmd_score(args):
             res[sig] = scorer.score([build_messages(t, sig, rule, defs, examples[sig])
                                      for t in df.text]).round(5)
         res.to_csv(path, index=False)
-        print(f"{name}: {len(df)} messages x {len(args.signals)} signals in {time.time() - t0:.0f}s -> {path}")
+        secs = time.time() - t0
+        record_timing(args.out, name, len(df), len(df) * len(args.signals), secs, scorer.device_name)
+        print(f"{name}: {len(df)} messages x {len(args.signals)} signals in {secs:.0f}s -> {path}")
     if scorer is None:
         return
     meta = {"model": args.model, "guide": str(args.guide), "shots": args.shots,
@@ -264,12 +277,16 @@ def cmd_tune(args):
         raise SystemExit(f"Thresholds in {args.out} are frozen: test sets {done} were already scored with them.")
     val = pd.read_csv(args.out / "scores_val.csv")
     nv = pd.read_csv(args.out / "scores_normal_val.csv")
-    labels = load_set("val", args.splits, args.probes).set_index("msg_id").loc[val.msg_id]
+    if args.val_labels:
+        labels = load_val_labels(args.val_labels, val.msg_id)
+    else:
+        labels = load_set("val", args.splits, args.probes).set_index("msg_id").loc[val.msg_id].reset_index()
     signals = [s for s in ALL_SIGNALS if s in val.columns]
     th, met = {}, {}
     for s in signals:
         if s in TRAINED:
-            th[s], met[s] = best_threshold(labels[s].values, val[s].values)
+            m, y = labeled(labels[s])
+            th[s], met[s] = best_threshold(y, val[s].values[m])
             th[s] = float(th[s])
         else:
             th[s], met[s] = 0.5, None  # no labeled validation data for probe-only signals
@@ -278,7 +295,9 @@ def cmd_tune(args):
     # would put it back on that score and flag the message again (above the 2% cap)
     out = {"thresholds": {s: float(v) for s, v in th.items()}, "precision_rule_met_on_val": met,
            "false_alarm_rate_normal_val": round(fa, 4),
-           "note": "trained signals: best F1 with precision >= 0.80 on pool val (keyword labels); "
+           "val_labels": str(args.val_labels) if args.val_labels else "keyword",
+           "val_labeled_per_signal": {s: int(labels[s].notna().sum()) for s in signals if s in TRAINED},
+           "note": "trained signals: best F1 with precision >= 0.80 on pool val (val_labels); "
                    "probe-only: start at 0.5; then all raised until <= 2% of normal_val is flagged"}
     (args.out / "thresholds.json").write_text(json.dumps(out, indent=2))
     print(json.dumps(out, indent=2))
@@ -349,6 +368,9 @@ def main():
     p.set_defaults(fn=cmd_score)
 
     p = sub.add_parser("tune", parents=[common])
+    p.add_argument("--val-labels", type=Path, default=None,
+                   help="labels for pool val (msg_id + signals, blanks allowed), e.g. the app consensus; "
+                        "default: the pool's keyword labels")
     p.set_defaults(fn=cmd_tune)
 
     p = sub.add_parser("evaluate", parents=[common])

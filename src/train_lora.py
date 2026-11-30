@@ -4,8 +4,11 @@ Method 5: LoRA fine-tune of Qwen2.5-1.5B-Instruct with a classification head for
 Setup (from the project declaration): LoRA r=16, alpha=32 on the attention projections
 (q, k, v, o); a new linear head on the last token's hidden state, one output per trained signal;
 BCEWithLogitsLoss (multi-label). Trained on the pool's training split (keyword labels, 1,599
-messages). The epoch kept is the one with the best macro average precision on pool val, so
+messages). The epoch kept is the one with the best macro average precision on pool val (keyword
+labels, or the app labels given with --val-labels; blank cells are left out per signal), so
 validation picks the epoch and (via qwen_prompt.py tune) the thresholds; the test sets are not used.
+train starts by deleting this folder's old validation scores and thresholds (they belong to the old
+adapter). Times: per epoch in train_log.json (train vs validation pass), scoring in timing.json.
 Probe-only signals are not trained here (methods 3-4 only).
 
 Precision: the base weights stay in fp32 and the forward pass runs under autocast (bf16 on GPUs
@@ -19,7 +22,7 @@ Subcommands
 Thresholds and evaluation reuse qwen_prompt.py:  tune --out <out>  /  evaluate --out <out> --set ...
 
 Usage (Colab or PowerShell, with PYTHONPATH=src):
-    python src/train_lora.py train --out results/lora
+    python src/train_lora.py train --out results/lora --epochs 8 --val-labels data/llm_labels/poolval/consensus.csv
     python src/train_lora.py score --out results/lora --sets val normal_val
     python src/qwen_prompt.py tune --out results/lora
 """
@@ -33,7 +36,8 @@ import numpy as np
 import pandas as pd
 
 from keyword_rules import SIGNALS as TRAINED
-from qwen_prompt import MODEL, TEST_SETS, check_same_device, load_set, scored_test_sets
+from qwen_prompt import MODEL, TEST_SETS, check_same_device, load_set, record_timing, scored_test_sets
+from train_lr import load_val_labels
 
 SEED = 8
 TARGET_MODULES = ["q_proj", "k_proj", "v_proj", "o_proj"]
@@ -86,6 +90,10 @@ def cmd_train(args):
     if done:
         raise SystemExit(f"{args.out} already has test scores {done}; retraining now would tune on test. "
                          f"Use a new --out folder only if the report says so.")
+    for stale in ["scores_val.csv", "scores_normal_val.csv", "thresholds.json", "timing.json"]:
+        if (args.out / stale).exists():
+            (args.out / stale).unlink()
+            print(f"removed {args.out / stale} (made with the previous adapter)")
     torch, tok, model, device, amp, gpu = setup(args.model)
     cfg = LoraConfig(task_type=TaskType.SEQ_CLS, r=args.r, lora_alpha=args.alpha, lora_dropout=args.dropout,
                      target_modules=TARGET_MODULES)  # SEQ_CLS also trains the new head ("score")
@@ -98,6 +106,9 @@ def cmd_train(args):
     val = load_set("val", args.splits, None)
     if args.limit:
         train, val = train.head(args.limit), val.head(args.limit)
+    yval = load_val_labels(args.val_labels, val.msg_id) if args.val_labels else val[TRAINED]
+    mask = yval.notna().values  # cells with a label
+    yv = yval.fillna(0).values
     Y = torch.tensor(train[TRAINED].values, dtype=torch.float32)
     loss_fn = torch.nn.BCEWithLogitsLoss()
     params = [p for p in model.parameters() if p.requires_grad]
@@ -114,8 +125,11 @@ def cmd_train(args):
     log = {"model": args.model, "device": gpu, "autocast": str(amp), "seed": SEED, "r": args.r,
            "alpha": args.alpha, "dropout": args.dropout, "target_modules": TARGET_MODULES, "lr": args.lr,
            "batch_size": args.batch_size, "max_len": args.max_len, "epochs": args.epochs,
-           "n_train": len(train), "n_val": len(val), "trainable_params": n_train, "history": []}
+           "n_train": len(train), "n_val": len(val), "trainable_params": n_train,
+           "val_labels": str(args.val_labels) if args.val_labels else "keyword",
+           "val_labeled_per_signal": {s: int(mask[:, j].sum()) for j, s in enumerate(TRAINED)}, "history": []}
     best = -1.0
+    t_start = time.time()
     for epoch in range(1, args.epochs + 1):
         model.train()
         t0, total, n = time.time(), 0.0, 0
@@ -132,20 +146,27 @@ def cmd_train(args):
             sched.step()
             total += loss.item() * len(idx)
             n += len(idx)
+        train_secs = time.time() - t0
         pv = predict(torch, model, tok, val.text.tolist(), args.batch_size * 2, args.max_len, device, amp)
-        yv = val[TRAINED].values
-        val_loss = float(loss_fn(torch.logit(torch.tensor(pv).clamp(1e-7, 1 - 1e-7)), torch.tensor(yv, dtype=torch.float64)))
-        ap = {s: round(float(average_precision_score(yv[:, j], pv[:, j])), 4) if yv[:, j].any() else None
-              for j, s in enumerate(TRAINED)}
+        cell_loss = torch.nn.functional.binary_cross_entropy_with_logits(
+            torch.logit(torch.tensor(pv).clamp(1e-7, 1 - 1e-7)), torch.tensor(yv, dtype=torch.float64), reduction="none")
+        val_loss = float(cell_loss[torch.tensor(mask)].mean())
+        ap = {s: round(float(average_precision_score(yv[mask[:, j], j], pv[mask[:, j], j])), 4)
+              if yv[mask[:, j], j].any() else None for j, s in enumerate(TRAINED)}
         macro = float(np.mean([v for v in ap.values() if v is not None]))
         row = {"epoch": epoch, "train_loss": round(total / n, 4), "val_loss": round(val_loss, 4),
-               "val_macro_ap": round(macro, 4), "val_ap": ap, "seconds": round(time.time() - t0)}
+               "val_macro_ap": round(macro, 4), "val_ap": ap, "train_seconds": round(train_secs, 1),
+               "val_seconds": round(time.time() - t0 - train_secs, 1)}
         log["history"].append(row)
         print(json.dumps(row))
         if macro > best:
             best = macro
             log["best_epoch"] = epoch
             model.save_pretrained(args.out / "adapter")
+        hist = log["history"]
+        log["train_seconds_total"] = round(sum(h["train_seconds"] for h in hist), 1)
+        log["train_seconds_to_best_epoch"] = round(sum(h["train_seconds"] for h in hist[:log["best_epoch"]]), 1)
+        log["wall_seconds_total"] = round(time.time() - t_start, 1)
         (args.out / "train_log.json").write_text(json.dumps(log, indent=2))
     print(f"best epoch {log['best_epoch']} (val macro AP {best:.4f}); adapter in {args.out / 'adapter'}")
 
@@ -172,7 +193,9 @@ def cmd_score(args):
         for j, s in enumerate(TRAINED):
             res[s] = sc[:, j].round(5)
         res.to_csv(path, index=False)
-        print(f"{name}: {len(df)} messages in {time.time() - t0:.0f}s on {gpu} -> {path}")
+        secs = time.time() - t0
+        record_timing(args.out, name, len(df), len(df), secs, gpu)
+        print(f"{name}: {len(df)} messages in {secs:.0f}s on {gpu} -> {path}")
 
 
 def main():
@@ -193,6 +216,9 @@ def main():
     p.add_argument("--r", type=int, default=16)
     p.add_argument("--alpha", type=int, default=32)
     p.add_argument("--dropout", type=float, default=0.05)
+    p.add_argument("--val-labels", type=Path, default=None,
+                   help="labels for pool val (msg_id + signals, blanks allowed) to pick the epoch; "
+                        "default: the pool's keyword labels")
     p.set_defaults(fn=cmd_train)
 
     p = sub.add_parser("score", parents=[common])
