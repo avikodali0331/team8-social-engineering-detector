@@ -1,0 +1,20 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "guide": "annotation/llm_guide.md",
+  "shots": 0,
+  "shots_by_signal": {
+    "urgency": 0,
+    "fake_authority": 0,
+    "info_request": 0,
+    "gift_offer": 0,
+    "too_good_to_be_true": 0,
+    "age_probing": 0,
+    "secrecy": 0,
+    "platform_migration": 0
+  },
+  "device": "NVIDIA L4",
+  "dtype": "torch.float16",
+  "batch_size": 16,
+  "system": "You annotate short messages (SMS, email fragments, chat lines) for a research dataset on social-engineering signals. Answer each question with only Yes or No.",
+  "question": "Rule: {rule}\nIn messages, <URL> stands for a link, <EMAIL> for an email address and <SECRET> for a hidden password.\n\nSignal: {name}\nDefinition: {definition}\n\nMessage: \"\"\"{text}\"\"\"\n\nDoes this message show the signal \"{name}\"? Answer Yes or No."
+}
