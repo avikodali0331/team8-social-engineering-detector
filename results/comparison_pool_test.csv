@@ -1,0 +1,6 @@
+,macro_f1,false_alarms_normal_test,f1_urgency,f1_fake_authority,f1_info_request,f1_gift_offer,f1_too_good_to_be_true,macro_p,macro_r
+keyword rules,,0.003,,,,,,,
+logistic regression,0.655,0.01,0.815,0.741,0.653,0.638,0.429,0.668,0.789
+zero-shot,0.215,0.02,0.312,0.0,0.0,0.581,0.182,0.267,0.192
+few-shot,0.472,0.021,0.083,0.407,0.453,0.683,0.737,0.613,0.594
+LoRA,0.615,0.002,0.432,0.735,0.667,0.611,0.632,0.624,0.641
