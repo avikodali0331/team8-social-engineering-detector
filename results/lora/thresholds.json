@@ -1,10 +1,10 @@
 {
   "thresholds": {
-    "urgency": 0.99509,
-    "fake_authority": 0.90192,
-    "info_request": 0.99371,
-    "gift_offer": 0.97631,
-    "too_good_to_be_true": 0.23092
+    "urgency": 0.41727,
+    "fake_authority": 0.36387,
+    "info_request": 0.32167,
+    "gift_offer": 0.05665,
+    "too_good_to_be_true": 0.49011
   },
   "precision_rule_met_on_val": {
     "urgency": true,
@@ -13,6 +13,14 @@
     "gift_offer": true,
     "too_good_to_be_true": true
   },
-  "false_alarm_rate_normal_val": 0.0,
-  "note": "trained signals: best F1 with precision >= 0.80 on pool val (keyword labels); probe-only: start at 0.5; then all raised until <= 2% of normal_val is flagged"
+  "false_alarm_rate_normal_val": 0.004,
+  "val_labels": "data/llm_labels/poolval/consensus.csv",
+  "val_labeled_per_signal": {
+    "urgency": 181,
+    "fake_authority": 184,
+    "info_request": 189,
+    "gift_offer": 194,
+    "too_good_to_be_true": 197
+  },
+  "note": "trained signals: best F1 with precision >= 0.80 on pool val (val_labels); probe-only: start at 0.5; then all raised until <= 2% of normal_val is flagged"
 }
