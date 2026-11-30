@@ -1,5 +1,5 @@
 {
-  "val_labels": "data\\llm_labels\\poolval\\consensus.csv",
+  "val_labels": "data/llm_labels/poolval/consensus.csv",
   "val_labeled_per_signal": {
     "urgency": 181,
     "fake_authority": 184,

@@ -295,7 +295,7 @@ def cmd_tune(args):
     # would put it back on that score and flag the message again (above the 2% cap)
     out = {"thresholds": {s: float(v) for s, v in th.items()}, "precision_rule_met_on_val": met,
            "false_alarm_rate_normal_val": round(fa, 4),
-           "val_labels": str(args.val_labels) if args.val_labels else "keyword",
+           "val_labels": Path(args.val_labels).as_posix() if args.val_labels else "keyword",
            "val_labeled_per_signal": {s: int(labels[s].notna().sum()) for s in signals if s in TRAINED},
            "note": "trained signals: best F1 with precision >= 0.80 on pool val (val_labels); "
                    "probe-only: start at 0.5; then all raised until <= 2% of normal_val is flagged"}

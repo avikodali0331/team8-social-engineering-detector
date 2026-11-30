@@ -126,7 +126,7 @@ def cmd_train(args):
            "alpha": args.alpha, "dropout": args.dropout, "target_modules": TARGET_MODULES, "lr": args.lr,
            "batch_size": args.batch_size, "max_len": args.max_len, "epochs": args.epochs,
            "n_train": len(train), "n_val": len(val), "trainable_params": n_train,
-           "val_labels": str(args.val_labels) if args.val_labels else "keyword",
+           "val_labels": Path(args.val_labels).as_posix() if args.val_labels else "keyword",
            "val_labeled_per_signal": {s: int(mask[:, j].sum()) for j, s in enumerate(TRAINED)}, "history": []}
     best = -1.0
     t_start = time.time()

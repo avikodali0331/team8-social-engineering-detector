@@ -188,7 +188,7 @@ def main():
     fa_rules = float(rules_nt[SIGNALS].any(axis=1).mean())
 
     results = {
-        "val_labels": str(args.val_labels) if args.val_labels else "keyword",
+        "val_labels": Path(args.val_labels).as_posix() if args.val_labels else "keyword",
         "val_labeled_per_signal": {s: int(yva[s].notna().sum()) for s in SIGNALS},
         "C": C, "c_search_val_mean_pr_auc": {str(k): round(v, 4) for k, v in c_search.items()},
         "thresholds": {s: round(float(th[s]), 4) for s in SIGNALS},
