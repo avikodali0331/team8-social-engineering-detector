@@ -297,7 +297,28 @@ about work email); 56 of 205 phishing/spam test messages have no trained signal 
 28 spam ads); 84 of 149 test messages with a signal show 2+; rules vs apps on pool val: 66 cells missed, 8 over-fired.
 matplotlib added to requirements.txt.
 
-Next: notebook 03 on an L4 (Part A, then Part B: test250 + probes, once). The L4 was unavailable on Nov 30; retry later (or rerun all of notebook 02 on another GPU type first).
+Notebook 03 run on Colab (L4), Part A (394f519–6c25ad8) and Part B (58bf12e–e4939e4). All test sets are now used:
+no more tuning, retraining or rescoring. Part B first failed its LR equality check only because lr_results.json held a
+Windows path; paths are now stored with forward slashes (443cea9), numbers were identical.
+Test250 (final labels), macro P / R / F1 at the frozen thresholds, then macro AP (`results/comparison_test250.csv`):
+rules 0.88 / 0.48 / 0.61 (no scores, so no AP); LR 0.83 / 0.63 / 0.71, AP 0.83; zero-shot 0.56 / 0.22 / 0.26, AP 0.53;
+few-shot 0.69 / 0.51 / 0.47, AP 0.64; LoRA 0.83 / 0.51 / 0.62, AP 0.80.
+Per-signal F1 (URG/AUTH/INFO/GIFT/TGTBT): rules .71/.57/.60/.47/.72; LR .71/.77/.72/.77/.59; zero-shot
+.37/.00/.04/.55/.36; few-shot .16/.55/.61/.70/.32; LoRA .44/.64/.71/.72/.60.
+Check60 alone (`comparison_check60.csv`), macro F1: rules 0.65, LR 0.77, zero-shot 0.27, few-shot 0.44, LoRA 0.67; same
+ranking, so the app-made labels don't favor the Qwen methods.
+Findings: LR is the best method on the 250, LoRA second (close on precision, lower recall, mostly URG recall 0.30).
+The precision floor kept every high-precision method's recall low; the rules are precise (0.79–0.94) but miss about half.
+Zero-shot thresholds sit at 0.998–0.999 (the model says Yes to almost everything), which kills AUTH and INFO.
+Few-shot flips URG (recall 0.09) and AUTH (precision 0.41). Probe-only signals on the 250 (which has none): few-shot
+flags SEC 57 and PLAT 78 of 250, zero-shot SEC 82, PLAT 52, AGE 24, so they over-fire on real scams.
+Probes (50, synthetic), F1 AGE / SEC / PLAT: zero-shot 0.83 / 0.63 / 0.61, few-shot 0.95 / 0.74 / 0.67 (AP 0.99 / 0.81 /
+0.88); few-shot helps on every probe signal.
+False alarms on normal_test (Part A): rules 0.3%, LR 1.0%, zero-shot 2.0%, few-shot 2.1% (just over the cap), LoRA 0.2%.
+Cost (L4, ms per message on test250): zero-shot 137, few-shot 1,225, LoRA 9.0; LR 0.2 on CPU. Training: LR 0.9 s
+(CPU), LoRA 358.8 s (8 epochs; kept epoch 1 after 45.8 s).
+
+Next: report and slides (Dec 2 cohort report, Dec 9 talk, Dec 13 report).
 
 Known limitations for the report: phishing emails date 2015–2022 but legit emails 1992–2008 (era
 vocabulary confound); keyword labels encode the rules' bias; small test sets; DailyDialog is scripted.
