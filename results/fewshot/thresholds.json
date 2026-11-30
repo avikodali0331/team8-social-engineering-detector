@@ -1,7 +1,7 @@
 {
   "thresholds": {
     "urgency": 0.99418,
-    "fake_authority": 0.62247,
+    "fake_authority": 0.6224700009999999,
     "info_request": 0.93903,
     "gift_offer": 0.99894,
     "too_good_to_be_true": 0.98813,

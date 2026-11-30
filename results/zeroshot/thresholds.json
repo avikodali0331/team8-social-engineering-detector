@@ -5,8 +5,8 @@
     "info_request": 0.99942,
     "gift_offer": 0.99958,
     "too_good_to_be_true": 0.99788,
-    "age_probing": 0.99014,
-    "secrecy": 0.94893,
+    "age_probing": 0.990140001,
+    "secrecy": 0.948930001,
     "platform_migration": 0.5
   },
   "precision_rule_met_on_val": {

@@ -274,7 +274,9 @@ def cmd_tune(args):
         else:
             th[s], met[s] = 0.5, None  # no labeled validation data for probe-only signals
     th, fa = apply_cap(th, nv, signals)
-    out = {"thresholds": {s: round(v, 5) for s, v in th.items()}, "precision_rule_met_on_val": met,
+    # not rounded: scores have 5 decimals and a capped threshold is a score + 1e-9, so rounding it to 5 decimals
+    # would put it back on that score and flag the message again (above the 2% cap)
+    out = {"thresholds": {s: float(v) for s, v in th.items()}, "precision_rule_met_on_val": met,
            "false_alarm_rate_normal_val": round(fa, 4),
            "note": "trained signals: best F1 with precision >= 0.80 on pool val (keyword labels); "
                    "probe-only: start at 0.5; then all raised until <= 2% of normal_val is flagged"}
