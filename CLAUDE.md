@@ -280,10 +280,24 @@ Retuned locally on the app labels (deterministic; notebook 02's tune cells give 
   false alarms 0.1%→1.0%; on the keyword-labeled pool test split macro P/R/F1 0.85/0.59/0.66 → 0.67/0.79/0.66.
 - zero-shot: val macro F1 0.33 (AUTH and INFO recall ≤ 0.03, TGTBT precision rule not met); few-shot: 0.58 (AUTH
   and INFO precision rule not met). The 2% cap is still not the binding constraint; the precision floor is.
-- LoRA: needs notebook 02 (8 epochs, epoch picked on the app labels, then tune).
+- LoRA: notebook 02 rerun on Colab (Nov 30, L4, commits a37d991–bb74325; zero-/few-shot thresholds identical to the
+  local tune apart from the path separator). 8 epochs, 44.7–45.8 s training each (358.8 s total, + 1.6 s val pass);
+  kept epoch 1 (val macro AP 0.857 on the app labels; epochs 2–8: 0.820–0.845). Val loss is lowest at epoch 1 and rises
+  every epoch (0.24 → 0.60) while train loss falls to 0.0001: after one epoch the model fits the keyword labels,
+  which the app labels disagree with. The pick is nearly a tie: without TGTBT (7 positives, AP 0.73–0.88 across
+  epochs) epochs 1 and 8 score 0.850 vs 0.852. Report it as is (the rule is best macro AP on val).
+  Thresholds 0.06–0.49, precision rule met for all 5, normal_val flagged 0.4%. Scoring 4.8 ms/message (normal_val, L4).
+Validation P/R/F1 on the app labels at the frozen thresholds (in-sample): macro F1 zero-shot 0.33, few-shot 0.58,
+LoRA 0.74; normal_val flagged 2.0%, 2.0%, 0.4%.
 
-Next: notebook 02 (only the LoRA cells need GPU work; zero-/few-shot skip scoring) → notebook 03 (Part A, then Part
-B: test250 + probes, once).
+Data description for the report and slides (Nov 30): `src/data_report.py` → `report/data/` (6 figures, `tables.md`,
+`examples.md`, and `data_section.md`, a draft Data section + 3-slide plan). Examples are hand-picked by msg_id from pool
+train/val (not the test sets). Notable facts it surfaced: the normal sets have no legit email (the 2% cap says nothing
+about work email); 56 of 205 phishing/spam test messages have no trained signal (28 phishing footers/subject lines,
+28 spam ads); 84 of 149 test messages with a signal show 2+; rules vs apps on pool val: 66 cells missed, 8 over-fired.
+matplotlib added to requirements.txt.
+
+Next: notebook 03 on an L4 (Part A, then Part B: test250 + probes, once). The L4 was unavailable on Nov 30; retry later (or rerun all of notebook 02 on another GPU type first).
 
 Known limitations for the report: phishing emails date 2015–2022 but legit emails 1992–2008 (era
 vocabulary confound); keyword labels encode the rules' bias; small test sets; DailyDialog is scripted.
