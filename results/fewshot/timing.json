@@ -1,0 +1,16 @@
+{
+  "test": {
+    "messages": 201,
+    "prompts": 1608,
+    "seconds": 249.5,
+    "ms_per_message": 1241.3,
+    "device": "NVIDIA L4"
+  },
+  "normal_test": {
+    "messages": 1000,
+    "prompts": 8000,
+    "seconds": 1211.2,
+    "ms_per_message": 1211.2,
+    "device": "NVIDIA L4"
+  }
+}

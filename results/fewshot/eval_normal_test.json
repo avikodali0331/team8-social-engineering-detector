@@ -1,0 +1,26 @@
+{
+  "set": "normal_test",
+  "subset": null,
+  "messages": 1000,
+  "thresholds": {
+    "urgency": 0.99418,
+    "fake_authority": 0.6584300009999999,
+    "info_request": 0.76066,
+    "gift_offer": 0.92192,
+    "too_good_to_be_true": 0.99014,
+    "age_probing": 0.5,
+    "secrecy": 0.5,
+    "platform_migration": 0.5
+  },
+  "false_alarm_rate": 0.021,
+  "flags_by_signal": {
+    "urgency": 0,
+    "fake_authority": 18,
+    "info_request": 4,
+    "gift_offer": 0,
+    "too_good_to_be_true": 0,
+    "age_probing": 1,
+    "secrecy": 4,
+    "platform_migration": 3
+  }
+}

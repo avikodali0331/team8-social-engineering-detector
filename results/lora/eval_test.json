@@ -1,0 +1,64 @@
+{
+  "set": "test",
+  "subset": null,
+  "messages": 201,
+  "thresholds": {
+    "urgency": 0.41727,
+    "fake_authority": 0.36387,
+    "info_request": 0.32167,
+    "gift_offer": 0.05665,
+    "too_good_to_be_true": 0.49011
+  },
+  "trained_signals": {
+    "urgency": {
+      "precision": 0.571,
+      "recall": 0.348,
+      "f1": 0.432,
+      "accuracy": 0.896,
+      "positives": 23,
+      "pr_auc": 0.589
+    },
+    "fake_authority": {
+      "precision": 0.694,
+      "recall": 0.781,
+      "f1": 0.735,
+      "accuracy": 0.91,
+      "positives": 32,
+      "pr_auc": 0.866
+    },
+    "info_request": {
+      "precision": 0.552,
+      "recall": 0.842,
+      "f1": 0.667,
+      "accuracy": 0.92,
+      "positives": 19,
+      "pr_auc": 0.6
+    },
+    "gift_offer": {
+      "precision": 0.55,
+      "recall": 0.688,
+      "f1": 0.611,
+      "accuracy": 0.93,
+      "positives": 16,
+      "pr_auc": 0.712
+    },
+    "too_good_to_be_true": {
+      "precision": 0.75,
+      "recall": 0.545,
+      "f1": 0.632,
+      "accuracy": 0.965,
+      "positives": 11,
+      "pr_auc": 0.727
+    },
+    "macro": {
+      "precision": 0.624,
+      "recall": 0.641,
+      "f1": 0.615
+    },
+    "micro": {
+      "precision": 0.617,
+      "recall": 0.653,
+      "f1": 0.635
+    }
+  }
+}
