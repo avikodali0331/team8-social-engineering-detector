@@ -1,0 +1,25 @@
+m083770 | ? | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "urgently needed" without deadline + "Microsoft Financial Center" + "pending Wire Transfer payment" as bait
+m081116 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "unusual activities" + "keep your account active" + "Navy Federal Credit Union"
+m079887 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "That Was Not Me" with USAA footer, unclear whether an alert
+m090576 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090832 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m085399 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082060 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "request in our server to SHUTDOWN" + "all your emails will be lost"
+m086233 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080300 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "sent from our SSL servers" + "not been able to deliver 8 messages"
+m089455 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090413 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090793 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT" + "Valid 12hrs only" + "2000 prize GUARANTEED"
+m023319 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081618 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "within 24 hours" + "confirm your info, just like you would for signin"
+m089871 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "December only!" + "entitled to update to the latest colour camera mobile for Free"
+m090504 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "claim 2 VIP row A Tickets" + "gift guaranteed" for a call
+m079795 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "not be able to receive new mail" + "WebMail Help Desk" + "re-validate your email account"
+m012104 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090341 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE Bluetooth" offered to get the reader to call MobileUpd8
+m089983 | 0 | 0 | 0 | 1 | ? | 0 | 0 | 0 | "selected to receive a 350 award" but "if you have a match"
+m077889 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m085047 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m088083 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m092286 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "specially selected to receive a 2000 pound award" + "BEFORE the lines close"
+m010181 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

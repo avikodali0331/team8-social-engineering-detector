@@ -1,0 +1,25 @@
+m084333 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "shared with you on Sharepoint Storage" brand notice + "Click To View Document"
+m079746 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "sign in to your account and update your information" + "USAA"
+m084113 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Malware-Byte" receipt brand notice with renewal charge
+m082477 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m092135 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083662 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Important - Unusual activity has been detected" implies a consequence but states none
+m082852 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m087376 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082844 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "IT technical support" + "use the attached Outlook Web Access to upgrade"
+m082616 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "apple id has been locked" + "You must review and update your information"
+m009612 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082567 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084555 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "in order to continue using your Apple ID" + "Verify your account information" + "Billing Team"
+m088845 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081374 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "verify your identity today or your account will be disabled" + "Apple ID"
+m083114 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m091091 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "chance to WIN a FREE Bluetooth Headset" + "reply back"
+m089778 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "REPLY LOTR by 2 June" + "Chance 2 WIN LOTR soundtrack CDs"
+m083367 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084601 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Unverified accounts will be suspended on" + "Verify your MetaMask Wallet"
+m077757 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m089438 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080465 | 1 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "within two(2) days" + "VERIFY your account information" + unnamed "We" provider
+m050041 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m091733 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "free wallpaper text HEART to 88888 now!"

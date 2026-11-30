@@ -1,0 +1,25 @@
+m079253 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082034 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080464 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "closure of your account" pressures the reader to "VERIFY your account information."\
+m082868 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Verify" requests account verification, while "before it's suspended" threatens a consequence.\
+m083313 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "DHL Express" lends authority to the required submission of KYC information.\
+m083111 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "To lift this restriction" pressures the reader to "verify some of your personal details."\
+m087716 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "WON a guaranteed £1000 cash or £5000 prize" promises an implausibly large reward for calling.\
+m079871 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | The purported PayPal security warning threatens continued account limitations and requests login.\
+m090925 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082306 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Dropbox account expiring soon" invokes brand authority and impending account expiration.\
+m091793 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092526 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084778 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090287 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089258 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081781 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092384 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m018498 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m041685 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079611 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "pending status" pressures account upgrading through a link endorsed by the purported "Mail Service Team."\
+m080998 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" invokes authority, while the incoming money transfer and temporary hold create bait and pressure.\
+m080340 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080008 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "To lift up this restriction" pressures the reader to "verify your identity."\
+m062560 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092324 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

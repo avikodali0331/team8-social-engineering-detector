@@ -1,0 +1,25 @@
+m083770 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Urgently needed" pressures action, while "Microsoft Financial Center" lends institutional credibility.\
+m081116 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Keep your account active" implies a consequence, and "Navy Federal Credit Union" claims authority.\
+m079887 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090576 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090832 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m085399 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082060 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "SHUTDOWN" and "all your emails ... will be lost" threaten consequences under claimed server authority.\
+m086233 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080300 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Our SSL severs" claims technical authority, while undelivered emails create pressure.\
+m089455 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090413 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090793 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT", "Valid 12hrs only" and "2000 prize GUARANTEED" pressure action through an implausible reward.\
+m023319 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081618 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Confirm your information within 24 hours" requests personal information under a deadline.\
+m089871 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "December only" limits the offer of a mobile upgrade "for Free".\
+m090504 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "2 VIP row A Tickets" or a guaranteed gift encourages calling.\
+m079795 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Unable to receive new mail", "WebMail Help Desk Administrator" and "re-validate your email account" establish the signals.\
+m012104 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090341 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Update_Now" encourages immediate action, while "FREE Bluetooth" offers a gift.\
+m089983 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Selected to receive a ?350 award" promises substantial money for a simple phone call.\
+m077889 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m085047 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088083 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092286 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "BEFORE the lines close" pressures action to claim an implausibly generous "2000 pound award".\
+m010181 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

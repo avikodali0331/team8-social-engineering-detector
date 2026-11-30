@@ -1,0 +1,25 @@
+m075012 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081220 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092374 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m016903 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082568 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081954 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Password will soon expire," threatened blocking, "IT Support," and email validation through a link.\
+m089163 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Final Chance," "today," and "now" pressure readers to claim £150 worth of vouchers.\
+m085809 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089620 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083320 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "DHL Express" claims organizational authority while requesting readers to "RECONFIRM ADDRESS."\
+m089588 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084176 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Server Admin" invokes authority and withheld messages due to low storage pressure readers to use the release link.\
+m081960 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | "Sykpe ID for faster communication" requests an alternative communication channel.\
+m012991 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088850 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE for 1st week" offers a reward for texting NOKIA.\
+m045405 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089013 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080837 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m086236 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090221 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Get ... now" urges immediate action through the reply code.\
+m083855 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | "Within 3 days," "our public quota," "Verify email," and "free 5 year quota plan" establish the signals.\
+m088164 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Chat now" urges an immediate call to the premium-rate number.\
+m088194 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "500 FREE Text Messages" offers a reward activated by texting CREDIT.\
+m081313 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m087908 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "URGENT" pressures action, while "won a 1 week FREE membership" offers a reward for texting CLAIM.

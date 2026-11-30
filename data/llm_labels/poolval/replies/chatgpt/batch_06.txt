@@ -1,0 +1,25 @@
+m084115 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Malware-Bytes Team" confirms a new security software plan.\
+m092403 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m014247 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091796 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081958 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Reply Now" pressures action, while "Import Manager" and "[verified]" establish authority.\
+m087347 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083345 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Email account will be shut down" threatens account loss.\
+m081793 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088014 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m086981 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090425 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082986 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "American Express Online Team" lends authority to the form completion request.\
+m089541 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081970 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Expire in 10 days," "IT Help Desk," and "update your email account" establish the signals.\
+m081541 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Blocked soon," "Email Security Team," and "VERIFY & REACTIVATE" establish the signals.\
+m091569 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080674 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "USAA Checking Account Security Validation Notification" impersonates a bank security notice.\
+m088633 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092165 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089451 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Before 1st Sept" sets a purchase deadline, while "play footy at a top stadium" offers a reward.\
+m091509 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Specially selected" to receive "£1000 cash or a 4\* holiday" for calling promises an implausibly generous reward.\
+m081317 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Temporarily suspended," "our regular update," and "verify your details" convey pressure, administrative authority, and information solicitation.\
+m081117 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Dropbox Service" impersonates an official document-sharing notification to encourage file access.\
+m079068 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084032 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Within 72 hours," "Netflix membership," and "update your information" establish the signals.

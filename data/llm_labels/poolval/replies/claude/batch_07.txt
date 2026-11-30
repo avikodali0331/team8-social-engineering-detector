@@ -1,0 +1,25 @@
+m079253 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082034 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080464 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "will result to closure of your account" + "VERIFY your account information"
+m082868 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "before it's suspended" + "Verify <EMAIL>"
+m083313 | ? | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "DHL Express" + "submission of required KYC"; delivery date conditional on it, pressure unclear
+m083111 | 1 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "lift this restriction" + "verify some of your personal details"; bank implied only by FDIC footer
+m087716 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "WON a guaranteed £1000 cash or £5000 prize" for a phone call
+m079871 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "PayPal account will remain limited" + "login to your PayPal account"
+m090925 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082306 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Dropbox account expiring soon"
+m091793 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m092526 | 0 | 0 | 0 | ? | 0 | 0 | 0 | 0 | "HALF PRICE Rental camcorder"; unclear whether camcorder is free or just a discount
+m084778 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m090287 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m089258 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081781 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Email Security update" may imply security team, but no org or request
+m092384 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m018498 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m041685 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m079611 | ? | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Mail Service Team" + "Upgrade your email Account" via link; mails "on pending status"
+m080998 | ? | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "USAA" + "money transfer has just been sent"; "temporarily put a hold" pressure unclear
+m080340 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080008 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "To lift up this restriction" + "verify your identity"
+m062560 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m092324 | 0 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "Search postcode" may ask for location details

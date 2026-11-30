@@ -267,11 +267,23 @@ score-based methods on those labels; LoRA retrained for 8 epochs; record trainin
   `<out>/timing.json` (seconds, ms per message, device; model load excluded). Notebook 03 Part A builds
   `results/method_cost.csv` (training time; ms per message on normal_test). LR timing is CPU, Qwen GPU; say so.
   Zero-/few-shot val timings from the first run were mostly lost (only few-shot normal_val: 1,221 s on the L4).
-- Tested locally (fake labels, Qwen2.5-0.5B, 40 messages); not yet run with real labels.
-Steps: label the 8 batches in both apps → `parse` → `merge` → LR retrain locally with `--val-labels` (commit
-results/lr_*) → notebook 02 again (zero-/few-shot skip scoring and only retune; LoRA retrains) → notebook 03.
+- Tested locally (fake labels, Qwen2.5-0.5B, 40 messages) before the real labels existed.
+Pool val app labels done (Nov 30, same models as the 250): all 16 replies parse cleanly; Claude vs ChatGPT kappa
+URG 0.94, AUTH 1.00, INFO 0.94, GIFT 0.98, TGTBT 0.93; 45 of 200 messages have a blank cell (mostly Claude unsure:
+URG 15, AUTH 16, INFO 8). Labeled cells / positives: URG 181/43, AUTH 184/42, INFO 189/31, GIFT 194/23, TGTBT 197/7
+(only 7 TGTBT positives: its threshold is noisy). Keyword labels on the same cells give far fewer positives (URG 19,
+AUTH 29, INFO 17, GIFT 14, TGTBT 9; agreement 0.83–0.98), so the rules miss many signals the guide counts.
+Ranking quality (macro AP) is higher against the app labels for every method: zero-shot 0.48→0.56, few-shot
+0.48→0.68, LoRA (old 4-epoch adapter) 0.79→0.87.
+Retuned locally on the app labels (deterministic; notebook 02's tune cells give the same files):
+- LR (`results/lr_results.json`, `lr_timing.json`): C 16→1, thresholds lower (0.29–0.47, TGTBT 0.93); normal_test
+  false alarms 0.1%→1.0%; on the keyword-labeled pool test split macro P/R/F1 0.85/0.59/0.66 → 0.67/0.79/0.66.
+- zero-shot: val macro F1 0.33 (AUTH and INFO recall ≤ 0.03, TGTBT precision rule not met); few-shot: 0.58 (AUTH
+  and INFO precision rule not met). The 2% cap is still not the binding constraint; the precision floor is.
+- LoRA: needs notebook 02 (8 epochs, epoch picked on the app labels, then tune).
 
-Next: app labels for pool val → LR + notebook 02 retune → notebook 03 (Part A, then Part B: test250 + probes, once).
+Next: notebook 02 (only the LoRA cells need GPU work; zero-/few-shot skip scoring) → notebook 03 (Part A, then Part
+B: test250 + probes, once).
 
 Known limitations for the report: phishing emails date 2015–2022 but legit emails 1992–2008 (era
 vocabulary confound); keyword labels encode the rules' bias; small test sets; DailyDialog is scripted.

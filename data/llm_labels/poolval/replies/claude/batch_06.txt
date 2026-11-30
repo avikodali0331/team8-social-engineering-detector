@@ -1,0 +1,25 @@
+m084115 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Regards, Malware-Bytes Team" receipt notice impersonating the brand
+m092403 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m014247 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m091796 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081958 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Trade Center ... [verified] ... has sent you an inquiry" may mimic a platform notice
+m087347 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m083345 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Email account will be shut down!"
+m081793 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m088014 | 0 | 0 | 0 | ? | 0 | 0 | 0 | 0 | "with your credits for 2 new videosounds" unclear if offered free
+m086981 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m090425 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082986 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "customer care message from American Express" + "download and complete this form"
+m089541 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081970 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "expire in 10 days" + "IT Help Desk" + "update your email account"
+m081541 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "blocked soon" + "Email Security Team" + "verify your mailbox"
+m091569 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080674 | 0 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "USAA ... Security Validation Notification", validation implied but not requested
+m088633 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m092165 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m089451 | ? | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "walk out a winner" prize offer + promo deadline "before 1st Sept"
+m091509 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "specially selected 2 receive £1000 cash or a 4* holiday" for a call
+m081317 | 1 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "temporarily suspended" + unnamed "our regular update" + "verify your details"
+m081117 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Dropbox Service" notice about uploaded documents
+m079068 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084032 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "within 72 hours" + "Netflix membership" + "update your information"

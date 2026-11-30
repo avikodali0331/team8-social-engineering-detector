@@ -1,0 +1,25 @@
+m090727 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090772 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Now" pressures immediate action and "free camcorder" offers a reward.\
+m090742 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082441 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Nedbanks" establishes institutional authority while "advise us if your email address changes" requests personal information.\
+m081883 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Account Security Requires An Important Update" invokes security authority and requests an account information update.\
+m081087 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m087850 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "As many FREE Requests" offers a free benefit to encourage engagement.\
+m086960 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081067 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091869 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m067240 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Could I have your credit card please?" explicitly requests payment information.\
+m088437 | 1 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | "HOTMIX FM" claims authority, offering "£5000.00" for a call before "29/03/05" or forfeiture.\
+m081318 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Regain instant access" leverages lost access, while "Internet support team" claims official authority.\
+m002239 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m074892 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088749 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089066 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Txt CHAT to 86688 now!" pressures immediate action.\
+m087761 | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | "Txt GIRL or BLOKE & ur NAME & AGE" requests personal information and explicitly probes age.\
+m079873 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Our Help Center" and "PayPaI Inc." invoke organizational authority to encourage clicking.\
+m070006 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m078813 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090798 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079234 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084526 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "IMPORTANT" and "Incoming failed messages" leverage disruption, while "Ticket ID" and "Webmail Inbox" imply official authority.\
+m084077 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

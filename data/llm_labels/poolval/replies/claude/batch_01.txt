@@ -1,0 +1,25 @@
+m083366 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "stop further disabling of your bank account" + "Chase" + "click here to restore"
+m083862 | ? | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "FedEx Office" alert; "package has been returned" states a consequence but sets no deadline
+m044545 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m090651 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084177 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "login via portal"
+m090309 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Customer service announcement"; call request alone isn't an info request
+m087229 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m087837 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "call 08000776320 now"
+m054516 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m088912 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "WON a guaranteed £1000 cash or a £2000 prize" + "call to claim"
+m091821 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082636 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m085081 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m090478 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m037434 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080288 | 1 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "update your account now" + "temporary suspension"; unnamed sender addressing "all account holders"
+m081836 | ? | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Chase Bank account" alert; "discovered conflicts" gives no clear threatened consequence
+m089530 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081835 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "will pend all incoming transactions" + "Chase" + "click below to resolve" account update
+m089357 | 0 | 0 | 0 | ? | 0 | 0 | 0 | 0 | "offer of a new nokia fone and camcorder" doesn't say free
+m081643 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "cannot be used until you verify it" + "Apple Support"
+m077496 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081885 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m086426 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m079222 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

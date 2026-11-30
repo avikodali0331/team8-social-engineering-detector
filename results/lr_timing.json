@@ -1,0 +1,10 @@
+{
+  "machine": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD (CPU)",
+  "train_seconds": 0.9,
+  "train_seconds_incl_c_search_and_tuning": 6.32,
+  "n_train": 1599,
+  "predict_seconds_pool_test": 0.043,
+  "n_pool_test": 201,
+  "ms_per_message": 0.213,
+  "note": "train = fitting TF-IDF + the 5 logistic regressions at the chosen C; predict includes the TF-IDF transform"
+}

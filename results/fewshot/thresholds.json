@@ -1,10 +1,10 @@
 {
   "thresholds": {
     "urgency": 0.99418,
-    "fake_authority": 0.6224700009999999,
-    "info_request": 0.93903,
-    "gift_offer": 0.99894,
-    "too_good_to_be_true": 0.98813,
+    "fake_authority": 0.6584300009999999,
+    "info_request": 0.76066,
+    "gift_offer": 0.92192,
+    "too_good_to_be_true": 0.99014,
     "age_probing": 0.5,
     "secrecy": 0.5,
     "platform_migration": 0.5
@@ -20,5 +20,13 @@
     "platform_migration": null
   },
   "false_alarm_rate_normal_val": 0.02,
-  "note": "trained signals: best F1 with precision >= 0.80 on pool val (keyword labels); probe-only: start at 0.5; then all raised until <= 2% of normal_val is flagged"
+  "val_labels": "data\\llm_labels\\poolval\\consensus.csv",
+  "val_labeled_per_signal": {
+    "urgency": 181,
+    "fake_authority": 184,
+    "info_request": 189,
+    "gift_offer": 194,
+    "too_good_to_be_true": 197
+  },
+  "note": "trained signals: best F1 with precision >= 0.80 on pool val (val_labels); probe-only: start at 0.5; then all raised until <= 2% of normal_val is flagged"
 }

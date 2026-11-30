@@ -1,0 +1,25 @@
+m090727 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m090772 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "free camcorder" offered + "call 08000930705 Now"
+m090742 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082441 | 0 | ? | ? | 0 | 0 | 0 | 0 | 0 | Nedbank voice asks "advise us if your email address changes", benign but conditional
+m081883 | ? | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Account Security Requires An Important Update" + "we have detected an error"
+m081087 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m087850 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "as many FREE Requests with <URL> as you wish"
+m086960 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081067 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m091869 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m067240 | 0 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "Could I have your credit card please?" in what reads as an ordinary sale
+m088437 | 1 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | "calling from HOTMIX FM" + "£5000.00" + "claim before 29/03/05 or your prize will be transferred"
+m081318 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "click the link below in order to regain instant access" + "Internet support team"
+m002239 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m074892 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m088749 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m089066 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Txt CHAT to 86688 now!"
+m087761 | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | "Txt GIRL or BLOKE & ur NAME & AGE"
+m079873 | ? | 1 | ? | 0 | 0 | 0 | 0 | 0 | "PayPaI" + clicking "Remove Limitation" implies a limited account and a login
+m070006 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m078813 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m090798 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m079234 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084526 | ? | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Ticket ID" + "IMPORTANT:Webmail Inbox" + "Incoming failed messages"
+m084077 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

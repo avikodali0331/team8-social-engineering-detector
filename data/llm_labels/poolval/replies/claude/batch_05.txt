@@ -1,0 +1,25 @@
+m075012 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081220 | ? | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Suspicious Activity Notification" implies a security alert but names no sender or consequence
+m092374 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m016903 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082568 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Nedbank will email your statement" is a brand notice, but general info with no alert
+m081954 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "will soon expire" + "temporary block" + "IT Support" + "Update your e-mail Click the link"
+m089163 | 1 | 0 | 0 | 1 | ? | 0 | 0 | 0 | "Final Chance" + "today" + "Claim ur £150 worth of discount vouchers"; unclear if £150 vouchers is implausible
+m085809 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m089620 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m083320 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "DHL Express" notice + "PLEASE RECONFIRM ADDRESS"
+m089588 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084176 | ? | 1 | ? | 0 | 0 | 0 | 0 | 0 | "Server Admin" + "messages still pending"; "release link" may or may not mean logging in
+m081960 | ? | ? | 0 | 0 | 0 | 0 | 0 | 1 | "Sykpe ID for faster communication" + "urgent trial order" + "Import Manager Marfin Investment Group"
+m012991 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m088850 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE for 1st week" Nokia tone, "txt NOKIA"
+m045405 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m089013 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080837 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m086236 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m090221 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m083855 | 1 | ? | 1 | ? | 0 | 0 | 0 | 0 | "within 3 days" + "Verify email"; "our public quota" implies provider; "free 5 year quota plan" as bait unclear
+m088164 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m088194 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "credited with 500 FREE Text Messages" + "txt the word: CREDIT"
+m081313 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Your payment has been approved" implies a payment service but names no brand
+m087908 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "URGENT!" + "won a 1 week FREE membership" in prize jackpot (a chance, not a certain gain)

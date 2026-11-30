@@ -1,0 +1,25 @@
+m083366 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Further disabling" pressures account restoration through a link impersonating Chase.\
+m083862 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | The returned package pressures payment through an apparent FedEx notice.\
+m044545 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090651 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084177 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Login via portal" requests credentials through a portal.\
+m090309 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Customer service announcement" claims official authority to encourage a call.\
+m087229 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m087837 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Call 08000776320 now" pressures an immediate response.\
+m054516 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088912 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Guaranteed £1000 cash or a £2000 prize" promises an unusually large reward for calling.\
+m091821 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082636 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m085081 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090478 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m037434 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080288 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "System maintenance" and "temporary suspension" support an authoritative demand to update full account information now.\
+m081836 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "We discovered conflicts with your Chase Bank account" impersonates bank authority.\
+m089530 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081835 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Pending transactions threaten consequences, while Chase authority supports the "Resolve/accountupdate" link.\
+m089357 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081643 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Cannot be used until you verify it" pressures account verification under Apple Support authority.\
+m077496 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081885 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m086426 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079222 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
