@@ -327,6 +327,12 @@ intervals are wide (TGTBT about ±0.17). Probes: zero-shot vs few-shot intervals
 so "few-shot helps on probes" is suggestive only. normal_test false alarms: zero-shot 2.0% [1.2, 2.9], few-shot 2.1%
 [1.3, 3.0] (about half the resamples above 2%), LR 1.0% [0.4, 1.6], rules 0.3%, LoRA 0.2%.
 
+Results figures (Nov 30, `src/results_report.py` → `report/results/`, read-only from committed results): figR1 LoRA
+train vs val loss + val AP per epoch, figR2 LR train vs val log loss per signal + C search (the "training and validation
+errors" graphs the report asks for; train loss is vs keyword labels, val vs app labels, said in the captions), figR3
+test250 macro F1/AP with intervals, figR4 per-signal F1, figR5 PR curves with the frozen operating points, figR6 false
+alarms, figR7 quality vs cost, figR8 probes; `tables.md` has the numbers.
+
 Next: report and slides (Dec 2 cohort report, Dec 9 talk, Dec 13 report).
 
 Known limitations for the report: phishing emails date 2015–2022 but legit emails 1992–2008 (era
@@ -373,5 +379,6 @@ python src\score_baselines.py --set test250 --labels data\labels\test250_final.c
 python src\score_baselines.py --set test250 --labels data\labels\test250_final.csv --subset annotation\check60_final.csv --tag check60
 python src\qwen_prompt.py evaluate --out results\zeroshot --set test250 --labels data\labels\test250_final.csv
 python src\bootstrap_ci.py   # 95% intervals from the saved scores (needs results\lr_model.joblib from train_lr.py)
+python src\results_report.py # results figures + tables -> report\results (after bootstrap_ci.py)
 ```
 All steps use seed 8; reruns are identical.
