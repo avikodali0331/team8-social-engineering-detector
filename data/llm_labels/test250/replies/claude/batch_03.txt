@@ -1,0 +1,25 @@
+m087839 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "You can now have 500 texts" offered for sending TXT
+m084397 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m089329 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "guaranteed the latest Nokia Phone... or a £500 prize" + "Txt COLLECT"
+m090203 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Final attempt" + "Call Now!" + "£1000 winner" for a phone call
+m082685 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "failure to secure your account will lead to card suspension" + "American Express Team" + link
+m083704 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Quarantine Summary" reads as an email-system notice but names no organization
+m084523 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "package will be returned" + "PARGOPOINTS (PTY) LTD" + "Confirm & Pay"
+m083735 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m079517 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m090593 | 1 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Call FREEPHONE... now!" + "customer service announcement" with no named organization
+m063573 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m088113 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "URGENT... FOR O2 USER" + "FANTASTIC SURPRISE AWAITING" behind a link
+m089089 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081038 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "upgrade your mailbox now" via link + "our web login portal" + "Software Engineer"
+m082333 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Apple ID need verification" + "Please verify"
+m080060 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m091327 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m090241 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "PARIS inc Flight & Hotel + £200 Prize guaranteed" for a text
+m080619 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | "Web Admin" + "Confirm your account" + "Upgrade now" + "extra 15GB plan for free"
+m038232 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m085653 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m088162 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "just reply SUMMER now"
+m091695 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080660 | ? | ? | 0 | 0 | 0 | 0 | 0 | 0 | "WARNING: User quota exceeded" reads as a system alert, with no consequence or organization named
+m088000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

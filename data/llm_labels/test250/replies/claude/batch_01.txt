@@ -1,0 +1,25 @@
+m084188 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084866 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m091118 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m088659 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Your 500 free text messages" offered alongside a text-in number
+m080103 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "will be permanently disable" + "Account Service" + "re-validate your E-mail account"
+m082803 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "24 hours" + "Suspension" + "American Express Team" + "confirm your account details"
+m079403 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m089776 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080225 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m041485 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m091196 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m090940 | 0 | ? | ? | 1 | 0 | 0 | 0 | 0 | "lucky day" + "FANTASTIC SURPRISE" as bait; unclear if "orange user" or "log onto" qualify
+m090826 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m079689 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "access is restricted due to suspicious activity" + "Dear USAA Member"
+m091899 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m091763 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "you have won" "£1000 cash" for "Just call"
+m082998 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "sent from the Attorney's Office. CASE ID"
+m091435 | 0 | 0 | 0 | 1 | ? | 0 | 0 | 0 | "biggest and best EVER cash give away"; "lots of cash" names no amount
+m085904 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m092638 | ? | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "cash-balance is currently 500 pounds" for "send GO"; "cash-in now" is weak pressure
+m084410 | 1 | ? | ? | 0 | 0 | 0 | 0 | 0 | "as soon as possible" + "prevent the loss"; unclear if quota notice or "upgrade" qualify
+m083322 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "deactivated in 24HRS" + "Support" + "Update now to continue using your account"
+m090883 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m029472 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m089159 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

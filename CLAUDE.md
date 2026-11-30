@@ -195,7 +195,19 @@ information request. It came from settling the 60, which are part of the 250, an
 it, so consensus accuracy on the 60 is somewhat optimistic; say so in the report. Decision-log rulings don't
 change Qwen's prompts, which use only the core rule + definitions (checked: unchanged).
 
-Not started (in order): apps label the 250 → adjudicate `review.csv` (190) → assemble final test labels (not written
+App batches for the 250 made Nov 29 (`data/llm_labels/test250`): 10 batches of 25 in test250 order, each with
+the guide incl. the Nov 29 ruling (guide_sha 2b28ab6ab6a4). The short project_instructions.md differs from the
+pilot's (which held the guide), so the apps' Project instructions must be replaced before labeling.
+Apps labeled the 250 (Nov 29): all 20 replies parse cleanly (ChatGPT lines end in a stray `\` from copying;
+it lands only in the free-text reason). Models: Claude Opus 5.5 (High effort) and GPT-6.2 Thinking (High).
+The pilot used GPT-6 Thinking, so the ChatGPT version differs between pilot and 250; say so in the report. Claude marks more cells unsure (URG 15, AUTH 20, INFO 14) than ChatGPT (≤ 3 per signal).
+Claude vs ChatGPT kappa: URG 0.99, AUTH 0.90, INFO 0.92, GIFT 0.99, TGTBT 1.00 (cells both decided).
+consensus.csv: 62 of 250 messages have a blank cell; review.csv: 47 rows (the 190 minus check set).
+Consensus vs `check60_final` (cells where consensus exists): agreement URG 0.93 (57 cells), AUTH 1.00 (53),
+INFO 1.00 (57), GIFT 0.95 (58), TGTBT 0.90 (60; kappa 0.64, humans 12 positives vs consensus 8); none below
+the 90% rule, TGTBT exactly at it. Optimistic for INFO, since the Nov 29 ruling came from the 60.
+
+Not started (in order): adjudicate `review.csv` (47 rows) → assemble final test labels (not written
 yet) → 50 probes (Vatsal) → notebook 02 (all Qwen methods, validation) → notebook 03 (test sets, once).
 Notebooks 01–02 can run any time (they touch no test set).
 

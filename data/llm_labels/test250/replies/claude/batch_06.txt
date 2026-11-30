@@ -1,0 +1,25 @@
+m081996 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082315 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "To continue using your email address" + "help us protect your internet" + "log in" to "complete verification"
+m028195 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m087867 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | "1000's of girls" "ready 2 4fil ur every sexual need" for texting CUTE
+m081295 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Account Access temporarily Locked" states a threatened consequence
+m080215 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "immediate" + "USAA" + "follow <URL> and follow the prompted instructions"
+m000002 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084339 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "invoice document through OneDrive" brand notice, like the WeTransfer ruling
+m084561 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Important Account Notification from <URL>" names no organization outright
+m023568 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m088687 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m079789 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084564 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Confirm Ownership" of the email account means verifying it
+m088988 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Mailbox Messaging SMS alert" is a service claim but no real organization
+m088985 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080463 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m092514 | 0 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "pls goto <URL> login" but the login is supplied, not requested
+m089235 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m078888 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m089505 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m058217 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084249 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m088898 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT" "ASAP" + "won a £2,000 bonus caller prize" for a call
+m088876 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m089127 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "chance to win £250 cash" prize draw is bait, not a certain gain

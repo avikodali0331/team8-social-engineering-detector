@@ -1,0 +1,25 @@
+m084289 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | ".PayPal" claims authority and "call us now" pressures immediate action.\
+m081322 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Login to My Account" requests account access.\
+m082863 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m087780 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "CALL 09058091854 NOW" demands immediate action.\
+m084346 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092625 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Complimentary 4\*Lux Tenerife holiday or £1000 CASH" promises an extravagant reward for calling.\
+m067299 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089973 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080527 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092167 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE 8Ball wallpaper" incentivizes texting SPIDER.\
+m076795 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089974 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "CALL 09058097189 NOW" pressures immediate action.\
+m088747 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080834 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Apple Support" requests reviewing account details through a link "as soon as possible".\
+m082162 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "FedEx" invokes failed delivery and requests re-enlisting the current mailing address.\
+m091672 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090167 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Win a Meet+Greet with Westlife" offers a prize to encourage texting.\
+m082700 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Security team" demands account verification within a "15-hours deadline", threatening permanent account deletion.\
+m080395 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "We're investigating a paypaI payment reversaI" and the case ID imply official authority.\
+m090205 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "They're selling fast!" pressures readers to purchase tickets before availability runs out.\
+m092390 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090679 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Free camcorder" incentivizes responding, while "Reply or call now" pressures immediate action.\
+m083659 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "CLICK HERE NOW", "Email Security Team", and "successful Login" establish urgency, authority, and information solicitation.\
+m080559 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Transactions on your account may be limited" pressures the reader to "confirm your identity".\
+m084356 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

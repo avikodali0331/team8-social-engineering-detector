@@ -1,0 +1,25 @@
+m081347 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082404 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Absa Bank Limited" impersonates a bank to encourage downloading a deposit receipt.\
+m091551 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Chat n date now!" encourages immediate action.\
+m084331 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "UPDATE ACCOUNT NOW" and "update your payment details" accompany a claimed Netflix identity.\
+m089660 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE Bluetooth or DVD" incentivizes calling MobileUpd8.\
+m081290 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | The apparent mailbox administrator threatens suspension and requests an account update.\
+m091442 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Our draw 4 £100 cash" offers a chance to win for texting an answer.\
+m092046 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m087935 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE entry" into a £250 competition and "ENTER to 84128 NOW" offer a reward and pressure.\
+m092203 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "You are awarded a SiPix Digital Camera" encourages calling to collect a prize.\
+m088900 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT" and "Now toClaim" pressure readers with an implausibly generous holiday or £5000 reward.\
+m083099 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "8 pending messages on hold" and "Rectify Automatic Now" invoke apparent mail-service authority and pressure.\
+m082543 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "FAILED DELIVERY" and "ATTENTION NEEDED URGENTLY" pressure the reader to act.\
+m088420 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Win VIP Tickets" offers a prize to encourage texting CLUB.\
+m084536 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090881 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE for 1st week" offers a free ringtone subscription period to encourage texting.\
+m090533 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084039 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Server notification" claims authority, threatens mailbox shutdown by a deadline, and requests email verification.\
+m088607 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m086699 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091831 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE for 1st week" offers a free ringtone subscription period to encourage texting.\
+m089307 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Your Mailbox Messaging SMS alert" claims service authority to encourage a callback.\
+m068347 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083405 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "You received files via WeTransfer" presents an apparent official brand notification.\
+m091275 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Text TONE or FLAG to 84199 NOW" pressures the reader to respond immediately.

@@ -1,0 +1,25 @@
+m082539 | ? | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "DHL Express" alert. "unable to deliver the parcel" reports a state, and it's unclear whether that is a threat
+m087808 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "draw 4 £100 gift voucher" is free entry to a prize draw
+m090061 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT collection" + "NOW" + "Ibiza Holiday or £10,000 cash"
+m080171 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Account suspension" is a threatened-consequence subject line
+m083157 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m091949 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "your prize will go to another customer"
+m082015 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "our system has detected" implies a payment provider but names no organization
+m091678 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "selected to receive a £350 award" + "call quoting claim code"
+m085121 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m091132 | ? | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Urgent" with no deadline. "awarded a complimentary trip" + "Or £1000"
+m090749 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084056 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "files will expire if not accessed by 10th August" + "files portal" notice
+m088079 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081460 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Account De-Activation Notice!!!"
+m079325 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m092493 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "won a guaranteed £200 award or even £1000 cash"
+m081767 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "within 24 hours" + "Amazon" + "update your information"
+m091270 | 0 | 0 | 0 | ? | 0 | 0 | 0 | 0 | "1st 5free" could be pricing or a free offer
+m080384 | 1 | 1 | 1 | 0 | 0 | 0 | ? | 0 | "before we Delete it" + "Apple ID" + "Verify your account". "do not share this link" is unclear
+m079769 | 1 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "messages will be returned". "we've detected" implies a provider that isn't named
+m083468 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m092503 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "awarded either £500 of CD gift vouchers" + "Free entry"
+m079973 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "temporarily limited" + "our webmail" + "Update your email"
+m083578 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "[HSBC]" system notification about held messages
+m079568 | 0 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "Check your account" is not clearly verify or update

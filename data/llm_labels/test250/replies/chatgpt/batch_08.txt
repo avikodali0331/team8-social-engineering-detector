@@ -1,0 +1,25 @@
+m082539 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "DHL Express Customer Service" claims authority over the failed parcel delivery.\
+m087808 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "£100 gift voucher" draw offers a reward for texting an answer.\
+m090061 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT", "NOW" and "£10,000 cash" pressure the reader to collect an implausibly valuable reward.\
+m080171 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Account suspension" presents a threatening account consequence.\
+m083157 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091949 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Your prize will go to another customer" threatens the loss of a reward.\
+m082015 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Transaction ID" and "our system has detected" imply official payment-service authority.\
+m091678 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "£350 award" promises a substantial reward for simply calling.\
+m085121 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091132 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Urgent", "complimentary trip" and "£1000" pressure the reader to claim an implausible reward.\
+m090749 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Our Dating Service" claims organizational authority to encourage a phone call.\
+m084056 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "File Notification" impersonates a file-sharing service, while "expire if not accessed" establishes a deadline.\
+m088079 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081460 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Account De-Activation Notice" threatens loss of account access.\
+m079325 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092493 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Guaranteed £200 award or even £1000" promises an implausibly valuable reward for calling.\
+m081767 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Amazon", "confirm your identity" and "within 24 hours" combine authority, information solicitation and urgency.\
+m091270 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "1st 5free" offers free texts to encourage participation.\
+m080384 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Apple ID", "Before we Delete it" and "Verify your account information" establish authority, urgency and information solicitation.\
+m079769 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "We've detected" implies email-provider authority, while "won't be able to send new messages" threatens service loss.\
+m083468 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Automated email" and "contact the Administrator" present the request as official account assistance.\
+m092503 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "£500 of CD gift vouchers" and "Free entry" offer substantial rewards for texting.\
+m079973 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Our webmail", "temporarily limited" and "Update your email" invoke provider authority, restricted access and account updating.\
+m083578 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "[HSBC]" and "sent by the system" lend official authority to the message-delivery request.\
+m079568 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

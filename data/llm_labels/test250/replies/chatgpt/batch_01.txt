@@ -1,0 +1,25 @@
+m084188 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084866 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091118 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088659 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "500 free text messages" offers a reward.\
+m080103 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "permanently disable" threatens consequences, "Account Service" claims authority, and "re-validate" requests account verification.\
+m082803 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "24 hours" creates urgency, "American Express Team" claims authority, and "confirm your account details" requests information.\
+m079403 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089776 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080225 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m041485 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091196 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090940 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "lucky day" and "FANTASTIC SURPRISE AWAITING YOU" imply a reward for clicking.\
+m090826 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079689 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "access is restricted" creates pressure, while "Dear USAA Member" impersonates an official security notice.\
+m091899 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091763 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "£1000 cash or £200 prize" for "Just call" promises an implausibly easy reward.\
+m082998 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091435 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "lots of cash" and "cash give away" advertise a monetary reward.\
+m085904 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092638 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "now send GO" pressures immediate action, promising "500 pounds" for a low-cost text.\
+m084410 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Mailbox quota notification" impersonates an official service, while "prevent the loss of any future emails" creates pressure.\
+m083322 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "deactivated in 24HRS" threatens consequences, "Support" claims authority, and "Update now" requests an account update.\
+m090883 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Txt me your fantasy now" and "need you now" pressure an immediate paid response.\
+m029472 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089159 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

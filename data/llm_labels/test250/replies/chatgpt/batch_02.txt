@@ -1,0 +1,25 @@
+m090648 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082819 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | PayPal payment reminder invokes the payment service's authority.\
+m079772 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Customer Care CapitalOne 360" requests an account details update.\
+m088993 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Call now" pressures collection of an unusually generous free annual cinema pass for two.\
+m081507 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | An apparent email service administrator warns that mailbox storage is running out and requests an upgrade.\
+m084374 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | An apparent email service alert uses queued messages to pressure browser re-authentication.\
+m089670 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "1st Tone FREE" offers a reward and "get txtin now" pressures immediate action.\
+m090040 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091581 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092128 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084118 | 0 | 1 | 1 | 0 | 0 | 0 | 1 | 0 | "Electronic Signature Service" requests signing in and instructs the reader not to show others the email.\
+m081696 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | An apparent account administrator threatens imminent account closure and permanent data loss unless the request is cancelled.\
+m087784 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Valid12hrs only" pressures claiming a guaranteed £800 prize through a phone call.\
+m090975 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084610 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "UPDATE MY DETAILS ON NETFLIX" invokes Netflix and requests payment information.\
+m089278 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Reply or call NOW" pressures immediate action.\
+m091188 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091931 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Urgent" pressures calling to collect an unusually generous £5000 cash prize or luxury holiday.\
+m083437 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "IT Administrator" mandates linking personal mobile information and demands registration "Now".\
+m090547 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079778 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "ADP Payroll Services" requests an immediate account update to avoid suspension.\
+m089004 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Dozens of Free Games" with prizes offers free opportunities to win rewards.\
+m083641 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082957 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Apple Support" requires an account update to avoid losing access to services.\
+m080227 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

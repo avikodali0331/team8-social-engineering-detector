@@ -1,0 +1,25 @@
+m090648 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082819 | 0 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "PayPal" brand used for a request + "complete your payment" may mean logging in
+m079772 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Customer Care CapitalOne 360" + "update your details on file"
+m088993 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "call now! Dont miss out!" + "1 year special cinema pass for 2 is yours"
+m081507 | ? | ? | ? | 0 | 0 | 0 | 0 | 0 | "almost full" state notice, unnamed mail service, "Kindly upgrade" unclear if login
+m084374 | ? | ? | 1 | 0 | 0 | 0 | 0 | 0 | "messages are queued" + unnamed server notice + "sessions needs to be re-authenticated"
+m089670 | ? | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "1st Tone FREE" + "get txtin now" without deadline
+m090040 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m091581 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m092128 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084118 | 0 | 1 | 1 | 0 | 0 | 0 | ? | 0 | "Electronic Signature Service" + "sign in to view your invoice" + "Do not show this email"
+m081696 | 1 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "account will soon be closed, all email data will be permanently lost" + "Cancel Request"
+m087784 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT" + "Valid12hrs only" + "won a £800 prize GUARANTEED"
+m090975 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084610 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "NETFLIX" + "update your payment details"
+m089278 | 1 | 0 | 0 | ? | 0 | 0 | 0 | 0 | "Reply or call 08000930705 NOW" + "our offer" not stated as free
+m091188 | 0 | 0 | 0 | ? | 0 | 0 | 0 | 0 | "Choose any of the top quality items" unclear if free
+m091931 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Urgent! Please call" + "£5000 cash or a 4* holiday await collection"
+m083437 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "IT Administrator" + "mandated to link their mobile" + "Register Your Mobile Now!"
+m090547 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079778 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "will expire soon" + "avoid suspension" + "ADP Payroll Services" + "update your account"
+m089004 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Dozens of Free Games - with great prizes"
+m083641 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082957 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "to continue using our services" + "Apple Support" + "update your account"
+m080227 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

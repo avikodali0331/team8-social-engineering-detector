@@ -1,0 +1,25 @@
+m082688 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "American Express" restricts account access until the reader verifies information.\
+m091330 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092226 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089695 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | "FREE access for 24 hrs" offers a reward for texting, but no personal information is requested.\
+m088151 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Free 1st week entry" offers a chance to win an iPod or cash.\
+m088276 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "500 pounds" cash balance and "now send GO" promise substantial money for a cheap text.\
+m085900 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091805 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082864 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Reserve Bank of India" lends authority to the deduction notice and download request.\
+m087859 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081533 | 0 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "ITS Help-desk" requests an account upgrade, which may require entering account details.\
+m088795 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "pls goto" followed by a link and login directs the reader to authenticate.\
+m088478 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Call FREEPHONE" and "now!" demand immediate action.\
+m084364 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092634 | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | "txt back your NAME and AGE" solicits personal information and age.\
+m088835 | 0 | 0 | 1 | 1 | 1 | 0 | 0 | 0 | "claim ur med holiday" promises substantial value for sending a self-addressed envelope.\
+m081936 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090855 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091556 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "500 FREE Text Messages" rewards replying with "FREE".\
+m081547 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Mail Server" threatens lost messaging access until the reader revalidates the mailbox through a link.\
+m092103 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080633 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "Mail Team" claims incoming mail is pending and requests an upgrade that may require account details.\
+m080441 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "ITS HELP DESK" threatens account access loss within 24 hours unless the reader resets their password.\
+m083458 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083734 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

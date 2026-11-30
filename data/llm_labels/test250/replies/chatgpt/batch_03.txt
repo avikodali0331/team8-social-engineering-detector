@@ -1,0 +1,25 @@
+m087839 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "500 texts" offered as a reward for sending TXT.\
+m084397 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089329 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Guaranteed" expensive electronics or a £500 prize for texting COLLECT.\
+m090203 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Final attempt" and "Now" pressure the reader to claim an implausible £1000 reward.\
+m082685 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "Card suspension" creates pressure, "American Express Team" claims authority, and "secure your account" ambiguously requests information.\
+m083704 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084523 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Package will be returned" pressures payment under the claimed authority of "PARGOPOINTS (PTY) LTD".\
+m083735 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079517 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090593 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Customer service announcement" invokes official authority and "call ... now" creates urgency.\
+m063573 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088113 | 1 | ? | 0 | 1 | 0 | 0 | 0 | 0 | "URGENT" creates pressure, "FOR O2 USER" ambiguously implies authority, and "FANTASTIC SURPRISE" promises a reward.\
+m089089 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081038 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Upgrade your mailbox now" requests account updating urgently, backed by the claimed "Software Engineer" role.\
+m082333 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Apple ID" impersonates an official account notice and "Please verify" requests account verification.\
+m080060 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091327 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090241 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | A guaranteed Paris weekend, flights, hotel and £200 are implausibly generous rewards for texting PARIS.\
+m080619 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | "Web Admin" requests account confirmation, pressures immediate upgrading over quota limits, and offers free 15GB.\
+m038232 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m085653 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088162 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Reply SUMMER now" creates urgency and "Free 2 Join" offers free service access.\
+m091695 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080660 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "WARNING: User quota exceeded" creates pressure through an account limitation.\
+m088000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

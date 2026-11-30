@@ -1,0 +1,25 @@
+m084289 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "PayPal" alert on a $549.50 charge + "call us now"
+m081322 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Login to My Account" to review order from "Mighty Ape Ltd."
+m082863 | ? | ? | 0 | 0 | 0 | 0 | 0 | 0 | "tds has been processed" + "50,000 rs has been deducted" implies tax office, unnamed
+m087780 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "CALL 09058091854 NOW"
+m084346 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m092625 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "complimentary 4*Lux Tenerife holiday or £1000 CASH await collection"
+m067299 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m089973 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080527 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m092167 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "we ll send u a FREE 8Ball wallpaper"
+m076795 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m089974 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "CALL 09058097189 NOW"
+m088747 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080834 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Apple Support" + "review your details as soon as possible" via link
+m082162 | ? | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "FedEx" + "Re-EnList Mailing Address" + "unable to deliver the package"
+m091672 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090167 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "win a Meet+Greet with Westlife" prize entry
+m082700 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "15-hours deadline" + "security team" + "verifying your account"
+m080395 | ? | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "paypaI payment reversaI" case notice, unclear consequence
+m090205 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "They're selling fast!" in a ticket ad
+m092390 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090679 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "free camcorder" + "Reply or call now"
+m083659 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "CLICK HERE NOW" + "Email Security Team" + "successful Login"
+m080559 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "may be limited until" + "confirm your identity" + "urgent notification"
+m084356 | ? | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Notice: MailBox Issue" with link, no organization named

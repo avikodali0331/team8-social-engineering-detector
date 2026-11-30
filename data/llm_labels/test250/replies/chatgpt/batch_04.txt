@@ -1,0 +1,25 @@
+m091181 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "GUARANTEED" phone or iPod plus £400 for replying "now".\
+m087974 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Call me NOW" pressures immediate action.\
+m089557 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Last Chance" and "today" pressure readers to claim £150 worth of vouchers.\
+m083583 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Security email team" demands email verification to "avoid your account closure".\
+m079974 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Admin Support" claims administrative authority to encourage clicking the update link.\
+m091034 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092456 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m001085 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m087736 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079657 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Account Service" requests account renewal and threatens permanent disablement.\
+m082975 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083749 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Official-looking "Suspension Notice" and team signature demand account updating before suspension.\
+m090096 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Call 08002888812 or reply NOW" pressures immediate action.\
+m090424 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Claim your 1st class airport lounge passes" offers a reward for calling.\
+m090903 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083415 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081665 | 0 | 1 | 1 | ? | 0 | 0 | 0 | 0 | "HSBC" claims authority; downloading wire advice requests payment-related information ambiguously, and "Payment was made" may be monetary bait.\
+m089062 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "£2000 prize GUARANTEED" for calling, with "Valid 12hrs only".\
+m088221 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Free music player" encourages installation on the reader's phone.\
+m086155 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090571 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Motorola, SonyEricsson & Nokia with Bluetooth FREE" encourages calling.\
+m087842 | 1 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | "HMV Quiz" claims a £500 cash balance and promises increased winnings for texting "now".\
+m083467 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Wells Fargo Online Customer Service" requests verification of current account information.\
+m092269 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Won ?1,000 cash or a ?2,000 prize" offers substantial winnings for calling.\
+m083162 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

@@ -1,0 +1,25 @@
+m091181 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "+£400 proze GUARANTEED" for "Reply with: WIN ... now!"
+m087974 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Call me NOW on 09096102316"
+m089557 | 1 | 0 | 0 | ? | 0 | 0 | 0 | 0 | "Last Chance!" + "today" + "now"; "Claim ur £150 worth of discount vouchers" may be advertising
+m083583 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "avoid your account closure" + "The security email team" + "verify your user email"
+m079974 | 0 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "Admin Support" asks to click link; "update process" doesn't say an account update
+m091034 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m092456 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m001085 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m087736 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079657 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "permanently disabled" + "Account Service"; "renew your account" not clearly an account update
+m082975 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083749 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "will be SUSPENDED" + "Team" email notice + "Update now"
+m090096 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "call 08002888812 or reply NOW"
+m090424 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "claim your 1st class airport lounge passes" by calling
+m090903 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083415 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081665 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "Global Payments and Cash Management HSBC" + "wire transfer advice, Payment was made"
+m089062 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "won a £2000 prize GUARANTEED" + "Valid 12hrs only"
+m088221 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "The free music player will arrive shortly. Just install"
+m086155 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090571 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Latest Motorola, SonyEricsson & Nokia ... FREE! Call MobileUpd8"
+m087842 | 1 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | "HMV Quiz cash-balance is currently £500" + "cash-in now send HMV1"
+m083467 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Wells Fargo Online Customer Service" + "verify your current account information"
+m092269 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "You have won ?1,000 cash or a ?2,000 prize! To claim, call"
+m083162 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

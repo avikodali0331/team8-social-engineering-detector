@@ -1,0 +1,25 @@
+m081347 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082404 | 0 | 1 | 0 | ? | 0 | 0 | 0 | 0 | "Absa Bank" alert + "New Deposit Receipt" may be money bait like e-payment ruling
+m091551 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Chat n date now!" pushes immediate call
+m084331 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "UPDATE ACCOUNT NOW" + "Netflix" + "update your payment details"
+m089660 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE Bluetooth or DVD" + "Call MobileUpd8"
+m081290 | 1 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "will be suspended" + implied mail provider + "update your account"
+m091442 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "enter u in2 our draw 4 £100 cash"
+m092046 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m087935 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE entry into our £250 weekly comp" + "send ENTER NOW"
+m092203 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "You are awarded a SiPix Digital Camera! call"
+m088900 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT!!" + "Holiday or £5000 await collection" + "Call Now"
+m083099 | ? | ? | ? | 0 | 0 | 0 | 0 | 0 | "messages on hold" + mail-system voice + "Rectify Automatic Now" unclear login
+m082543 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "FAILED DELIVERY ATTENTION NEEDED URGENTLY"
+m088420 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Win VIP Tickets" + "Txt CLUB"
+m084536 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m090881 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE for 1st week" Nokia tone + "txt NOKIA"
+m090533 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084039 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "prevent shutdown" + "server notification" + "keep same password" via link
+m088607 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m086699 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m091831 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE for 1st week" Nokia tone + "txt NOKIA"
+m089307 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Mailbox Messaging SMS alert" may be a claimed service
+m068347 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m083405 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "you received files via WeTransfer"
+m091275 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "text TONE or FLAG to 84199 NOW!"

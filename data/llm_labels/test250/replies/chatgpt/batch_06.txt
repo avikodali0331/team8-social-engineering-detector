@@ -1,0 +1,25 @@
+m081996 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082315 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "To continue using your email address" pressures the reader to log in and confirm their account.\
+m028195 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m087867 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | "1000's of girls" ready to fulfill every sexual need promises an implausible benefit.\
+m081295 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Account Access temporarily Locked" presents a threatening consequence.\
+m080215 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Immediate and continious access" and "now" create pressure while claiming USAA authority.\
+m000002 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084339 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | The invoice notification invokes OneDrive's authority.\
+m084561 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Account Policy and Important Account Notification" claims official account-service authority.\
+m023568 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088687 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079789 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084564 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Confirm Ownership" requests email account verification.\
+m088988 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Mailbox Messaging SMS alert" invokes service authority to solicit a callback.\
+m088985 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080463 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092514 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "SMSSERVICES" claims service authority and directs the reader to a login.\
+m089235 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m078888 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089505 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m058217 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084249 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088898 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT" and "ASAP" pressure the reader to call for an implausible £2,000 prize.\
+m088876 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089127 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Chance to win £250 cash every wk" offers a prize to encourage texting.

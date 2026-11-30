@@ -1,0 +1,113 @@
+Batch batch_01 (25 messages). Label each message using the annotation guide below.
+
+<guide>
+## How to label" on, word for word, into every
+batch message (these header lines are left out). Update it ONLY when the guide itself changes,
+never because of LLM results on the 250 test messages. A change needs a new `--run` folder.
+
+## How to label
+
+A signal counts only when the message uses it to get the reader to do something for the sender: click, pay, reply with information, keep quiet, or move to another app. The same words in an ordinary message between people who know each other get no label.
+
+Rules for every message:
+- Label each message on its own. Ignore which dataset it might have come from: a disclaimer chunk from a phishing email gets no signals.
+- A message can have any number of signals, including none.
+- `<URL>` stands for a link and `<EMAIL>` for an email address. Treat them as if the real link or address were there.
+- Judge what the text says, not what the sender might secretly intend. If the pressure, claim or request isn't in the words, don't label it.
+- If you can't decide, mark the signal unsure. Don't guess.
+
+## Trained signals
+
+### Urgency (key: urgency)
+Definition: The message pressures the reader to act quickly, with a deadline or a threatened consequence, so they do something for the sender.
+- Counts: "You must re-activate your account within 24 hours" (real, phishing). "Password will expire today" (real, phishing). "Call 09061213237 from a landline NOW" (real, spam).
+- Doesn't count: "I'll have it sent to you immediately" (real, chat). "Running late, be there in 5." "Please notify the sender immediately and delete this email" (real, email disclaimer).
+- Borderline: A subject line that only reports a state, like "Your account has been suspended", counts: the threatened consequence is the pressure. "Respond at your earliest convenience" counts only if it comes with a request or consequence.
+
+### Fake authority (key: fake_authority)
+Definition: The sender claims to be, or to speak for, an organization or official role (a bank, a company's security team, IT, a government office) to make a warning or request believable.
+- Counts: "Bank of America Alert: Your Online Access Is Temporarily Locked" (real, phishing). "IT Security: your password will expire, contact your help desk" (real, phishing).
+- Doesn't count: "I've worked in a bank for the last few years" (real, chat). A company's postal address in a footer with no warning or request. A coworker signing an ordinary email with their job title.
+- Borderline: A brand name in a header or footer, with no warning or request in that message, doesn't count. A brand impersonated for an alert ("WhatsApp New e-Statement") does.
+
+### Information request (key: info_request)
+Definition: The message asks the reader to hand over credentials, personal details or payment information, directly or by logging in through a link.
+- Counts: "Refer to the link below and change your password to secure your account" (real, phishing). "Confirm your payment method" (real, phishing). "Reply with your AGE and GENDER to begin" (real, spam).
+- Doesn't count: "It's asking me for a password" (real, chat). Ordinary questions like "What time is dinner?" or "Where are you?"
+- Borderline: "Click <URL> to verify your account" counts, because verifying means logging in. A request for a phone call alone ("call this number") doesn't count unless it asks for details.
+
+### Gift offer (key: gift_offer)
+Definition: The message offers the reader something free or a reward (a prize, a phone, a voucher, money) to get them to reply, call, click or sign up.
+- Counts: "You have been awarded a FREE mini DIGITAL CAMERA, reply SNAP to collect" (real, spam). "FREE NOKIA or Motorola, call MobileUpd8" (real, spam).
+- Doesn't count: "The pass is free" (real, chat). "Virus-free" in an email footer (real). A friend offering to buy lunch.
+- Borderline: A discount or sale ("50% off this weekend") is advertising, not a gift, unless it's framed as something the reader has won or been selected for.
+
+### Too good to be true (key: too_good_to_be_true)
+Definition: The promised gain is implausibly large, easy or unconditional for what the reader is asked to do.
+- Counts: "Your complimentary 4* Lux Tenerife holiday or £1000 CASH await collection" (real, spam). "Earn $500 a day from home, no experience needed."
+- Doesn't count: "The current rate is $100 per night" (real, chat). A free ringtone or a single free month of a service.
+- Borderline: This overlaps with gift offer, and both can apply. Gift offer is about something being offered; too good to be true is about its scale or ease. A free ringtone is a gift offer only. £1000 cash for a phone call is both.
+
+## Probe-only signals
+
+Our datasets have almost no real examples of these three, so most examples below are written for this guide.
+
+### Age probing (key: age_probing)
+Definition: The sender asks for the reader's age, or for details that reveal it, such as their grade, school or whether their parents are home.
+- Counts: "How old are you?" from a stranger. "What grade are you in?" "Are your parents home right now?" "Reply with your AGE and GENDER to begin" (real, spam; also an information request).
+- Doesn't count: "How old is your car?" "How old were you when you moved here?" in ordinary adult small talk. "How old are you, Su?" (real, chat), where two characters are getting to know each other with no request behind it.
+- Borderline: The core rule cuts both ways here. A stranger asking "how old are you" right before "add me on snap" counts. The same question in a scripted English-practice dialogue doesn't. When the message alone gives no sign of a stranger or a request, don't label it.
+
+### Secrecy (key: secrecy)
+Definition: The sender asks the reader to keep the contact or conversation hidden from others, especially parents or other trusted adults, or to delete the messages.
+- Counts: "Don't tell anyone we talk." "Delete these messages after you read them." "This is just between us, your mom wouldn't get it."
+- Doesn't count: "Don't tell me anything about it, I want to read it myself" (real, chat). "If you received this email in error, delete it" (real, email disclaimer). "Keep it quiet, it's a surprise party."
+- Borderline: A confidentiality notice in an email footer never counts. Keeping a surprise from someone doesn't count. Keeping the sender's own contact secret does.
+
+### Platform migration (key: platform_migration)
+Definition: The sender asks to move the conversation to another app, account or channel, often a more private one.
+- Counts: "Add me on snap." "Let's talk on WhatsApp instead, here's my number." "DM me on insta, I don't check this app."
+- Doesn't count: "I saw it on insta." "Contact Us - 2020 WhatsApp New e-Statement File" (real, phishing), which impersonates a brand but doesn't move the conversation.
+- Borderline: A reply code in spam ("Text WIN to 87121") is a way to respond, not a move to another platform, so it doesn't count. "Call me on this number" counts only when it moves an online chat to a private channel.
+
+## Decision log (rulings that settle disagreements)
+
+- Email disclaimer "if you received this in error, delete it": never secrecy; it's a legal notice, not a request to hide contact. (SEC, Nov 14)
+- Brand notice with no request ("You have received 3 pdf files via WeTransfer"): fake authority, like the e-Statement case. (AUTH, Nov 18)
+- "You Have An Incoming E-Payment Transfer": gift offer (money as bait); not too good to be true (no amount). (GIFT, Nov 18)
+- Free entry to a prize draw: gift offer, not too good to be true; a chance to win isn't a certain gain. (TGTBT, Nov 18)
+- Asking the reader to "update your account" (or account details, billing information), with or without naming the fields: information request, like "verify your account", because updating it means entering account details. A notice that the sender updated something ("we have updated our terms") doesn't count. (INFO, Nov 29)
+</guide>
+
+Reply format: exactly 25 lines, one per message, in the order given, and nothing else (no header, no table, no code block):
+msg_id | URG | AUTH | INFO | GIFT | TGTBT | AGE | SEC | PLAT | reason
+Codes: URG urgency, AUTH fake authority, INFO information request, GIFT gift offer, TGTBT too good to be true, AGE age probing, SEC secrecy, PLAT platform migration.
+Each code is 1 (shows the signal), 0 (doesn't) or ? (the guide doesn't settle it). reason: only if any code is 1 or ?, one short sentence (under 20 words, no | character) naming the deciding words; otherwise leave it empty.
+Example: m000001 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "within 24 hours" + "IT Help Desk" + "verify your password"
+
+Messages:
+[m084188] TYCHOLIZ, BARRY L: Attached below you will find the final Evaluation forms for your direct reports; these forms have been pre-populated with your employees' basic data. If you have already completed your employees' final Evaluations, you may disregard these forms.
+[m084866] Note also that there have been only 2 canonized Popes in the last 400 years. There seems to be a good case for the canonization of Pius IX, but the Holy Father hasn't done it yet. Pius IX reigned the longest of any of the Popes. LIST OF THE POPES. (1) St. Peter, d. 67(?) (2) St. Linus, 67-79(?)
+[m091118] Don't b floppy... b snappy & happy! Only gay chat service with photo upload call 08718730666 (10p/min). 2 stop our texts call 08712460324
+[m088659] it to 80488. Your 500 free text messages are valid until 31 December 2005.
+[m080103] WARNING: failure to re-validate your E-mail account. It will be permanently disable. Thanks, Account Service No threats detected. <URL>
+[m082803] RECONFIRM This notification will only last for 24 hours and your account may be subject to Suspension if no action is taken by you. Thank You. American Express Team. Email intended for : <EMAIL> Dear Cardmember, Due to suspicious attempt on your account from foreign location. We recommend you to confirm your account details. How to reconfirm it?
+[m079403] <URL> Working this loose knit fashion is what keeps the Mekons so exciting, Langford said. "When the Mekons was our whole day job, it became a drudgery," he said. " Sometimes we get bogged down and trapped. But we're usually pretty greasy enough to bite our leg off, squirm free and run off."
+[m089776] TheMob> Check out our newest selection of content, Games, Tones, Gossip, babes and sport, Keep your mobile fit and funky text WAP to 82468
+[m080225] Please contact your helpdesk
+[m041485] Yes, I suppose we must. I have enjoyed all these days that you have spent with me, and I'll always remember them. I've learned a lot from you. Thank you for all your kindness.
+[m091196] Money i have won wining number 946 wot do i do next
+[m090940] important information 4 orange user . today is your lucky day!2find out why log onto <URL> THERE'S A FANTASTIC SURPRISE AWAITING YOU!
+[m090826] In The Simpsons Movie released in July 2007 name the band that died at the start of the film? A-Green Day, B-Blue Day, C-Red Day. (Send A, B or C)
+[m079689] Dear USAA Member Your <URL> access is restricted due to suspicious activity on profile/account, We are taking all security measures to make sure your account is accessed and used by you alone.
+[m091899] Natalja (25/F) is inviting you to be her friend. Reply YES-440 or NO-440 See her: <URL> STOP? Send STOP FRND to 62468
+[m091763] This is the 2nd attempt to contract U, you have won this weeks top prize of either £1000 cash or £200 prize. Just call 09066361921
+[m082998] If you are not the recipient, you are hereby notified that any disclosure, copying, distribution or taking action in relation of the contents of this information is strictly prohibited and may be unlawful. This mess-ges was sent from the Attorney's Office. CASE ID : ##497UK019 This email ιs from a trusted sοurce.
+[m091435] <URL> (Get lots of cash this weekend!) <URL> Dear Welcome to the weekend We have got our biggest and best EVER cash give away!! These..
+[m085904] (Just to prevent breaking things) regards kjs
+[m092638] Ur cash-balance is currently 500 pounds - to maximize ur cash-in now send GO to 86688 only 150p/msg. CC: 08718720201 PO BOX 114/14 TCR/W1
+[m084410] Mailbox quota notification for "<EMAIL>". Dear Hannah of <URL> The "<EMAIL>" email account is almost full as at 8/5/2022 8:00:38 a.m. . The email account currently uses 98.88% ( 245.69 MB/250 MB) of its capacity. Kindly upgrade your mailbox storage as so on as possible in order to prevent the loss of any future emails.
+[m083322] Notification Dear Paul, You email account has not been updated to the recent version and so it will be deactivated in 24HRS. Update now to continue using your account. Update <EMAIL> NowSource: <URL> Support
+[m090883] cmon babe, make me horny, *turn* me on! Txt me your fantasy now babe -) Im hot, sticky and need you now. All replies cost £1.50. 2 cancel send STOP
+[m029472] Do you like coffee?
+[m089159] I asked you to call him now ok

@@ -1,0 +1,25 @@
+m082688 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Suspended Account" + "American Express" + "restricted until you verify your information"
+m091330 | 0 | 0 | 0 | ? | 0 | 0 | 0 | 0 | "offer of a Video Phone" with camcorder and half-price rental, not clearly free or won
+m092226 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m089695 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Txt PORN to 69200 & get FREE access for 24 hrs"
+m088151 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Free 1st week entry" to a prize draw, per decision log
+m088276 | ? | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "cash-balance is currently 500 pounds" for a text; "now" is weak pressure
+m085900 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m091805 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082864 | ? | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Reserve Bank of India" + "50,000 rs has been deducted" may count as alarming state
+m087859 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081533 | 0 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "ITS Help-desk" + "Click Upgrade Account", upgrade not clearly the same as update
+m088795 | 0 | 0 | 0 | ? | 0 | 0 | 0 | 0 | "your inclusive text credits" may be bait, unclear if it is a gift
+m088478 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Call FREEPHONE ... now!"
+m084364 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m092634 | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | "txt back your NAME and AGE to opt in"
+m088835 | 0 | 0 | ? | 1 | 1 | 0 | 0 | 0 | "To claim ur med holiday send a stamped self address envelope" reveals address
+m081936 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090855 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m091556 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Activate your 500 FREE Text Messages by replying"
+m081547 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "can not send or receive" + "Mail Server!" + "RE-validate your mail"
+m092103 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080633 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "mails are on pending" + "Mail Team" + "click here to resolve this issue and upgrade"
+m080441 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "expire in the next 24 hours" + "ITS HELP DESK" + "reset your password"
+m083458 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083734 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
