@@ -317,6 +317,15 @@ Probes (50, synthetic), F1 AGE / SEC / PLAT: zero-shot 0.83 / 0.63 / 0.61, few-s
 False alarms on normal_test (Part A): rules 0.3%, LR 1.0%, zero-shot 2.0%, few-shot 2.1% (just over the cap), LoRA 0.2%.
 Cost (L4, ms per message on test250): zero-shot 137, few-shot 1,225, LoRA 9.0; LR 0.2 on CPU. Training: LR 0.9 s
 (CPU), LoRA 358.8 s (8 epochs; kept epoch 1 after 45.8 s).
+Bootstrap intervals (Nov 30, `src/bootstrap_ci.py` → `results/bootstrap/`): reads the saved scores and frozen thresholds,
+rebuilds rules/LR predictions locally (checked equal to the committed tables), resamples groups (group_id) 5,000 times,
+seed 8, 95% percentile intervals; the same resamples for every method, so differences are paired. Test250 macro F1:
+rules 0.61 [0.55, 0.67], LR 0.71 [0.65, 0.77], zero-shot 0.26 [0.21, 0.31], few-shot 0.47 [0.41, 0.53], LoRA 0.62
+[0.55, 0.68]. Paired differences: LR − LoRA macro F1 +0.09 [0.04, 0.14] (AP +0.03 [0.00, 0.07]); LoRA − rules +0.01
+[−0.05, 0.07] (a tie); LoRA − few-shot +0.15 [0.08, 0.22]; few-shot − zero-shot +0.21 [0.14, 0.27]. Per-signal F1
+intervals are wide (TGTBT about ±0.17). Probes: zero-shot vs few-shot intervals overlap on every signal (50 messages),
+so "few-shot helps on probes" is suggestive only. normal_test false alarms: zero-shot 2.0% [1.2, 2.9], few-shot 2.1%
+[1.3, 3.0] (about half the resamples above 2%), LR 1.0% [0.4, 1.6], rules 0.3%, LoRA 0.2%.
 
 Next: report and slides (Dec 2 cohort report, Dec 9 talk, Dec 13 report).
 
@@ -363,5 +372,6 @@ python src\assemble_test_labels.py   # final 250 labels -> data\labels\test250_f
 python src\score_baselines.py --set test250 --labels data\labels\test250_final.csv
 python src\score_baselines.py --set test250 --labels data\labels\test250_final.csv --subset annotation\check60_final.csv --tag check60
 python src\qwen_prompt.py evaluate --out results\zeroshot --set test250 --labels data\labels\test250_final.csv
+python src\bootstrap_ci.py   # 95% intervals from the saved scores (needs results\lr_model.joblib from train_lr.py)
 ```
 All steps use seed 8; reruns are identical.

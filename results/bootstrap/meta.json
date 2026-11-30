@@ -1,0 +1,21 @@
+{
+  "B": 5000,
+  "seed": 8,
+  "unit": "group_id",
+  "interval": "95% percentile",
+  "test250": {
+    "messages": 250,
+    "groups": 244,
+    "point_check": "matches comparison_test250.csv"
+  },
+  "probes": {
+    "messages": 50,
+    "note": "synthetic, written by Claude; resampled per message"
+  },
+  "normal_test": {
+    "messages": 1000,
+    "groups": 1000,
+    "point_check": "matches comparison_pool_test.csv"
+  },
+  "seconds": 139.9
+}

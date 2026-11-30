@@ -1,0 +1,45 @@
+method,metric,estimate,ci_low,ci_high
+keyword rules,macro_p,0.883,0.827,0.935
+keyword rules,macro_r,0.483,0.419,0.547
+keyword rules,macro_f1,0.613,0.551,0.669
+keyword rules,f1_URG,0.707,0.602,0.793
+keyword rules,f1_AUTH,0.574,0.449,0.679
+keyword rules,f1_INFO,0.6,0.452,0.725
+keyword rules,f1_GIFT,0.469,0.333,0.6
+keyword rules,f1_TGTBT,0.717,0.564,0.842
+logistic regression,macro_p,0.831,0.77,0.888
+logistic regression,macro_r,0.634,0.562,0.702
+logistic regression,macro_f1,0.711,0.649,0.766
+logistic regression,f1_URG,0.71,0.609,0.797
+logistic regression,f1_AUTH,0.767,0.673,0.844
+logistic regression,f1_INFO,0.719,0.602,0.814
+logistic regression,f1_GIFT,0.769,0.679,0.85
+logistic regression,f1_TGTBT,0.591,0.4,0.75
+logistic regression,macro_ap,0.83,0.781,0.876
+zero-shot,macro_p,0.556,0.314,0.605
+zero-shot,macro_r,0.22,0.162,0.281
+zero-shot,macro_f1,0.262,0.207,0.311
+zero-shot,f1_URG,0.366,0.235,0.485
+zero-shot,f1_AUTH,0.0,0.0,0.0
+zero-shot,f1_INFO,0.042,0.0,0.133
+zero-shot,f1_GIFT,0.545,0.422,0.655
+zero-shot,f1_TGTBT,0.355,0.192,0.5
+zero-shot,macro_ap,0.525,0.479,0.597
+few-shot,macro_p,0.691,0.613,0.757
+few-shot,macro_r,0.505,0.448,0.564
+few-shot,macro_f1,0.468,0.406,0.525
+few-shot,f1_URG,0.156,0.054,0.265
+few-shot,f1_AUTH,0.554,0.465,0.631
+few-shot,f1_INFO,0.61,0.495,0.711
+few-shot,f1_GIFT,0.698,0.593,0.791
+few-shot,f1_TGTBT,0.324,0.125,0.5
+few-shot,macro_ap,0.642,0.589,0.711
+LoRA,macro_p,0.829,0.764,0.89
+LoRA,macro_r,0.508,0.435,0.581
+LoRA,macro_f1,0.62,0.549,0.682
+LoRA,f1_URG,0.438,0.312,0.557
+LoRA,f1_AUTH,0.636,0.521,0.731
+LoRA,f1_INFO,0.707,0.583,0.808
+LoRA,f1_GIFT,0.724,0.621,0.816
+LoRA,f1_TGTBT,0.596,0.414,0.75
+LoRA,macro_ap,0.797,0.743,0.851
