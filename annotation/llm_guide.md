@@ -1,7 +1,7 @@
 # Annotation Guide (LLM copy) · Social Engineering Detector · Team 8
 
 Source: Annotation Guide v1 (https://claude.ai/artifact/JyUPpzQksBHU8HSV4Rq1sz), Nov 14;
-pilot rulings added Nov 18.
+pilot rulings added Nov 18; one ruling from settling the 60-message blind check added Nov 29.
 `llm_label.py batches` copies everything from "## How to label" on, word for word, into every
 batch message (these header lines are left out). Update it ONLY when the guide itself changes,
 never because of LLM results on the 250 test messages. A change needs a new `--run` folder.
@@ -77,3 +77,4 @@ Definition: The sender asks to move the conversation to another app, account or 
 - Brand notice with no request ("You have received 3 pdf files via WeTransfer"): fake authority, like the e-Statement case. (AUTH, Nov 18)
 - "You Have An Incoming E-Payment Transfer": gift offer (money as bait); not too good to be true (no amount). (GIFT, Nov 18)
 - Free entry to a prize draw: gift offer, not too good to be true; a chance to win isn't a certain gain. (TGTBT, Nov 18)
+- Asking the reader to "update your account" (or account details, billing information), with or without naming the fields: information request, like "verify your account", because updating it means entering account details. A notice that the sender updated something ("we have updated our terms") doesn't count. (INFO, Nov 29)

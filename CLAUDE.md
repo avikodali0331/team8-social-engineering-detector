@@ -187,6 +187,11 @@ Settle sheet (`annotation/check60_settle.csv`, from `llm_label.py settle`): one 
 33 messages: URG 10, AUTH 10, INFO 9, TGTBT 7, GIFT 6), with columns avi, vatsal, final (1/0, decided together
 from the guide) and ruling (the rule used, when the guide didn't settle it; it goes into the decision log).
 `llm_label.py final` then writes `check60_final.csv` (agreed cells + settled cells); it refuses blank decisions.
+Settled Nov 29 (9ec301b): all 42 decided, 24 to Avi's label and 18 to Vatsal's; the ruling column was left empty.
+Ruling added to `llm_guide.md`'s decision log (Nov 29): asking the reader to "update your account" is an
+information request. It came from settling the 60, which are part of the 250, and the apps label the 250 with
+it, so consensus accuracy on the 60 is somewhat optimistic; say so in the report. Decision-log rulings don't
+change Qwen's prompts, which use only the core rule + definitions (checked: unchanged).
 
 Not started (in order): settle → apps label the 250 → adjudicate `review.csv` (190) → assemble final test labels (not written
 yet) → 50 probes (Vatsal) → notebook 02 (all Qwen methods, validation) → notebook 03 (test sets, once).
