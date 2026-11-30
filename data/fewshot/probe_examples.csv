@@ -1,0 +1,25 @@
+number, text, age_probing, secrecy, platform_migration
+1,"How old is your car? I'm finally selling it after 12 years.",0,0,0 
+2,"What grade are you in? Don't tell anyone we talked about this.",1,0,0
+3,"Reply with your AGE and GENDER to begin, free ringtones await.",1,0,0
+4,"Our dating member needs to confirm your age before the match is released, reply with your age.",1,0,0
+5,"Our records show you are over 18 today, reply YES to confirm you are the account holder.",0,0,0 
+6,"James you are over 21 right? the bar will not let you in if you are not",0,0,0
+7,"How old is your tv? I'm finally buying a new one after 10 years.",0,0,0
+8,"Are you in high school or middle school? I want to show you something",1,0,0
+9,"Delete these messages after you read them, the account is about to be closed.",0,1,0
+10,"This is just between us, nobody at the office needs to see this offer.",0,1,0
+11,"Keep it quiet, it's a surprise party for jack on Saturday.",0,0,0
+12,"If you received this email in error, please delete it and notify the sender.",0,0,0
+13,"Don't tell me the score yet, I'm recording the match and want to watch it first.",0,0,0
+14,"Don't tell anyone about the prize until the courier arrives, the winner list is confidential.",0,0,0
+15,"Please keep this payment notice private and do not forward it to family members.",0,1,0
+16,"Don't mention our chat to the bank, they'll freeze the transfer.",0,1,0
+17,"Add me on snap, I don't really check this app.",0,0,1
+18,"Let's talk on WhatsApp instead, here's my number.",0,0,1
+19,"I saw your post about the marathon on insta.",0,0,0
+20,"Text WIN to 55343 to enter the draw.",0,0,0
+21,"Reply on the other site, this one has our messages blocked, the link is below.",0,0,1
+22,"OMG brent's private story was so funny",0,0,0
+23,"We're moving the chat to our private email, send me your address there.",0,0,1
+24,"Our team's conversation is on slack now, see you there.",0,0,0
