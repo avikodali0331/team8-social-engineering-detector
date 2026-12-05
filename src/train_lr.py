@@ -11,9 +11,8 @@ Baseline 2: TF-IDF + one-vs-rest logistic regression (Team 8).
 
 Training and scoring times go to <out>/lr_timing.json (not lr_results.json, which must be reproducible).
 
-Usage:
-    python train_lr.py --splits splits/ --out results/
-    python train_lr.py --splits splits/ --out results/ --val-labels data/llm_labels/poolval/consensus.csv
+Usage (from the project folder, with PYTHONPATH=src):
+    python src/train_lr.py --splits data/splits --out results --val-labels data/llm_labels/poolval/consensus.csv
 """
 import argparse
 import json
@@ -95,13 +94,13 @@ def best_threshold(y, p):
     return (best[0], True) if best else (best_any[0], False)
 
 
-def apply_false_alarm_cap(thresholds, normal_scores):
+def apply_false_alarm_cap(thresholds, normal_scores, signals=SIGNALS):
     """Raise the threshold of the signal causing the most normal-message flags
-    until at most 2% of normal messages trip any signal."""
+    until at most 2% of normal messages trip any signal. Also used by qwen_prompt.py tune."""
     th = dict(thresholds)
     while True:
-        hits = pd.DataFrame({s: normal_scores[s] >= th[s] for s in SIGNALS})
-        rate = hits.any(axis=1).mean()
+        hits = pd.DataFrame({s: normal_scores[s] >= th[s] for s in signals})
+        rate = float(hits.any(axis=1).mean())
         if rate <= MAX_FALSE_ALARM:
             return th, rate
         worst = hits.sum().idxmax()
@@ -133,14 +132,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--splits", type=Path, required=True)
     ap.add_argument("--out", type=Path, required=True)
-    ap.add_argument("--pool", default="pool.csv",
-                    help="pool file inside --splits: pool.csv (keyword labels) or pool_llm.csv (LLM consensus)")
     ap.add_argument("--val-labels", type=Path,
                     help="labels for pool val (msg_id + signals, blanks allowed) instead of its keyword labels")
     args = ap.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
 
-    pool = pd.read_csv(args.splits / args.pool)
+    pool = pd.read_csv(args.splits / "pool.csv")
     tr, va, te = (pool[pool.split == s].reset_index(drop=True) for s in ["train", "val", "test"])
     nv = pd.read_csv(args.splits / "normal_val.csv")
     nt = pd.read_csv(args.splits / "normal_test.csv")
@@ -149,15 +146,15 @@ def main():
     t_fit = time.perf_counter()
     feats = Features().fit(tr.text)
     feat_seconds = time.perf_counter() - t_fit
-    Xtr, Xva, Xte = feats.transform(tr.text), feats.transform(va.text), feats.transform(te.text)
+    Xtr, Xva = feats.transform(tr.text), feats.transform(va.text)
     Xnv, Xnt = feats.transform(nv.text), feats.transform(nt.text)
+    mask_y = {s: labeled(yva[s]) for s in SIGNALS}  # labeled validation rows per signal, and their labels
 
     # choose C on validation
     c_search = {}
     for C in C_GRID:
         sc = scores(fit_models(Xtr, tr, C), Xva)
-        c_search[C] = float(np.mean([average_precision_score(labeled(yva[s])[1], sc[s][labeled(yva[s])[0]])
-                                     for s in SIGNALS]))
+        c_search[C] = float(np.mean([average_precision_score(y, sc[s][m]) for s, (m, y) in mask_y.items()]))
     C = max(c_search, key=c_search.get)
     t_final = time.perf_counter()
     models = fit_models(Xtr, tr, C)
@@ -166,19 +163,18 @@ def main():
     # training vs validation error (log loss per signal)
     sc_tr, sc_va = scores(models, Xtr), scores(models, Xva)
     losses = {s: {"train_log_loss": round(log_loss(tr[s], sc_tr[s], labels=[0, 1]), 4),
-                  "val_log_loss": round(log_loss(labeled(yva[s])[1], sc_va[s][labeled(yva[s])[0]], labels=[0, 1]), 4)}
+                  "val_log_loss": round(log_loss(mask_y[s][1], sc_va[s][mask_y[s][0]], labels=[0, 1]), 4)}
               for s in SIGNALS}
 
     # thresholds on validation
     th0, met = {}, {}
-    for s in SIGNALS:
-        m, y = labeled(yva[s])
+    for s, (m, y) in mask_y.items():
         th0[s], met[s] = best_threshold(y, sc_va[s].values[m])
     th, fa_val = apply_false_alarm_cap(th0, scores(models, Xnv))
 
     search_seconds = time.perf_counter() - t_fit
 
-    # one pass on the test sets
+    # one pass on the test sets (the pool test transform is timed here, as part of prediction)
     t_pred = time.perf_counter()
     sc_te = scores(models, feats.transform(te.text))
     pred_seconds = time.perf_counter() - t_pred

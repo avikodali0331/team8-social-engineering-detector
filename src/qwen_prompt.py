@@ -1,4 +1,4 @@
-r"""
+"""
 Methods 3-4: Qwen2.5-1.5B-Instruct prompted per signal (zero-shot, and few-shot with --shots).
 
 For every message and every one of the 8 signals, the model gets one yes/no question built
@@ -12,7 +12,8 @@ label, origin; made by src/build_fewshot.py): per signal 4 Yes + 4 No. Trained s
 pool's training split by keyword label (at most 40 words, 2 of the No examples from phishing/spam).
 Probe-only signals: hand-written (data/fewshot/probe_examples.csv), each No a near miss for that
 signal. The order within a signal is shuffled (seed 8). The examples used are saved to
-<out>/fewshot_examples.json and reused by every later score run in that folder, so validation and test see the same examples.
+<out>/fewshot_examples.json and reused by every later score run in that folder, so validation and test
+see the same examples.
 
 Subcommands
   score     write one score file per set: <out>/scores_<set>.csv (msg_id + 8 score columns).
@@ -27,12 +28,12 @@ Subcommands
   evaluate  score one set against a labels file with the frozen thresholds. Each test set is
             used once (the 250 and the probes only after their labels are final).
 
-Usage (PowerShell, from the project folder, with $env:PYTHONPATH="src"):
-    python src\qwen_prompt.py score --sets val normal_val test normal_test --out results\zeroshot
-    python src\qwen_prompt.py score --sets val normal_val --shots 8 --out results\fewshot
-    python src\qwen_prompt.py tune --out results\fewshot
-    python src\qwen_prompt.py tune --out results\zeroshot --val-labels data\llm_labels\poolval\consensus.csv
-    python src\qwen_prompt.py evaluate --out results\zeroshot --set test
+Usage (from the project folder, with PYTHONPATH=src):
+    python src/qwen_prompt.py score --sets val normal_val --out results/zeroshot
+    python src/qwen_prompt.py tune --out results/zeroshot --val-labels data/llm_labels/poolval/consensus.csv
+    python src/qwen_prompt.py score --sets test normal_test --out results/zeroshot
+    python src/qwen_prompt.py evaluate --out results/zeroshot --set test
+    python src/qwen_prompt.py score --sets val normal_val --shots 8 --out results/fewshot
 """
 import argparse
 import json
@@ -42,9 +43,10 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from sklearn.metrics import average_precision_score, precision_recall_fscore_support
 
 from keyword_rules import SIGNALS as TRAINED
-from train_lr import MAX_FALSE_ALARM, best_threshold, labeled, load_val_labels
+from train_lr import apply_false_alarm_cap, best_threshold, labeled, load_val_labels, report
 
 PROBE = ["age_probing", "secrecy", "platform_migration"]
 ALL_SIGNALS = TRAINED + PROBE
@@ -176,7 +178,7 @@ def load_set(name: str, splits: Path, probes: Path) -> pd.DataFrame:
         return pool[pool.split == name].reset_index(drop=True)
     if name == "probes":
         if not probes.exists():
-            raise SystemExit(f"{probes} doesn't exist yet (Vatsal's 50 probes).")
+            raise SystemExit(f"{probes} not found (the 50 probes).")
         return pd.read_csv(probes)
     path = splits / f"{name}.csv"
     if not path.exists():
@@ -248,7 +250,7 @@ def cmd_score(args):
         print(f"{name}: {len(df)} messages x {len(args.signals)} signals in {secs:.0f}s -> {path}")
     if scorer is None:
         return
-    meta = {"model": args.model, "guide": str(args.guide), "shots": args.shots,
+    meta = {"model": args.model, "guide": args.guide.as_posix(), "shots": args.shots,
             "shots_by_signal": {s: len(examples[s]) for s in args.signals},
             "device": scorer.device_name, "dtype": str(scorer.dtype), "batch_size": args.batch_size,
             "system": SYSTEM, "question": QUESTION}
@@ -256,20 +258,6 @@ def cmd_score(args):
 
 
 # ---------------------------------------------------------------- thresholds and evaluation
-
-def apply_cap(th: dict, normal: pd.DataFrame, signals: list) -> tuple[dict, float]:
-    """Raise the threshold of the signal causing the most normal-message flags until at
-    most 2% of normal messages trip any signal (same procedure as train_lr.py)."""
-    th = dict(th)
-    while True:
-        hits = pd.DataFrame({s: normal[s] >= th[s] for s in signals})
-        rate = float(hits.any(axis=1).mean())
-        if rate <= MAX_FALSE_ALARM:
-            return th, rate
-        worst = hits.sum().idxmax()
-        above = np.sort(normal[worst][normal[worst] >= th[worst]].values)
-        th[worst] = float(above[0]) + 1e-9
-
 
 def cmd_tune(args):
     done = scored_test_sets(args.out)
@@ -290,7 +278,7 @@ def cmd_tune(args):
             th[s] = float(th[s])
         else:
             th[s], met[s] = 0.5, None  # no labeled validation data for probe-only signals
-    th, fa = apply_cap(th, nv, signals)
+    th, fa = apply_false_alarm_cap(th, nv, signals)
     # not rounded: scores have 5 decimals and a capped threshold is a score + 1e-9, so rounding it to 5 decimals
     # would put it back on that score and flag the message again (above the 2% cap)
     out = {"thresholds": {s: float(v) for s, v in th.items()}, "precision_rule_met_on_val": met,
@@ -305,7 +293,6 @@ def cmd_tune(args):
 
 def probe_report(lab: pd.DataFrame, P: pd.DataFrame, sc: pd.DataFrame, signals: list) -> dict:
     """Precision / recall / F1 for signals scored one by one (probe-only signals)."""
-    from sklearn.metrics import average_precision_score, precision_recall_fscore_support
     out = {}
     for s in signals:
         y = lab[s].astype(int)
@@ -317,13 +304,15 @@ def probe_report(lab: pd.DataFrame, P: pd.DataFrame, sc: pd.DataFrame, signals: 
 
 
 def cmd_evaluate(args):
-    from train_lr import report
+    path = args.out / f"eval_{args.set}{'_' + args.tag if args.tag else ''}.json"
+    if path.exists() and not args.force:
+        raise SystemExit(f"{path} exists: this set was already evaluated (each test set is used once; --force).")
     th = json.loads((args.out / "thresholds.json").read_text())["thresholds"]
     sc = pd.read_csv(args.out / f"scores_{args.set}.csv", dtype={"msg_id": str})
     if args.subset:
         keep = set(pd.read_csv(args.subset, dtype={"msg_id": str}).msg_id)
         sc = sc[sc.msg_id.isin(keep)].reset_index(drop=True)
-    result = {"set": args.set, "subset": str(args.subset) if args.subset else None, "messages": len(sc),
+    result = {"set": args.set, "subset": args.subset.as_posix() if args.subset else None, "messages": len(sc),
               "thresholds": th}
     P = pd.DataFrame({s: (sc[s] >= th[s]).astype(int) for s in th})
     if args.set.startswith("normal"):
@@ -333,15 +322,15 @@ def cmd_evaluate(args):
         lab = (pd.read_csv(args.labels, dtype={"msg_id": str}) if args.labels
                else load_set(args.set, args.splits, args.probes))
         lab = lab.set_index("msg_id").loc[sc.msg_id].reset_index()
-        labeled = lambda s: s in lab.columns and s in th and lab[s].notna().all()
-        if all(labeled(s) for s in TRAINED):
+
+        def has_labels(s):  # every message has a label for this signal, and the method scores it
+            return s in lab.columns and s in th and lab[s].notna().all()
+
+        if all(has_labels(s) for s in TRAINED):
             result["trained_signals"] = report(lab[TRAINED].astype(int), P[TRAINED], sc[TRAINED])
-        probes = [s for s in PROBE if labeled(s)]
+        probes = [s for s in PROBE if has_labels(s)]
         if probes:
             result["probe_signals"] = probe_report(lab, P, sc, probes)
-    path = args.out / f"eval_{args.set}{'_' + args.tag if args.tag else ''}.json"
-    if path.exists() and not args.force:
-        raise SystemExit(f"{path} exists: this set was already evaluated (each test set is used once; --force).")
     path.write_text(json.dumps(result, indent=2))
     print(json.dumps(result, indent=2))
 
@@ -350,7 +339,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
     common = argparse.ArgumentParser(add_help=False)
-    common.add_argument("--out", type=Path, required=True, help="results folder, e.g. results\\zeroshot")
+    common.add_argument("--out", type=Path, required=True, help="results folder, e.g. results/zeroshot")
     common.add_argument("--splits", type=Path, default=Path("data/splits"))
     common.add_argument("--probes", type=Path, default=Path("data/probes/probes.csv"))
 

@@ -1,4 +1,4 @@
-r"""
+"""
 Method 5: LoRA fine-tune of Qwen2.5-1.5B-Instruct with a classification head for the 5 trained signals.
 
 Setup (from the project declaration): LoRA r=16, alpha=32 on the attention projections
@@ -21,10 +21,10 @@ Subcommands
           as qwen_prompt.py (val, test, normal_val, normal_test, test250, probes)
 Thresholds and evaluation reuse qwen_prompt.py:  tune --out <out>  /  evaluate --out <out> --set ...
 
-Usage (Colab or PowerShell, with PYTHONPATH=src):
+Usage (from the project folder, with PYTHONPATH=src):
     python src/train_lora.py train --out results/lora --epochs 8 --val-labels data/llm_labels/poolval/consensus.csv
     python src/train_lora.py score --out results/lora --sets val normal_val
-    python src/qwen_prompt.py tune --out results/lora
+    python src/qwen_prompt.py tune --out results/lora --val-labels data/llm_labels/poolval/consensus.csv
 """
 import argparse
 import json
@@ -33,7 +33,7 @@ import time
 from pathlib import Path
 
 import numpy as np
-import pandas as pd
+from sklearn.metrics import average_precision_score
 
 from keyword_rules import SIGNALS as TRAINED
 from qwen_prompt import MODEL, TEST_SETS, check_same_device, load_set, record_timing, scored_test_sets
@@ -85,7 +85,6 @@ def predict(torch, model, tok, texts, batch_size, max_len, device, amp) -> np.nd
 
 def cmd_train(args):
     from peft import LoraConfig, TaskType, get_peft_model
-    from sklearn.metrics import average_precision_score
     done = scored_test_sets(args.out)
     if done:
         raise SystemExit(f"{args.out} already has test scores {done}; retraining now would tune on test. "
@@ -149,7 +148,8 @@ def cmd_train(args):
         train_secs = time.time() - t0
         pv = predict(torch, model, tok, val.text.tolist(), args.batch_size * 2, args.max_len, device, amp)
         cell_loss = torch.nn.functional.binary_cross_entropy_with_logits(
-            torch.logit(torch.tensor(pv).clamp(1e-7, 1 - 1e-7)), torch.tensor(yv, dtype=torch.float64), reduction="none")
+            torch.logit(torch.tensor(pv).clamp(1e-7, 1 - 1e-7)), torch.tensor(yv, dtype=torch.float64),
+            reduction="none")
         val_loss = float(cell_loss[torch.tensor(mask)].mean())
         ap = {s: round(float(average_precision_score(yv[mask[:, j], j], pv[mask[:, j], j])), 4)
               if yv[mask[:, j], j].any() else None for j, s in enumerate(TRAINED)}
@@ -210,7 +210,7 @@ def main():
     common.add_argument("--limit", type=int, default=None, help="first N messages only (testing)")
 
     p = sub.add_parser("train", parents=[common])
-    p.add_argument("--epochs", type=int, default=4)
+    p.add_argument("--epochs", type=int, default=8)
     p.add_argument("--lr", type=float, default=2e-4)
     p.add_argument("--batch-size", type=int, default=8)
     p.add_argument("--r", type=int, default=16)

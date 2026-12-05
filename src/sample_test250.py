@@ -1,4 +1,4 @@
-"""
+r"""
 Sample the 250-message primary test set (labeled later by the Claude and ChatGPT apps,
 with 60 of them blind-labeled by both of us).
 
@@ -13,9 +13,9 @@ with 60 of them blind-labeled by both of us).
   * At most 2 chunks per phishing email and 1 per other group, as in the pool.
   * Rows are shuffled, so every batch of 25 mixes sources.
 
-Usage:
-    python sample_test250.py --messages processed/messages.csv --splits splits/ \
-        --pilot pilot_sample_labeling.csv
+Usage (from the project folder, with PYTHONPATH=src):
+    python src/sample_test250.py --messages data/processed/messages.csv --splits data/splits \
+        --pilot annotation/pilot_sample_labeling.csv
 """
 import argparse
 import json
@@ -23,12 +23,10 @@ from pathlib import Path
 
 import pandas as pd
 
-from build_splits import find_pilot_groups
+from build_splits import SEED, find_pilot_groups, sample_by_source
 from keyword_rules import SIGNALS, label_frame
 
-SEED = 8
 TEST_QUOTAS = {"phishing": 100, "spam": 105, "legit_email": 15, "ham": 15, "chat": 15}
-MAX_PER_GROUP = {"phishing": 2}  # everything else: 1
 MIN_POSITIVES = 25
 COLUMNS = ["msg_id", "text", "source", "source_label", "group_id", "n_words"]
 
@@ -40,17 +38,6 @@ def used_groups(msgs: pd.DataFrame, splits: Path, pilot: Path) -> dict:
         "normal_test": set(pd.read_csv(splits / "normal_test.csv")["group_id"]),
         "pilot": find_pilot_groups(msgs, pd.read_csv(pilot)["text"].tolist()),
     }
-
-
-def sample_test(available: pd.DataFrame) -> pd.DataFrame:
-    parts = []
-    for label, n in TEST_QUOTAS.items():
-        g = available[(available.source_label == label) & (available.n_words >= 3)]
-        g = g.sample(frac=1, random_state=SEED).groupby("group_id").head(MAX_PER_GROUP.get(label, 1))
-        if len(g) < n:
-            raise SystemExit(f"Only {len(g)} unused {label} messages, quota is {n}.")
-        parts.append(g.head(n))
-    return pd.concat(parts).sample(frac=1, random_state=SEED)[COLUMNS]
 
 
 def main():
@@ -67,7 +54,7 @@ def main():
     msgs = pd.read_csv(args.messages)
     used = used_groups(msgs, args.splits, args.pilot)
     all_used = set().union(*used.values())
-    test = sample_test(msgs[~msgs.group_id.isin(all_used)])
+    test = sample_by_source(msgs[~msgs.group_id.isin(all_used)], TEST_QUOTAS).sample(frac=1, random_state=SEED)[COLUMNS]
 
     # disjointness checks (the rules in CLAUDE.md)
     overlap = {name: len(set(test.group_id) & groups) for name, groups in used.items()}
@@ -75,7 +62,8 @@ def main():
     assert test.msg_id.is_unique and len(test) == sum(TEST_QUOTAS.values())
     test.to_csv(out, index=False)
 
-    est = label_frame(test.copy())[SIGNALS].sum().astype(int).to_dict()
+    rules = label_frame(test)[SIGNALS]
+    est = rules.sum().astype(int).to_dict()
     summary = {
         "n": len(test),
         "by_source": test.source_label.value_counts().to_dict(),
@@ -83,7 +71,7 @@ def main():
         "groups_shared_with": overlap,
         "keyword_rule_positives_estimate": est,
         "signals_below_target_by_rules": [s for s, n in est.items() if n < MIN_POSITIVES],
-        "messages_with_no_rule_signal": int((label_frame(test.copy())[SIGNALS].sum(axis=1) == 0).sum()),
+        "messages_with_no_rule_signal": int((rules.sum(axis=1) == 0).sum()),
     }
     (args.splits / "test250_summary.json").write_text(json.dumps(summary, indent=2))
     print(json.dumps(summary, indent=2))

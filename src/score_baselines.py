@@ -11,8 +11,9 @@ Each test set is scored once: the result file is not overwritten without --force
 --tag names that result, e.g. eval_test250_check60.json.
 
 Usage (from the project folder, with PYTHONPATH=src):
-    python src\score_baselines.py --set test250 --labels data\labels\test250_final.csv
-    python src\score_baselines.py --set test250 --labels data\labels\test250_final.csv --subset annotation\check60_final.csv --tag check60
+    python src/score_baselines.py --set test250 --labels data/labels/test250_final.csv
+    python src/score_baselines.py --set test250 --labels data/labels/test250_final.csv \
+        --subset annotation/check60_final.csv --tag check60
 """
 import argparse
 import json
@@ -51,15 +52,12 @@ def main():
     if args.subset:
         keep = set(pd.read_csv(args.subset, dtype={"msg_id": str}).msg_id)
         df = df[df.msg_id.isin(keep)].reset_index(drop=True)
-    import __main__
-    from train_lr import Features
-    __main__.Features = Features  # model files saved by `python train_lr.py` before Nov 29 refer to __main__.Features
     lr = joblib.load(args.model)
     lr_scores = scores(lr["models"], lr["features"].transform(df.text))
     preds = {"keyword_rules": label_frame(df[["text"]])[SIGNALS].reset_index(drop=True),
              "logistic_regression": predict(lr_scores, lr["thresholds"])}
 
-    result = {"set": args.set, "subset": str(args.subset) if args.subset else None, "messages": len(df),
+    result = {"set": args.set, "subset": args.subset.as_posix() if args.subset else None, "messages": len(df),
               "lr_thresholds": {s: round(float(lr["thresholds"][s]), 4) for s in SIGNALS}}
     if args.set.startswith("normal"):
         for name, P in preds.items():

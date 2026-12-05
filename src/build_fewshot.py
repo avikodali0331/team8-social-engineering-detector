@@ -1,4 +1,3 @@
-# src/build_fewshot.py
 """
 Build the frozen few-shot example file used by qwen_prompt.py score --shots 8.
 
@@ -14,20 +13,23 @@ Probe-only signals (age_probing, secrecy, platform_migration):
 Writes:
   data/fewshot/fewshot_examples.csv   -> signal, text, label, origin
   data/fewshot/fewshot_meta.json      -> seed, counts, sha256, overlap checks
+
+Usage (from the project folder, with PYTHONPATH=src; refuses to overwrite the frozen file without --force):
+    python src/build_fewshot.py
 """
 import argparse
 import hashlib
 import json
-import re
 from pathlib import Path
 
 import pandas as pd
 
+from keyword_rules import SIGNALS as TRAINED
+from qwen_prompt import PROBE
+
 SEED = 8
 N_PER_LABEL = 4
 MAX_WORDS = 40
-TRAINED = ["urgency", "fake_authority", "info_request", "gift_offer", "too_good_to_be_true"]
-PROBE = ["age_probing", "secrecy", "platform_migration"]
 PHISH_SPAM = {"phishing", "spam"}
 
 OUT = Path("data/fewshot/fewshot_examples.csv")
@@ -40,6 +42,7 @@ def norm(s) -> str:
 
 def sha256(p: Path) -> str:
     return hashlib.sha256(p.read_bytes()).hexdigest()
+
 
 def pick_trained(pool: pd.DataFrame) -> pd.DataFrame:
     train = pool[(pool.split == "train") & (pool.n_words <= MAX_WORDS)].copy()
@@ -94,7 +97,8 @@ def load_probe(path: Path) -> pd.DataFrame:
     return out.reset_index(drop=True)
 
 
-def overlap_checks(out: pd.DataFrame, s: Path, pilot: Path) -> dict:
+def overlap_checks(out: pd.DataFrame, s: Path, pilot: Path, probes: Path) -> dict:
+    """Exact-text overlaps (after lowercasing and whitespace) between the examples and every evaluation set."""
     ex_texts = set(out.text.map(norm))
     sources = {
         "test250": s / "test250.csv",
@@ -102,6 +106,7 @@ def overlap_checks(out: pd.DataFrame, s: Path, pilot: Path) -> dict:
         "normal_val": s / "normal_val.csv",
         "normal_test": s / "normal_test.csv",
         "pilot": pilot,
+        "probes": probes,
     }
     result = {}
     for name, path in sources.items():
@@ -112,9 +117,6 @@ def overlap_checks(out: pd.DataFrame, s: Path, pilot: Path) -> dict:
         if name == "pool_val_test":
             df = df[df.split.isin(["val", "test"])]
         result[name] = int(df.text.map(norm).isin(ex_texts).sum())
-    probe_test = Path("data/probes/probes.csv")
-    if probe_test.exists():
-        result["probes"] = int(pd.read_csv(probe_test).text.map(norm).isin(ex_texts).sum())
     return result
 
 
@@ -124,6 +126,7 @@ def main():
     ap.add_argument("--probe-examples", type=Path, default=Path("data/fewshot/probe_examples.csv"))
     ap.add_argument("--splits", type=Path, default=Path("data/splits"))
     ap.add_argument("--pilot", type=Path, default=Path("annotation/pilot_sample_labeling.csv"))
+    ap.add_argument("--probes", type=Path, default=Path("data/probes/probes.csv"))
     ap.add_argument("--force", action="store_true")
     args = ap.parse_args()
 
@@ -138,7 +141,7 @@ def main():
     if out.text.map(norm).duplicated().any():
         raise SystemExit("Duplicate texts in few-shot file. Fix the probe examples or rerun.")
 
-    overlaps = overlap_checks(out, args.splits, args.pilot)
+    overlaps = overlap_checks(out, args.splits, args.pilot, args.probes)
     bad = {k: v for k, v in overlaps.items() if isinstance(v, int) and v > 0}
     if bad:
         raise SystemExit(f"Few-shot examples overlap evaluation data: {bad}. Remove or replace them.")
@@ -151,9 +154,9 @@ def main():
         "max_words": MAX_WORDS,
         "per_signal_per_label": N_PER_LABEL,
         "rows": len(out),
-        "counts": {f"{s}|{l}": int(n) for (s, l), n in out.groupby(["signal", "label"]).size().items()},
+        "counts": {f"{s}|{lab}": int(n) for (s, lab), n in out.groupby(["signal", "label"]).size().items()},
         "trained_source": "pool.csv split=train, keyword labels",
-        "probe_source": str(args.probe_examples),
+        "probe_source": args.probe_examples.as_posix(),
         "sha256": sha256(OUT),
         "probe_examples_sha256": sha256(args.probe_examples),
         "overlap_checks": overlaps,

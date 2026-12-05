@@ -95,8 +95,8 @@ Consensus = both apps say 1 or both say 0; anything else is blank and goes to a 
    `llm_guide.md`; a guide change needs a new `--run` folder (`parse` warns if the guide changed).
 2. Pool (2,000): keeps its keyword labels for training (no app labeling: ~160 batches is too much hand
    work). Done Nov 30 for the 200 validation messages (`data/llm_labels/poolval`), used via `--val-labels`
-   (blank consensus cells left out, no human review); the older route was (`merge --pool-out`,
-   `train_lr.py --pool`).
+   (blank consensus cells left out, no human review). The older route (`merge --pool-out`,
+   `train_lr.py --pool`) was never used and was removed Dec 5.
 3. Blind check (60 of the 250): `sheets` makes one pre-filled sheet per person (all 0; type 1 where a
    signal is present; clear the cell if unsure). Each labels alone, before anyone opens app output for
    the 250. Then: human–human kappa (`agreement`), settle differences into `check60_final.csv`, and
@@ -221,8 +221,8 @@ signals ≥ 25, no top-up). Probe-only signals are effectively absent from the 2
 Per-signal kappa table: `results/label_agreement.csv` (`src/label_agreement.py`).
 Scoring on labeled test sets: `src/score_baselines.py` (rules + LR, frozen) and `qwen_prompt.py evaluate` take
 `--labels`, `--subset`/`--tag` (e.g. the 60 alone); both refuse to overwrite a result (`--force`). Tested on the
-pool test split only (LR numbers equal `lr_results.json`). `train_lr.py` now pickles `train_lr.Features`
-(older model files load via a shim in score_baselines).
+pool test split only (LR numbers equal `lr_results.json`). `train_lr.py` pickles `train_lr.Features`, so the
+model loads anywhere `src` is on the path (the shim for pre-Nov 29 model files was removed Dec 5).
 
 Few-shot examples, frozen Nov 30: `src/build_fewshot.py` (Vatsal) → `data/fewshot/fewshot_examples.csv` (signal, text,
 label, origin; 4 Yes + 4 No per signal, 64 rows) + `fewshot_meta.json` (sha256, exact-overlap checks: 0 with test250,
@@ -333,10 +333,28 @@ errors" graphs the report asks for; train loss is vs keyword labels, val vs app 
 test250 macro F1/AP with intervals, figR4 per-signal F1, figR5 PR curves with the frozen operating points, figR6 false
 alarms, figR7 quality vs cost, figR8 probes; `tables.md` has the numbers.
 
-Cohort-report deck (Nov 30, for Dec 2; local only, report/slides/ is gitignored, not on GitHub): `report/slides/Team8_cohort_report.pptx` (15 slides + 3 appendix, made for upload to
-Google Slides), built by `report/slides/build_deck.js` (pptxgenjs) from slide versions of the figures
-(`report/slides/make_slide_figs.py` → `report/slides/figs/`, no figure titles/footnotes). Speaker notes name the presenter
-(Avi 1–3, 6–7, 9–11; Vatsal 4–5, 8, 12–14; both 15).
+Cohort-report deck (Nov 30, for Dec 2; local only, report/slides/ is gitignored, not on GitHub): `report/slides/Team8_cohort_report.pptx` (16 slides, no appendix, made for upload to Google Slides), built by
+`report/slides/build_deck.js` (pptxgenjs) from slide versions of the figures (`report/slides/make_slide_figs.py` →
+`report/slides/figs/`, no figure titles/footnotes; slide 9 is a slide-only LoRA + LR training-vs-validation figure).
+The talk script (~12 min) is in each slide's speaker notes and in `report/slides/Team8_cohort_report_script.md`;
+presenters Avi 1–3, 6–7, 9–11; Vatsal 4–5, 8, 12–15; both 16.
+
+Code review (Dec 5, no result changed): removed dead code (`--pool`/`--pool-out`, the pickle shims, an unused `Xte`
+and unused parameters), shared the source sampler (`build_splits.sample_by_source`) and the 2% cap
+(`train_lr.apply_false_alarm_cap`, used by `qwen_prompt.py tune`), constants imported instead of redefined,
+`train_lora.py --epochs` default 8, usage lines use forward slashes, eval files store `--subset` with forward slashes
+(Windows runs wrote backslashes). `ruff check src --select E,W,F --line-length 120` is clean apart from the frozen
+regexes in keyword_rules.py and the app-instruction text in llm_label.py. Checked by rerunning every CPU step into a
+scratch folder: data, splits, LR, thresholds (retuned from saved scores), every eval file, labels, few-shot file,
+bootstrap tables, and the report/slide figures are byte-identical to the committed ones.
+Independent correctness audit (Dec 5, separate code written from this file, not the project's functions): data
+invariants and leakage (no group in two sets; no email/URL/inbox-name leaks; pool labels = rules v2), the label chain
+(reply parsing, consensus, settling, final 250, every kappa), an LR retrained from the spec (same C and thresholds), the
+threshold policy re-implemented (same thresholds for all three Qwen methods), every P/R/F1/AP/false-alarm number and
+comparison table, a separate bootstrap (intervals within ±0.004), and the few-shot examples used. 91+ checks, no code
+bug found. Two caveats for the report: 2 of the 250 test messages are near-copies of SMS-spam templates in the pilot
+(word Jaccard 0.54 and 0.69; the pilot was used to refine the rules and guide), and one email chunk has 63 words after
+cleaning (masking can lengthen a chunk cut at 60).
 
 Next: report and final talk (Dec 9 talk, Dec 13 report).
 

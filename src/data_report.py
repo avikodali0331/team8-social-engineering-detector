@@ -1,4 +1,4 @@
-r"""
+"""
 Data description for the report and the final presentation (Team 8): figures, tables and example messages,
 all made from the frozen data and label files (nothing here is tuned or chosen from model results).
 
@@ -6,9 +6,9 @@ Writes to report/data/:
   figs/fig1_length_by_source.png      words per message, one panel per source (email chunks are capped at 60)
   figs/fig2_set_composition.png       which sources make up each experiment set
   figs/fig3_rules_vs_apps_poolval.png positives per signal on the 200 pool val messages: keyword rules vs app labels
+  figs/fig4_label_agreement.png       Cohen's kappa per signal: human vs human, Claude vs ChatGPT, consensus vs humans
   figs/fig5_test250_by_source.png     positives per signal in the 250 test set, split by source
   figs/fig6_test250_cooccurrence.png  how often signals appear together, and signals per message (250 test set)
-  figs/fig4_label_agreement.png       Cohen's kappa per signal: human vs human, Claude vs ChatGPT, consensus vs humans
   tables.md                           every table, with the numbers behind the figures
   examples.md                         example messages (by source, by signal, rules vs guide, probes)
 
@@ -16,7 +16,7 @@ Example messages are hand-picked by msg_id (listed below) from pool val and pool
 report can quote them without exposing test messages; probe examples come from data/probes/probes.csv.
 
 Usage (from the project folder, with PYTHONPATH=src):
-    python src\data_report.py
+    python src/data_report.py
 """
 import json
 from pathlib import Path
@@ -28,10 +28,11 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
+from keyword_rules import SIGNALS as TRAINED
+from qwen_prompt import PROBE
+
 OUT = Path("report/data")
 FIGS = OUT / "figs"
-TRAINED = ["urgency", "fake_authority", "info_request", "gift_offer", "too_good_to_be_true"]
-PROBE = ["age_probing", "secrecy", "platform_migration"]
 SHORT = {"urgency": "Urgency", "fake_authority": "Fake authority", "info_request": "Info request",
          "gift_offer": "Gift offer", "too_good_to_be_true": "Too good to be true", "age_probing": "Age probing",
          "secrecy": "Secrecy", "platform_migration": "Platform migration"}
@@ -51,9 +52,11 @@ EXAMPLES_SIGNAL = {"urgency": "m083345", "fake_authority": "m090309", "info_requ
                    "gift_offer": "m091091", "too_good_to_be_true": "m088912"}
 EXAMPLES_RULES = [  # (msg_id, signal, what happened)
     ("m082868", "urgency", "rules miss it: no keyword, but the threat of suspension pushes the reader to act"),
-    ("m082306", "fake_authority", "rules miss it: a brand (Dropbox) is impersonated without the words the rules look for"),
+    ("m082306", "fake_authority",
+     "rules miss it: a brand (Dropbox) is impersonated without the words the rules look for"),
     ("m092286", "too_good_to_be_true", "rules miss it: an unearned 2,000 pound award without the rules' prize phrases"),
-    ("m081793", "urgency", "rules fire on \"urgent\", but the message does not ask the reader to do anything for the sender"),
+    ("m081793", "urgency",
+     "rules fire on \"urgent\", but the message does not ask the reader to do anything for the sender"),
     ("m091796", "urgency", "rules fire on \"urgently\" in an ordinary personal message"),
 ]
 EXAMPLES_PROBE = [  # (text prefix, signal or None for a near miss)
@@ -137,7 +140,8 @@ def fig_length(msgs):
         ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f"{int(v):,}"))
     axes[0].set_ylabel("messages")
     fig.supxlabel("words per message", fontsize=10, color=INK2, y=-0.02)
-    fig.suptitle("Message length by source (all 92,691 cleaned messages; emails are cut into chunks of at most 60 words)",
+    fig.suptitle("Message length by source "
+                 "(all 92,691 cleaned messages; emails are cut into chunks of at most 60 words)",
                  x=0.01, ha="left", fontsize=11, fontweight="bold", y=1.02)
     fig.tight_layout()
     save(fig, "fig1_length_by_source.png")
@@ -160,9 +164,9 @@ def fig_composition(sets):
             continue
         ax.barh(y, vals, left=left, height=0.62, color=SOURCE_COLOR[src], edgecolor=SURFACE, linewidth=2,
                 label=SOURCE_NAME[src])
-        for yi, l, v, cnt in zip(y, left, vals, comp[src].values):
+        for yi, x0, v, cnt in zip(y, left, vals, comp[src].values):
             if v >= 0.05:
-                ax.text(l + v / 2, yi, f"{cnt:,}", ha="center", va="center", fontsize=8.5, color=INK)
+                ax.text(x0 + v / 2, yi, f"{cnt:,}", ha="center", va="center", fontsize=8.5, color=INK)
         left += vals
     for yi, n in zip(y, names):
         ax.text(1.01, yi, f"{int(comp.loc[n].sum()):,}", va="center", fontsize=9, color=INK2)
@@ -240,7 +244,7 @@ def fig_cooccurrence(t250):
     n_sig = Y.sum(axis=1)
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10, 3.9), gridspec_kw={"width_ratios": [1.25, 1]})
     cmap = matplotlib.colors.LinearSegmentedColormap.from_list("seq", SEQ)
-    im = ax1.imshow(co, cmap=cmap, vmin=0, vmax=co.max())
+    ax1.imshow(co, cmap=cmap, vmin=0, vmax=co.max())
     for i in range(len(TRAINED)):
         for j in range(len(TRAINED)):
             ax1.text(j, i, str(co[i, j]), ha="center", va="center", fontsize=9,
@@ -271,7 +275,7 @@ def fig_cooccurrence(t250):
     return pd.DataFrame(co, index=[SHORT[s] for s in TRAINED], columns=[SHORT[s] for s in TRAINED]), counts
 
 
-def fig_agreement(agree, poolval_kappa):
+def fig_agreement(agree):
     comps = [("human_vs_human", "Human vs human (60)"), ("claude_vs_chatgpt", "Claude vs ChatGPT (250)"),
              ("consensus_vs_humans", "App consensus vs settled human labels (60)")]
     fig, ax = plt.subplots(figsize=(8.5, 3.3))
@@ -366,7 +370,8 @@ def tables(msgs, pool, sets, poolval, check60, agree, log, comp, rv, pos250, co,
         m = poolval[s].notna().values
         a, b = kw[s].values[m], poolval[s][m].astype(int).values
         rows.append({"signal": SHORT[s], "agreement": round(float((a == b).mean()), 2),
-                     "kappa": round(float(kappa(a, b)), 2), "rules miss (app 1, rules 0)": int(((b == 1) & (a == 0)).sum()),
+                     "kappa": round(float(kappa(a, b)), 2),
+                     "rules miss (app 1, rules 0)": int(((b == 1) & (a == 0)).sum()),
                      "rules false alarm (app 0, rules 1)": int(((b == 0) & (a == 1)).sum())})
     t += [md_table(pd.DataFrame(rows), index=False), ""]
 
@@ -438,7 +443,7 @@ def main():
     rv = fig_rules_vs_apps(pool, poolval)
     pos250 = fig_test250_by_source(sets["Test 250"])
     co, nsig = fig_cooccurrence(sets["Test 250"])
-    fig_agreement(agree, None)
+    fig_agreement(agree)
     tables(msgs, pool, sets, poolval, check60, agree, log, comp, rv, pos250, co, nsig)
     examples(msgs, sets, poolval, pool)
 

@@ -13,8 +13,7 @@ Subcommands
              plus short project instructions to paste into each app once
   parse      check the saved replies and turn them into <run>/<app>.jsonl
   merge      combine both apps -> consensus.csv (+ per-app label CSVs) and
-             review.csv (rows a person must decide; --exclude drops the blind-check set);
-             with --pool-out, also a pool.csv-shaped file with consensus labels
+             review.csv (rows a person must decide; --exclude drops the blind-check set)
   sheets     blind labeling sheets, one per person, every signal pre-filled 0
   agreement  Cohen's kappa per signal between any two label files
              (human vs human, human vs LLM consensus, LLM vs LLM)
@@ -41,6 +40,8 @@ import sys
 from pathlib import Path
 
 import pandas as pd
+from sklearn.metrics import cohen_kappa_score
+from sklearn.model_selection import train_test_split
 
 from keyword_rules import SIGNALS as TRAINED
 
@@ -279,27 +280,12 @@ def cmd_merge(args):
           f"review.csv: {len(review)} rows (fill the blank signal cells with 1 or 0)")
     print(agreement_table(per[APPS[0]], per[APPS[1]]).to_string(index=False))
 
-    if args.pool_out:
-        pool = df.copy()
-        for s in TRAINED:
-            pool[s] = cons[s].values
-        keep = pool[TRAINED].notna().all(axis=1)
-        dropped = pool[~keep]
-        pool = pool[keep].copy()
-        pool[TRAINED] = pool[TRAINED].astype(int)
-        pool.to_csv(args.pool_out, index=False)
-        by = dropped.split.value_counts().to_dict() if "split" in dropped else len(dropped)
-        print(f"\n{args.pool_out}: {len(pool)} rows with full consensus on the 5 trained signals; "
-              f"dropped {len(dropped)} ({by})")
-        print("positives per signal:", {s: int(pool[s].sum()) for s in TRAINED})
-
 
 # ------------------------------------------------------------------ sheets
 def cmd_sheets(args):
     df = pd.read_csv(args.input, dtype={"msg_id": str})
     if args.n and args.n < len(df):
         if "source_label" in df:
-            from sklearn.model_selection import train_test_split
             df, _ = train_test_split(df, train_size=args.n, stratify=df.source_label, random_state=SEED)
         else:
             df = df.sample(args.n, random_state=SEED)
@@ -336,7 +322,6 @@ def load_label_file(path) -> pd.DataFrame:
 
 
 def agreement_table(a: pd.DataFrame, b: pd.DataFrame) -> pd.DataFrame:
-    from sklearn.metrics import cohen_kappa_score
     m = a.merge(b, on="msg_id", suffixes=("_a", "_b"))
     rows = []
     for s in SIGNALS:
@@ -391,14 +376,18 @@ def open_cells(la, lb) -> list:
     return cells
 
 
+def cell(v):
+    """A sheet cell for writing back: 1 / 0, or empty when blank."""
+    return "" if pd.isna(v) else int(v)
+
+
 def cmd_settle(args):
     a, la, lb = paired_sheets(args.a, args.b)
     na, nb = person(args.a), person(args.b)
     rows = []
     for i, s in open_cells(la, lb):
-        fmt = lambda v: "" if pd.isna(v) else int(v)
         rows.append({"n": a.at[i, "n"] if "n" in a else i + 1, "msg_id": a.at[i, "msg_id"], "text": a.at[i, "text"],
-                     "signal": s, na: fmt(la.at[i, s]), nb: fmt(lb.at[i, s]), "final": "", "ruling": ""})
+                     "signal": s, na: cell(la.at[i, s]), nb: cell(lb.at[i, s]), "final": "", "ruling": ""})
     out = Path(args.out)
     if out.exists() and not args.force:
         sys.exit(f"{out} exists (it may hold decisions); use --force to overwrite")
@@ -418,7 +407,8 @@ def cmd_final(args):
         decided[(r.msg_id, r.signal)] = int(r.final)
     need = {(a.at[i, "msg_id"], s) for i, s in open_cells(la, lb)}
     if need - set(decided):
-        sys.exit(f"{args.sheet} is missing {len(need - set(decided))} open cells, e.g. {sorted(need - set(decided))[:3]}; "
+        missing = sorted(need - set(decided))
+        sys.exit(f"{args.sheet} is missing {len(missing)} open cells, e.g. {missing[:3]}; "
                  f"remake it with `settle --force` (decisions in it are lost) or add the rows")
     if set(decided) - need:
         sys.exit(f"{args.sheet} has rows that aren't open cells: {sorted(set(decided) - need)[:3]}")
@@ -457,7 +447,6 @@ def main():
     p = sub.add_parser("merge", help="combine both apps into consensus labels")
     p.add_argument("--input", required=True, help="the same CSV given to batches")
     p.add_argument("--run", required=True)
-    p.add_argument("--pool-out", help="write a pool.csv-shaped file with consensus labels")
     p.add_argument("--exclude", help="CSV with msg_id (e.g. a blind-check sheet) to leave out of review.csv")
     p.set_defaults(func=cmd_merge)
 

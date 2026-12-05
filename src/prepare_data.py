@@ -1,4 +1,4 @@
-"""
+r"""
 Social Engineering Detector (Team 8): load, clean, and unify the source datasets.
 
 Output: one table of short messages with columns
@@ -10,14 +10,9 @@ Output: one table of short messages with columns
                   Split by group_id so chunks of one email never land in both
                   train and test.
 
-Usage:
-    python prepare_data.py \
-        --nazario  raw/naz/Nazario_5.csv \
-        --sms      raw/sms/SMSSpamCollection \
-        --dailydialog raw/dd \
-        --out      processed/messages.csv
-
-Requires: pandas, datasketch  (pip install pandas datasketch)
+Usage (from the project folder):
+    python src/prepare_data.py --nazario data/raw/naz/Nazario_5.csv --sms data/raw/sms/SMSSpamCollection \
+        --dailydialog data/raw/dd --out data/processed/messages.csv
 """
 import argparse
 import ast
@@ -41,11 +36,12 @@ NEAR_DUP_THRESHOLD = 0.8  # Jaccard similarity on word 3-grams
 
 # ---------------------------------------------------------------- normalization
 
-ZERO_WIDTH = re.compile(r"[​-‏  ⁠﻿]")
+ZERO_WIDTH = re.compile(r"[\u200b-\u200f\u2028\u2029\u2060\ufeff]")  # zero-width chars, line separators, BOM
 CURLY = str.maketrans({"‘": "'", "’": "'", "“": '"', "”": '"'})
 URL_RE = re.compile(r"(https?://\S+|www\.\S+)", re.I)
 # bare domains like "monkey.org" or "paypal.com/login" (Nazario's inbox domain leaked through otherwise)
-DOMAIN_RE = re.compile(r"\b[\w-]+(\.[\w-]+)*\.(com|org|net|edu|gov|io|info|biz|co\.uk|uk|us|ca|de|ru|br)\b(/\S*)?", re.I)
+DOMAIN_RE = re.compile(r"\b[\w-]+(\.[\w-]+)*\.(com|org|net|edu|gov|io|info|biz|co\.uk|uk|us|ca|de|ru|br)\b(/\S*)?",
+                       re.I)
 EMAIL_RE = re.compile(r"\b[\w.+-]+@[\w-]+\.[\w.-]+\b")
 # Leftover HTML in emails. Only real tag names, so "<Forwarded from 88877>" in an SMS survives.
 HTML_TAG_RE = re.compile(
@@ -211,7 +207,7 @@ def parse_dialog_cell(cell: str) -> list[str]:
         if tok.type == tokenize.STRING:
             try:
                 out.append(ast.literal_eval(tok.string))  # one string literal
-            except Exception:
+            except (ValueError, SyntaxError):
                 out.append(tok.string.strip("'\""))
     return out
 

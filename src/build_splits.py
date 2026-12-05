@@ -1,4 +1,4 @@
-"""
+r"""
 Sample the 2,000-message training pool, label it with the keyword rules,
 and split it 80/10/10 into train / validation / test.
 
@@ -12,9 +12,9 @@ and split it 80/10/10 into train / validation / test.
     groups not in the pool, measure false alarms: one for tuning the 2% cap,
     one for the final number.
 
-Usage:
-    python build_splits.py --messages processed/messages.csv \
-        --pilot pilot_sample_labeling.csv --out splits/
+Usage (from the project folder, with PYTHONPATH=src):
+    python src/build_splits.py --messages data/processed/messages.csv \
+        --pilot annotation/pilot_sample_labeling.csv --out data/splits
 """
 import argparse
 import json
@@ -52,11 +52,15 @@ def find_pilot_groups(msgs: pd.DataFrame, pilot_texts) -> set:
     return groups
 
 
-def sample_pool(msgs: pd.DataFrame) -> pd.DataFrame:
+def sample_by_source(msgs: pd.DataFrame, quotas: dict) -> pd.DataFrame:
+    """Per source label: shuffle (seed 8), keep at most MAX_PER_GROUP chunks of each group, take the quota.
+    Also used for the 250-message test set (sample_test250.py)."""
     parts = []
-    for label, n in POOL_QUOTAS.items():
-        g = msgs[(msgs.source_label == label) & (msgs.n_words >= 3)]
+    for label, n in quotas.items():
+        g = msgs[msgs.source_label == label]
         g = g.sample(frac=1, random_state=SEED).groupby("group_id").head(MAX_PER_GROUP.get(label, 1))
+        if len(g) < n:
+            raise SystemExit(f"Only {len(g)} available {label} messages, quota is {n}.")
         parts.append(g.head(n))
     return pd.concat(parts)
 
@@ -81,7 +85,7 @@ def main():
     pilot_groups = find_pilot_groups(msgs, pd.read_csv(args.pilot)["text"].tolist())
     available = msgs[~msgs.group_id.isin(pilot_groups)]
 
-    pool = label_frame(sample_pool(available))
+    pool = label_frame(sample_by_source(available, POOL_QUOTAS))
     pool["strat"] = pool.apply(stratify_key, axis=1)
 
     # 10 grouped, stratified folds: fold 0 = test, fold 1 = validation, rest = train
@@ -97,7 +101,7 @@ def main():
 
     # held-out normal messages for the false-alarm rate, from unused groups
     used = set(pool.group_id) | pilot_groups
-    normal = msgs[msgs.source_label.isin(["ham", "chat"]) & ~msgs.group_id.isin(used) & (msgs.n_words >= 3)]
+    normal = msgs[msgs.source_label.isin(["ham", "chat"]) & ~msgs.group_id.isin(used)]
     normal = normal.sample(frac=1, random_state=SEED).groupby("group_id").head(1)
     normal = normal.groupby("source_label").head(NORMAL_HELDOUT)  # 1,000 ham + 1,000 chat
     normal = normal.sample(frac=1, random_state=SEED)
