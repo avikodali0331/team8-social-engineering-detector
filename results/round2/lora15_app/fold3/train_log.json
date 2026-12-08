@@ -1,0 +1,110 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "device": "NVIDIA L4",
+  "autocast": "torch.bfloat16",
+  "seed": 8,
+  "r": 16,
+  "alpha": 32,
+  "dropout": 0.05,
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+  ],
+  "lr": 0.0002,
+  "batch_size": 8,
+  "max_len": 256,
+  "epochs": 4,
+  "n_train": 1440,
+  "n_val": 359,
+  "trainable_params": 4365824,
+  "val_labels": "data/round2/train_labels_app.csv",
+  "val_labeled_per_signal": {
+    "urgency": 334,
+    "fake_authority": 336,
+    "info_request": 338,
+    "gift_offer": 350,
+    "too_good_to_be_true": 355
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.3953,
+      "val_loss": 0.129,
+      "val_macro_ap": 0.9285,
+      "val_ap": {
+        "urgency": 0.92,
+        "fake_authority": 0.886,
+        "info_request": 0.9545,
+        "gift_offer": 0.9166,
+        "too_good_to_be_true": 0.9652
+      },
+      "train_seconds": 40.6,
+      "val_seconds": 2.8
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.0907,
+      "val_loss": 0.1024,
+      "val_macro_ap": 0.9585,
+      "val_ap": {
+        "urgency": 0.9602,
+        "fake_authority": 0.9161,
+        "info_request": 0.9545,
+        "gift_offer": 0.9786,
+        "too_good_to_be_true": 0.9833
+      },
+      "train_seconds": 39.7,
+      "val_seconds": 2.8
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0196,
+      "val_loss": 0.1129,
+      "val_macro_ap": 0.9618,
+      "val_ap": {
+        "urgency": 0.9732,
+        "fake_authority": 0.9141,
+        "info_request": 0.964,
+        "gift_offer": 0.977,
+        "too_good_to_be_true": 0.9809
+      },
+      "train_seconds": 39.9,
+      "val_seconds": 2.8
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0025,
+      "val_loss": 0.1244,
+      "val_macro_ap": 0.966,
+      "val_ap": {
+        "urgency": 0.9742,
+        "fake_authority": 0.9159,
+        "info_request": 0.9718,
+        "gift_offer": 0.9772,
+        "too_good_to_be_true": 0.9909
+      },
+      "train_seconds": 40.1,
+      "val_seconds": 2.8
+    }
+  ],
+  "train_labels": "data/round2/train_labels_app.csv",
+  "train_labeled_per_signal": {
+    "urgency": 1357,
+    "fake_authority": 1313,
+    "info_request": 1354,
+    "gift_offer": 1412,
+    "too_good_to_be_true": 1418
+  },
+  "train_set": "train",
+  "fold": 3,
+  "folds": "data/round2/folds.csv",
+  "stop_after": null,
+  "load_4bit": false,
+  "grad_checkpointing": false,
+  "best_epoch": 4,
+  "train_seconds_total": 160.3,
+  "train_seconds_to_best_epoch": 160.3,
+  "wall_seconds_total": 171.5
+}
