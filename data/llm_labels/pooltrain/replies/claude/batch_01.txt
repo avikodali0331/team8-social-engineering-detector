@@ -1,0 +1,100 @@
+m081416 | 0 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | "Navy Federal Credit Union" + "received a money transfer" + "confirm your account information"
+m077845 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m089619 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m092162 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080143 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Account will be De-Activation" reports a threatened consequence
+m080362 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" alert + "E-Payment pending on your USAA savings account"
+m081050 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "SiteKey Challenge Question" asks for security answers like "mothers middle name"
+m088940 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m091634 | 0 | 0 | 0 | ? | 0 | 0 | 0 | 0 | "free phone number" offered but no reply, call or click requested
+m083746 | 0 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "Verification for deliverability" hints at verifying but makes no request
+m092277 | 1 | 0 | 0 | ? | 0 | 0 | 0 | 0 | "call 08002988890 now" + "new video phone" offer with "free delivery"
+m090098 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "1-month unlimited free calls" + "Txt: CALL"
+m080610 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Windows Server update" + "avoid being closed" + "update account"
+m080267 | ? | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "IT" claims a role; "Urgent" gives no deadline or consequence
+m080149 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m078337 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082514 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Nedbank" + "Profile, PIN and password" + "old Nedbank internet banking login details"
+m083831 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "PayPal" + "We need to verify your identity"
+m091650 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Have your next meal on us" + link
+m091639 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084090 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080522 | ? | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Email Administrator" + "E-mail security server"; "mailbox database is full" has only an implied consequence
+m080605 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Dropbox file viewer" + "sign in with your email"
+m082356 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "ICICI Bank" + "disable within 48 hours" + "update your details"
+m080041 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m091254 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "now!" with no deadline or consequence
+m088277 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "up 4 auction today" + "Txt NOKIA to 86021 now" + "FREE 2 join"
+m090655 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Free video camera phones" + "Call MobileUpd8"
+m080355 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "shut it down if not verified within 24hrs" + "Verify Here" + "nate team"
+m084882 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079757 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m088367 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Chat now" with no deadline or consequence
+m084456 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083461 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Password is due for expiration Yesterday" + "continue with same password. Click Here"
+m089807 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Win £200 this week" + "text PLAY to 85222 now"
+m084353 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Account has been disabled" reports a threatened consequence
+m088204 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081712 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m085791 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082353 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "limited the functions of your account" + "Bank of America" + "verify your account"
+m087124 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m077990 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081817 | 0 | 1 | 1 | 1 | ? | 0 | 0 | 0 | "USAA" + "sign on and verify your account" + "$5,565.00" held payment
+m084225 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "<URL> support" notice that "messages were rejected"
+m080140 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090849 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Dear Voucher Holder" + "To claim this weeks offer"
+m083807 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "TSB Online Banking Team" + "complete your account update process"
+m088773 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE>Ringtone!Reply REAL"
+m084622 | ? | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "LinkedIn" + "requested to cancel your LinkedIn account" implies but doesn't state consequence
+m081527 | 0 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "IT Service Desk Support" + "complete your update to the new server" (not clearly account)
+m080654 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "close 36 Hours" + "PayPaI" + "log in to PayPaI as soon as possible"
+m091731 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m089001 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Win a £100 High Street prize" + "Txt her first name"
+m082564 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Apple ID will be locked" + "Apple Support" + "update your billing information"
+m082899 | 1 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "email will be locked" + "sign in and confirm identification details"; no organization named
+m088095 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE Hardcore services text GO to: 69988"
+m083066 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "before 24 hours to avoid ACCOUNT DE-ACTIVATION" + "Administrator" + "Re-validate the mailbox"
+m081200 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079997 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "USAA" + "Log on to your account" + "update your security and identity theft document"
+m080816 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090816 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080474 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Sign On to View Important Notice"
+m081906 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "AppleID has been locked" impersonates Apple alert
+m081504 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Admin" backs the request to sanitize "your email account"
+m085861 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080678 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Standard Bank" + "within 24 hours" + "Suspended" + "Verify your Account"
+m077437 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079359 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082282 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "updated your account information" + "confirm your account please click on below link"
+m080135 | ? | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "IT- Desk Service Desk" + "Click Here to update"; "keep your password active" implies consequence
+m082287 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082044 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "permanent account closure" + "Apple Account Team" + "verifies your identity and ownership of the payment instrument"
+m078737 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084547 | ? | ? | 1 | 0 | 0 | 0 | 0 | 0 | "Login to Update Now"; "Now" lacks deadline; "Mail Server" footer only
+m083654 | 1 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "will no longer work from 07/15/2020"; only "server host" as sender
+m084318 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Account Suspention Notice!" reports a threatened consequence
+m079996 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Online Security Guarantee" bank notice + "access to our Internet Banking needs to be updated"
+m080652 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083762 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082994 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "IMPORTANT NOTICE" + "unusual account activity" warns without a stated consequence
+m091966 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m089748 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080451 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Update your account information"
+m082067 | 0 | ? | ? | 0 | 0 | 0 | 0 | 0 | Absa footer with "Logon" page text but no explicit warning or request
+m083130 | 0 | ? | 0 | 1 | 0 | 0 | 0 | 0 | fund to "distribute" to people + "Contact Mr. Thomas K."; cites "World Bank of Switzerland"
+m084474 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Approve Due payment" implies a deadline without stating one
+m080254 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083873 | ? | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Fidelity" + "Verify Your Fidelity Account Identity"; "re-activate online access" implies lockout
+m091821 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082479 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "will be closed on 26/09/2019" + "EMAIL SEVER WARNING" + "update now"
+m089086 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082701 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Action Required!" without a deadline or consequence
+m084244 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "Incoming messages were blocked" + "E-Mail Support"; "Verification Failure" implies but doesn't request login
+m089530 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084707 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "messages are queued" until "functions ... restored" + "<URL> Support" + "sign-in to verify your mailbox"
+m084117 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "required to continue using this email" + "<URL> Support Team" + "verify your account"
+m082677 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081467 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m085052 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m092567 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Win a top Sony DVD player" + "Txt ansr to 82277"

@@ -1,0 +1,25 @@
+m084081 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Expires Tomorrow", "Web App Support" and "Keep Current Password" indicate pressure, authority and credential verification.\
+m084309 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082519 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Absa NotifyME Technical Issue" presents an official bank alert.\
+m006059 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081383 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | "No longer be able", "Email Storage Alert", "upgrade your account now" and "15GB free" establish these signals.\
+m080217 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082001 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Avoid mail malfunction" threatens disruption, while "Password confirmation is required" requests credentials.\
+m082996 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "We have stopped processing incoming emails" claims provider authority and threatens disruption, while "Update" requests account details.\
+m086880 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084326 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082022 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "MailBox De-activation", "E-mail Server Admin" and "verify your account" indicate pressure, authority and information collection.\
+m000366 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079669 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Your USAA Account Profile Preference Update" impersonates an official account notification.\
+m082661 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083219 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Support Department" and "generated automatically by the server" lend authority to the link request.\
+m086031 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m028189 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080470 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Not be able to receive more e-mail", "Mail Administrator" and "complete the required details" establish these signals.\
+m081005 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Account shall be locked out", "Account Service" and "verify your account now" establish these signals.\
+m081406 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Final Warning: Account De-activation" threatens imminent account loss.\
+m081409 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Incoming E-Payment Is Pending" uses an anticipated payment as bait.\
+m084211 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "G-SQUAD" and "your plan with us has been renewed" present an official service renewal notification.\
+m080898 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088781 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m008304 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

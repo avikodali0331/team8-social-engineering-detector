@@ -1,0 +1,100 @@
+m089956 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082400 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Confirm Your Account" requests account verification.\
+m088717 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Starting NOW" promotes immediate entry into a £100 voucher draw.\
+m080811 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "USAA Security Preferences Message" presents a branded security notification.\
+m092505 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080444 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Chase OnlineSM Account Verification" invokes banking authority and account verification.\
+m088943 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | The order reference and "customer services" present an official billing notice directing a call.\
+m081417 | 0 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | "Receive Payment" requires "account confirmation" under Navy Federal Credit Union's name.\
+m084552 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Billing Team" requires account verification to continue using the Apple ID.\
+m084930 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084844 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081488 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082546 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Parabéns" presents the promotional coupon as a congratulatory reward.\
+m079205 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088592 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Hurry up" pressures the recipient to reply WILD.\
+m081229 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "LAST WARNING" threatens email address blocking.\
+m081938 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | PayPal's purported security warning directs the recipient to confirm their account through a link.\
+m089299 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | Texting enters the recipient into a £250 gift voucher draw.\
+m089041 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083857 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | Continued email access is conditional upon confirming ownership through a link.\
+m092570 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m086230 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082880 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083608 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | The "security team" threatens account locking unless the recipient upgrades their account now.\
+m079178 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079905 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080141 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Sign in with your email" requests credentials to access the document.\
+m091053 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081217 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083171 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | The purported card provider claims card blocking and requires a security login.\
+m089318 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT" and "ASAP" pressure the recipient to call for a £2,000 prize.\
+m086477 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083891 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | The unpaid fine and vehicle blocking invoke official enforcement and threatened consequences.\
+m089591 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m077558 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m087175 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083150 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Email Admin" claims impending account termination and requests immediate email preview.\
+m089406 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090573 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT" and "CALL NOW" pressure collection of an implausible £900 prize.\
+m085136 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089355 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Txt PARK to 69696 now" urges immediate subscription.\
+m086297 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090452 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Just call ... now" promotes immediate action for a possible shopping spree prize.\
+m090540 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080556 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Upgrade Now" threatens impaired email reception without a mailbox upgrade.\
+m091687 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083401 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | The purported workplace Outlook migration requires employees to verify and log in now.\
+m079222 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091261 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Latest Motorola, Nokia etc. all FREE" encourages a callback.\
+m084274 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Account Department" threatens permanent closure unless the recipient logs in now.\
+m083579 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | The purported mailbox provider claims blacklisting for failed verification and threatens account closure.\
+m083845 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | Obfuscated "Customer Support" threatens account termination within the next few days without a response.\
+m086094 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081948 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | PayPal claims temporary account restrictions until the recipient resolves an issue.\
+m083913 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081566 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Email Security Alert" claims Outlook password expiration and threatens account lockout.\
+m080639 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | The purported payment transaction notice urges immediate resolution of potentially unauthorized activity.\
+m078358 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090585 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081968 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081010 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Logging and Verify your Account" directs the recipient to provide account credentials.\
+m090155 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Call ... now" urges immediate action on the phone offer.\
+m091287 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Claim your reward of 3 hours talk time" encourages texting a subscription code.\
+m092205 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Expires 26/11/04" pressures redemption of 800 points by calling.\
+m084145 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081626 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "The Dropbox Team" directs the recipient to sign in to access a shared document.\
+m089392 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Repeated "Reply DATE now" urges immediate enrollment.\
+m077859 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083029 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | Requests email address, password and registered phone number confirmation.\
+m083866 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090930 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090161 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092558 | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | "I need your address and dob asap" pressures disclosure of personal and age-revealing information.\
+m086424 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081039 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083119 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Navy Federal Credit Union's purported customer service threatens permanent deactivation without account activation within 24 hours.\
+m083447 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Sent by the system for notification only" invokes system authority to direct message handling.\
+m082496 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Administrator" invokes authority and threatens mailbox blocking without revalidation within 48 hours.\
+m088378 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089372 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT" and "Valid 12hrs only" pressure collection of a guaranteed £800 prize.\
+m089984 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092425 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081483 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092178 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Expires 06/11/04" pressures the recipient to call and redeem 800 points.\
+m083516 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m085591 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079809 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083786 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Wells Fargo" and "Payee'(s) Added" present a branded banking notification.\
+m080054 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Technical support team" threatens permanent account closure unless the recipient verifies their account.\
+m082003 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Purported Luno security mandates an immediate upgrade and submission of account details.\
+m086685 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089901 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT" and "Valid 12hrs only" pressure collection of a guaranteed £2000 prize.\
+m079546 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "IT-Service Help Desk" threatens password expiration in three days and requests email validation.\
+m080288 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | The purported account provider requires full information updates now to avoid temporary suspension.\
+m083302 | 0 | 1 | 1 | 0 | 0 | 0 | 1 | 0 | "Head of Customer Communications" requests account verification and recommends deleting the message afterward.\
+m078695 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079805 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084167 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m087835 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080778 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "RE-VALIDATE YOUR MAILBOX" requests mailbox account verification.

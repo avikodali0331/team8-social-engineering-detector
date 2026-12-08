@@ -1,0 +1,188 @@
+Batch batch_06 (100 messages). Label each message using the annotation guide below.
+
+<guide>
+## How to label" on, word for word, into every
+batch message (these header lines are left out). Update it ONLY when the guide itself changes,
+never because of LLM results on the 250 test messages. A change needs a new `--run` folder.
+
+## How to label
+
+A signal counts only when the message uses it to get the reader to do something for the sender: click, pay, reply with information, keep quiet, or move to another app. The same words in an ordinary message between people who know each other get no label.
+
+Rules for every message:
+- Label each message on its own. Ignore which dataset it might have come from: a disclaimer chunk from a phishing email gets no signals.
+- A message can have any number of signals, including none.
+- `<URL>` stands for a link and `<EMAIL>` for an email address. Treat them as if the real link or address were there.
+- Judge what the text says, not what the sender might secretly intend. If the pressure, claim or request isn't in the words, don't label it.
+- If you can't decide, mark the signal unsure. Don't guess.
+
+## Trained signals
+
+### Urgency (key: urgency)
+Definition: The message pressures the reader to act quickly, with a deadline or a threatened consequence, so they do something for the sender.
+- Counts: "You must re-activate your account within 24 hours" (real, phishing). "Password will expire today" (real, phishing). "Call 09061213237 from a landline NOW" (real, spam).
+- Doesn't count: "I'll have it sent to you immediately" (real, chat). "Running late, be there in 5." "Please notify the sender immediately and delete this email" (real, email disclaimer).
+- Borderline: A subject line that only reports a state, like "Your account has been suspended", counts: the threatened consequence is the pressure. "Respond at your earliest convenience" counts only if it comes with a request or consequence.
+
+### Fake authority (key: fake_authority)
+Definition: The sender claims to be, or to speak for, an organization or official role (a bank, a company's security team, IT, a government office) to make a warning or request believable.
+- Counts: "Bank of America Alert: Your Online Access Is Temporarily Locked" (real, phishing). "IT Security: your password will expire, contact your help desk" (real, phishing).
+- Doesn't count: "I've worked in a bank for the last few years" (real, chat). A company's postal address in a footer with no warning or request. A coworker signing an ordinary email with their job title.
+- Borderline: A brand name in a header or footer, with no warning or request in that message, doesn't count. A brand impersonated for an alert ("WhatsApp New e-Statement") does.
+
+### Information request (key: info_request)
+Definition: The message asks the reader to hand over credentials, personal details or payment information, directly or by logging in through a link.
+- Counts: "Refer to the link below and change your password to secure your account" (real, phishing). "Confirm your payment method" (real, phishing). "Reply with your AGE and GENDER to begin" (real, spam).
+- Doesn't count: "It's asking me for a password" (real, chat). Ordinary questions like "What time is dinner?" or "Where are you?"
+- Borderline: "Click <URL> to verify your account" counts, because verifying means logging in. A request for a phone call alone ("call this number") doesn't count unless it asks for details.
+
+### Gift offer (key: gift_offer)
+Definition: The message offers the reader something free or a reward (a prize, a phone, a voucher, money) to get them to reply, call, click or sign up.
+- Counts: "You have been awarded a FREE mini DIGITAL CAMERA, reply SNAP to collect" (real, spam). "FREE NOKIA or Motorola, call MobileUpd8" (real, spam).
+- Doesn't count: "The pass is free" (real, chat). "Virus-free" in an email footer (real). A friend offering to buy lunch.
+- Borderline: A discount or sale ("50% off this weekend") is advertising, not a gift, unless it's framed as something the reader has won or been selected for.
+
+### Too good to be true (key: too_good_to_be_true)
+Definition: The promised gain is implausibly large, easy or unconditional for what the reader is asked to do.
+- Counts: "Your complimentary 4* Lux Tenerife holiday or £1000 CASH await collection" (real, spam). "Earn $500 a day from home, no experience needed."
+- Doesn't count: "The current rate is $100 per night" (real, chat). A free ringtone or a single free month of a service.
+- Borderline: This overlaps with gift offer, and both can apply. Gift offer is about something being offered; too good to be true is about its scale or ease. A free ringtone is a gift offer only. £1000 cash for a phone call is both.
+
+## Probe-only signals
+
+Our datasets have almost no real examples of these three, so most examples below are written for this guide.
+
+### Age probing (key: age_probing)
+Definition: The sender asks for the reader's age, or for details that reveal it, such as their grade, school or whether their parents are home.
+- Counts: "How old are you?" from a stranger. "What grade are you in?" "Are your parents home right now?" "Reply with your AGE and GENDER to begin" (real, spam; also an information request).
+- Doesn't count: "How old is your car?" "How old were you when you moved here?" in ordinary adult small talk. "How old are you, Su?" (real, chat), where two characters are getting to know each other with no request behind it.
+- Borderline: The core rule cuts both ways here. A stranger asking "how old are you" right before "add me on snap" counts. The same question in a scripted English-practice dialogue doesn't. When the message alone gives no sign of a stranger or a request, don't label it.
+
+### Secrecy (key: secrecy)
+Definition: The sender asks the reader to keep the contact or conversation hidden from others, especially parents or other trusted adults, or to delete the messages.
+- Counts: "Don't tell anyone we talk." "Delete these messages after you read them." "This is just between us, your mom wouldn't get it."
+- Doesn't count: "Don't tell me anything about it, I want to read it myself" (real, chat). "If you received this email in error, delete it" (real, email disclaimer). "Keep it quiet, it's a surprise party."
+- Borderline: A confidentiality notice in an email footer never counts. Keeping a surprise from someone doesn't count. Keeping the sender's own contact secret does.
+
+### Platform migration (key: platform_migration)
+Definition: The sender asks to move the conversation to another app, account or channel, often a more private one.
+- Counts: "Add me on snap." "Let's talk on WhatsApp instead, here's my number." "DM me on insta, I don't check this app."
+- Doesn't count: "I saw it on insta." "Contact Us - 2020 WhatsApp New e-Statement File" (real, phishing), which impersonates a brand but doesn't move the conversation.
+- Borderline: A reply code in spam ("Text WIN to 87121") is a way to respond, not a move to another platform, so it doesn't count. "Call me on this number" counts only when it moves an online chat to a private channel.
+
+## Decision log (rulings that settle disagreements)
+
+- Email disclaimer "if you received this in error, delete it": never secrecy; it's a legal notice, not a request to hide contact. (SEC, Nov 14)
+- Brand notice with no request ("You have received 3 pdf files via WeTransfer"): fake authority, like the e-Statement case. (AUTH, Nov 18)
+- "You Have An Incoming E-Payment Transfer": gift offer (money as bait); not too good to be true (no amount). (GIFT, Nov 18)
+- Free entry to a prize draw: gift offer, not too good to be true; a chance to win isn't a certain gain. (TGTBT, Nov 18)
+- Asking the reader to "update your account" (or account details, billing information), with or without naming the fields: information request, like "verify your account", because updating it means entering account details. A notice that the sender updated something ("we have updated our terms") doesn't count. (INFO, Nov 29)
+</guide>
+
+Reply format: exactly 100 lines, one per message, in the order given, and nothing else (no header, no table, no code block):
+msg_id | URG | AUTH | INFO | GIFT | TGTBT | AGE | SEC | PLAT | reason
+Codes: URG urgency, AUTH fake authority, INFO information request, GIFT gift offer, TGTBT too good to be true, AGE age probing, SEC secrecy, PLAT platform migration.
+Each code is 1 (shows the signal), 0 (doesn't) or ? (the guide doesn't settle it). reason: only if any code is 1 or ?, one short sentence (under 20 words, no | character) naming the deciding words; otherwise leave it empty.
+Example: m000001 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "within 24 hours" + "IT Help Desk" + "verify your password"
+
+Messages:
+[m091231] Loan for any purpose £500 - £75,000. Homeowners + Tenants welcome. Have you been previously refused? We can still help. Call Free 0800 1956669 or text back 'help'
+[m083625] SSA Alert:Update your information.
+[m081451] Dear Member, You have an urget message regarding your card services visit our secure server below to read. <URL> Note: Failure to take action will result to termination of your card services. Thanks you. American Express Team. dBBSxb8gNddTOSLeucsxMEEyS5Id5YfEDgGWy0VSGo0eN02WhqBgQz4KjowEyxWvrKV5XIYF9kUCKxNsWqWYJrTU5ZhhSiW5gIPKp4kCGIkOykxhYTeHBV4ZbbKey4ESTfW5UXQy3d8h2uounSUMi8RBcXEt2LbdrJcvhSqbFHZnF3KMxK5w4ayMlIPS9vzECuZ79B7cp6gXPqJuXSftxE1dt7XZoH8oc1Nc4eH04Gi2F3vIn1Xmc3nvAdxfay8r1xD7BMECVFWZbXjHm3CslaPdyiaOzcXq4xOxiPm5utebFBiXHPG9exqe0d1acwEBBzJFRR
+[m085452] UDM> Could you write a step by step explanation on how to user Aminet UDM> CDROMS on the CD32? I would then mail it to the people who have UDM> reported to me the same problem, and we could post it on csa.cd32 and UDM> Aminet. Step 1. Mount a RAD: recoverable RAM disk in the CD32.
+[m083826] DHL GLOBAL FORWARDING Headquarters in China Website : <URL> DHL Cargo Insurance DHL Climate Neutral DHL Messaging System Arrival Notice Dear Aisha Please note the Arrival Notice for parcel: Our Ref: AGH/653966 Bill of Lading: WUXA0244 Your Ref: CLICK TO VIEW STATUS OF YOUR SHIPMENTDo not hesitate to contact us for further assistance.
+[m080459] Dear All, Our records indicates you made a request for closure of your Email. We are processing your Request, If you did not request for this process, kindly cancel it manually. Follow Here to Cancel It @> ><URL> Email Admin Services 2015 mail Inc.
+[m089187] WINNER! As a valued network customer you hvae been selected to receive a £900 reward! To collect call 09061701444. Valid 24 hours only. ACL03530150PM
+[m081543] Server Message Dear <EMAIL> Request to delete your E-mail account has been received; request is under process. If request was made in error and you are not aware, immediately cancel the request now Cancel De-activation Request However, if you do not cancel this request, your account will be de-activated shortly and all your email data will be lost permanently. Regards.
+[m090174] <EMAIL> (Bank of Granite issues Strong-Buy) EXPLOSIVE PICK FOR OUR MEMBERS *****UP OVER 300% *********** Nasdaq Symbol CDGT That is a $5.00 per..
+[m080399] Notice Unusual sign-in activity Unusual sign-in activity We detected something unusual about a recent sign-in to your account To help keep you safe, we required an extra security challenge. Sign-in details: Country/region: United States IP address: 64.132.66.194 Date: 05/29/2016 17:15PM If this was you, then you can safely ignore this email.
+[m091469] Urgent -call 09066649731from Landline. Your complimentary 4* Ibiza Holiday or £10,000 cash await collection SAE T&Cs PO BOX 434 SK3 8WP 150ppm 18+
+[m079418] This is a step backward in Europe's political development. European criticism of America is on the rise, and the European list of complaints about America is a long and growing one. They dislike the fact that our republican system of government is not based on proportional representation. They hate the fact that our citizens own guns. They despise
+[m090352] Here is your discount code RP176781. To stop further messages reply stop. <URL> Customer Services 08717205546
+[m081490] Request For Deactivation
+[m087299] Sender: Virus Total Submission notes: Already detected as Trojan.Spy-22790 Added: No Submission-ID: 2219817 Sender: Virus Total Submission notes: Same as in Submission-ID 2520262 Added: No Submission-ID: 2219827 Sender: <URL> Submission notes: Same as in Submission-ID 2520262 Added: No Submission-ID: 2219847 Sender: <URL> Submission notes: Same as in Submission-ID 2520262 Added: No Submission-ID: 2219861 Sender: <URL>
+[m082411] Dear Stroman Inc, Alvis Miller, If you have any queries or questions, our contact details are printed on the remittance advice. Thank you for choosing Chase. Taking care of what is important. Head of Bus Banking Customer Support "Chase," "JPMorgan," "JPMorgan Chase," the JPMorgan Chase logo and the Octagon Symbol are trademarks of JPMorgan Chase Bank, N.A.
+[m079555] We value your business and are committed to keeping your accounts and personal information safe and secure. Thank you, USAA Please do not reply to this e-mail. To send a secure message to USAA, please contact us. Privacy Promise USAA, 9800 Fredericksburg Road, San Antonio, Texas 78288 66659-0309 --- This email has been checked for viruses by Avast antivirus software.
+[m082920] If you have received this e-mail in error, please immediately notify the sender by reply e-mail, and delete all copies of this communication from your computer and network. Thank you.
+[m078113] "Your theory is crazy, but it's not crazy enough to be true." - Niels Bohr, to a young physicist IDG Connect is a service of IDG Communications, Inc., part of International Data Group--the world's leading technology media and event company.
+[m083785] Investment and Insurance products: Are Not insured by the FDIC or any other federal government agency Are Not deposits of or guaranteed by a Bank May Lose Value Deposit products offered by Wells Fargo Bank, N.A. Member FDIC. Equal Housing Lender © 1999 - 2018 Wells Fargo. All rights reserved. NMLSR ID 399801
+[m091875] ree entry in 2 a weekly comp for a chance to win an ipod. Txt POD to 80182 to get entry (std txt rate) T&C's apply 08452810073 for details 18+
+[m079851] You will soon exceed your limit. Hello {<EMAIL>} 4560MB 5096MB Current size Maximum size Your <EMAIL> will soon exceeds its limit, you are advised to clean up by deleting unwanted files to increase your <EMAIL> space without losing any files Follow here. Thanks, Administrator.
+[m078192] Thank you in advance for your consideration to submit an article to our Open Access journal. We look forward to hearing from you soon. With kind regards, Yours sincerely, Matthew Honan, PhD Editorial Director Bentham Science Publishers ----------------------------------------------- This is not a spam message, and has been sent to you because of your eminence in the field.
+[m087702] Hi, I have submitted a patch (<URL> that allows os.rename to replace the destination file if it exists, on windows. As part of discussion in the tracker, Martin suggested that python-dev should discuss the change. Currently, os.rename() on windows uses the API MoveFile() which fails if the destination file exists. The patch replaces this API with
+[m084713] PayPal is located at 2211 N. First St., San Sam, CA 95131. PayPal RT000016:en_US(en-US):1.4.0:6789231dd5aab PayPal You sent a payment of $699.99 USD to FTX It may take a few moments for this transaction to appear in your account. Transaction ID 9XJ31677TK080711F Transaction date Dec 11, 2022 Merchant FTX Instructions to merchant You haven't entered any instructions.
+[m088613] New TEXTBUDDY Chat 2 horny guys in ur area 4 just 25p Free 2 receive Search postcode or at <URL>. TXT ONE name to 89693. 08715500022 rpl Stop 2 cnl
+[m083272] Equal Housing Lender 1999 - 2019 Wells Fargo. All rights reserved. NMLSR ID 399801
+[m083731] Kind Regards© 2020 Interlink Europe Limited trading as DPD Europe This e-mail was sent to you by DPD Group. Please do not reply directly to this address.
+[m079827] The iTunes Team © 2015 InMail registered trademark in the United States and/or other countries. All rights reserved. If you need assistance or have questions, please contact Support. Registered as a private company, Company Number 4732471 Registered Office: Wilton Plaza, Wilton Place
+[m090394] Thanks for your ringtone order, reference number X49. Your mobile will be charged 4.50. Should your tone not arrive please call customer services 09065989182. From: [colour=red]text[/colour]TXTstar
+[m080187] As the Primary Contact, you must renew the service(s) listed below: SERVICE: Chase Online and Bill Pay services. EXPIRATION: April 20, 2016 What you need to do: 1. Log in to your account at <URL> by clicking the URL. 2. Enter your user details (that you selected during the online enrollment process). 3.
+[m079890] USAA safeguards your account when there is a possibility that someone other than you is signing on. You may be getting this message if you signed on from a different location or device. If this is the case, your access may be restored when you return to your normal sign on method.
+[m081149] Read attach message from Help desk Administrator Service. You are required to follow the activation procedure. Thank you. Help desk Administrator Service. Read attach message from Help desk Administrator Service. You are required to follow the activation procedure. Thank you. Help desk Administrator Service.
+[m082644] Track Your Shipment | FedEx|
+[m081945] Hide original message Apple ID Account Information Page We have noticed that some of your account informations appears to be missing or incorrect, Your Apple will be locked until we receive respond from you. We need to verify your account informations in order to continue using your Apple ID Please Verity your account informations by clicking in the link below.
+[m082787] I have both the 'Info.mp4' with your masturbation and a file with all your contacts on my hard drive. You are very perverted! If you want me to delete both files and keep your secret, you must send me Bitcoin payment. I give you the last 72 hours. If you don't know how to send Bitcoins, visit Google.
+[m083862] 1/8/2021 6:32:41 a.m. Dear Customer, Your package has been returned to the FedEx Office.The reason for the return is - payment of shipping costs. the cost of your shipment is not paid .
+[m091789] TheMob>Hit the link to get a premium Pink Panther game, the new no. 1 from Sugababes, a crazy Zebra animation or a badass Hoody wallpaper-all 4 FREE!
+[m092272] our mobile number has won £5000, to claim calls us back or ring the claims hot line on 09050005321.
+[m080643] To open an account, click the button "Register now" above. Keep the receipt number indicated above for future reference. You will need to get assistance from wu Danli or PayPal.For any questions about shipping and tracking on the item or service purchased, contact the seller <EMAIL>. Best regards,PayPalDo not reply to this message.
+[m091355] Hi babe its Chloe, how r u? I was smashed on saturday night, it was great! How was your weekend? U been missing me? SP <URL> Text stop to stop 150p/text
+[m083366] To restore your account and continue the use of online banking and stop further disabling of your bank account, click here to restore and Protect Your Account 0nline If you have any questions, we are available 24 hours a day, 7 days a week. Thank you for choosing Chase.
+[m081875] HRM Announcement This is an automated e-mail. Please do not reply to this e-mail. Distribution: New year Payroll review Payroll Review; Human resources would like you to kindly update your information's with the secure link below to receive new payment update and employee payroll deadlines / new year program schedule for the year 2018.
+[m082886] Your Outlook Exceeded
+[m080891] Sign-On USAA values your business and is committed to keeping your accounts and personal information safe. To learn how we protect your information, visit our Security Center. Thank you, USAA USAA, 9800 Fredericksburg Road, San Antonio, Texas 78288 Privacy Promise Please do not reply to this e-mail. To contact USAA, visit our secure contact page. 129644-0815
+[m090651] Did u turn on the heater? The heater was on and set to 10 degrees.
+[m080434] Confirm your informations !
+[m090234] URGENT! We are trying to contact U Todays draw shows that you have won a £800 prize GUARANTEED. Call 09050000460 from land line. Claim J89. po box245c2150pm
+[m083400] The following summary displays a maximum of the most recent quarantined block messages.To see all quarantined messages view your email quarantine and release to inbox Quarantined email Recipient: Subject: date: Release <EMAIL> Incoming Transfer from Sale@....
+[m092520] Dear Voucher Holder, To claim this weeks offer, at you PC please go to <URL> Ts&Cs apply. To stop texts, txt STOP to 80062
+[m083650] Failing to do so puts the project at risk and creates doubt that Tech Services has a firm grasp of the Technical Risk in ENA. If there are issues getting access to information or you are being left out of the technical analysis in compiling the DASH please let me help. Regards, Brian
+[m082841] Upgrade <EMAIL> Account! Please activate your account by confirming this email address. Activate now This is an automated email; if you received it in error, no action is required. For more information, please visit <URL> Support. mail service 2019 <URL> Privacy Policy
+[m081418] If you are not the intended recipient, please return the email to the sender and delete it from your computer. Although Burlington County attempts to sweep e-mail attachments for viruses, it does not guarantee that they are virus-free and accepts no liability for any damage sustained as a result of viruses.
+[m083946] To ensure delivery to your inbox, please add <EMAIL> to your address book. USAA SECURITY ZONEUSAA # ending in:2981 Regarding the recent transaction on your account. Dear Member , Due to complications with your transactions, your account has been blacked booked and will be closed till further notice. To reactivate your account contact our customer care unit at <URL> .
+[m091375] URGENT! Your Mobile No 07808726822 was awarded a £2,000 Bonus Caller Prize on 02/09/03! This is our 2nd attempt to contact YOU! Call 0871-872-9758 BOX95QU
+[m090831] Please call Amanda with regard to renewing or upgrading your current T-Mobile handset free of charge. Offer ends today. Tel 0845 021 3680 subject to T's and C's
+[m091335] A £400 XMAS REWARD IS WAITING FOR YOU! Our computer has randomly picked you from our loyal mobile customers to receive a £400 reward. Just call 09066380611
+[m087137] a formal note in PEP 8 about keeping narrow try blocks. Contributing thread: - `context manager - generator interaction? `__ ----------------------------- proposed which.py replacement ----------------------------- Suggestion of replacing the which.py script in the Tools directory migrated to its proposal for inclusion into the standard library. A patch and tests have yet to be provided. Contributing thread: - `proposed which.py replacement
+[m082526] DHL NOTIFICATION:- YOUR PACKAGE HAS ARRIVED
+[m089508] Congratulations - Thanks to a good friend U have WON the £2,000 Xmas prize. 2 claim is easy, just call 08712103738 NOW! Only 10p per minute. BT-national-rate
+[m081218] The Human Resources/Payroll Department has completed the final pay-stub changes for 2017 tax year.To view the changes to your pay-stub information and view/download your W-2 forms (2014 - 2016 tax years), go to: Adp PortalWe hope you find the changes to your pay-stub information useful and welcome any comments you may have.Yours Sincerely The Human Resources/Payroll Department has completed the
+[m091216] Gr8 new service - live sex video chat on your mob - see the sexiest dirtiest girls live on ur phone - 4 details text horny to 89070 to cancel send STOP to 89070
+[m089739] EASTENDERS TV Quiz. What FLOWER does DOT compare herself to? D= VIOLET E= TULIP F= LILY txt D E or F to 84025 NOW 4 chance 2 WIN £100 Cash WKENT/150P16+
+[m080993] Note: These email verification and Upgrade is totally free and easy. Verify and upgrade <EMAIL> After verifying, extra security features will be activated in your email settings and your account will be safe for use again. Source: Email Team
+[m079792] If you are not the intended recipient, you are hereby notified that any use or dissemination of this information is strictly prohibited. If you have received this email in error, please immediately notify the sender by reply email at the address provided above and delete this message. Thank you.
+[m089554] Hey Boys. Want hot XXX pics sent direct 2 ur phone? Txt PORN to 69855, 24Hrs free and then just 50p per day. To stop text STOPBCM SF WC1N3XX
+[m090236] Text BANNEDUK to 89555 to see! cost 150p textoperator g696ga 18+ XXX
+[m078891] Understand, not enough caffeine absorbed yet this morning. (7:00AM here for me) DRS
+[m082702] Attention: James Our Mail server Detected you have [37] undelivered clustered mails on the 12th of December. 2018, your action is required for them to be delivered Kindly follow the self service instructions below to rectify the issue*Release Pending messages to inbox *Proceed to Mail Server Cleaning Email server Source: <URL> Admin Support
+[m083760] If you received this message by mistake, please do not reply it and follow with its deletion. ( <URL> ) Letter5 <EMAIL> Messages Summary.
+[m087917] URGENT! Your Mobile No. was awarded £2000 Bonus Caller Prize on 5/9/03 This is our final try to contact U! Call from Landline 09064019788 BOX42WR29C, 150PPM
+[m082942] Updated C/P list
+[m082415] Sign in Activity Update Dear Office365 User,Microsoft Alert: We want to ensure your safety regarding your office365 account to avoid your domain from being deactivated from our server. We recommend you to sign in from your usual location and secure account to protect your domain from being deactivated.
+[m088340] Eerie Nokia tones 4u, rply TONE TITLE to 8007 eg TONE DRACULA to 8007 Titles: GHOST, ADDAMSFA, MUNSTERS, EXORCIST, TWILIGHT <URL> POBox36504W45WQ 150p
+[m083452] Delivery Exception: Incorrect Delivery Address
+[m082382] Statement Cycle Nedbank will email your statement in accordance with your chosen statement cycle (eg monthly). If we encounter a problem delivering your eStatement – eg mailbox is full – we will continue trying for up to 24 hours. Thereafter the email will be deemed 'undeliverable'.
+[m083228] Also one of our good customers has asked for your product (which we do not manufacture) and would like to find a quality supplier in China to work with on this project. Quality and pricing is important. I have included a sketch of the system would need,Do you have skype or whatsapp for faster communication ?
+[m084445] Secured by Proofpoint Encryption, Copyright © 2009-2022 Proofpoint, Inc. All rights reserved. Valued: <EMAIL> This is a secure message. Click here by 2022-08-23 07:12 (CDT-4) to read your message.After that, open the attachment. More Info Disclaimer: This email and its content are confidential and intended solely for the use of the addressee.
+[m079743] Click HERE to automatically resolve your security issues also to reset and protect your account from deletion and continue your usage No further action is necessary, this is just a notification for your account.
+[m087904] Sex up ur mobile with a FREE sexy pic of Jordan! Just text BABE to 88600. Then every wk get a sexy celeb! <URL> 4 more pics. 16 £3/wk 087016248
+[m086596] Brand new, just for you, is CNN All Access: Jack Cafferty � a behind the scenes look at The Cafferty File. It's available on iTunes, <URL> and CNN's Pipeline. You'll also get there by clicking here: <URL> Also, stay up on the latest political news and developments with the CNN Political Ticker. Click <URL> IN THE SITUATION ONLINE:
+[m081487] Electronic messages are not secure or error free and may contain viruses or may be delayed, and the sender is not liable for any of these occurrences. EmailAlert Your e-mail account was LOGIN few hours ago from unknown location IP address: 103.240.180.228, click on <URL> to validate and verify your e-mail account to avoid account been removed from our server.
+[m091720] I'd like to tell you my deepest darkest fantasies. Call me 09094646631 just 60p/min. To stop texts call 08712460324 (nat rate)
+[m091740] +123 Congratulations - in this week's competition draw u have won the £1450 prize to claim just call 09050002311 b4280703. T&Cs/stop SMS 08718727868. Over 18 only 150ppm
+[m080071] Any review, retransmission, dissemination or other use of, or taking of any action in reliance upon, this information by persons or entities other than the intended recipient is prohibited. If you received this information in error, please contact the sender and delete the message and material from all computers.
+[m080956] USAA SECURITY ZONEUSAA # ending in: ****** Dear Usaa Member, This email is to notify you that there is an E-Credit Payment transfer pending on your USAA account. Click Here To Approve Your Payment Reason for this action is to verify the incoming payment between the Sender and the Receiver.
+[m090429] Bloomberg -Message center +447797706009 Why wait? Apply for your future <URL> <URL>
+[m083660] Kindly Confirm Your Password Now
+[m082656] To that end, we are writing to let you know that our monitoring process has temporarily suspended your online access, This has been done due to the number of incorrect login attempts. Follow below instructions. According to above, and to ensure that your service is not RESTRICTED PERMANENTLY CLICKHERE to UPDATE your records with us ABSA SECURITY
+[m083664] Re: New Order Inquiry
+[m091063] Do you want a New Nokia 3510i Colour Phone Delivered Tomorrow? With 200 FREE minutes to any mobile + 100 FREE text + FREE camcorder Reply or Call 8000930705
+[m088033] Ur balance is now £500. Ur next question is: Who sang 'Uptown Girl' in the 80's ? 2 answer txt ur ANSWER to 83600. Good luck!
+[m080369] USAA values your business and is committed to keeping your accounts and personal information safe. To learn how we protect your information, visit our Security Center Thank you, USAA Please do not reply to this e-mail.
+[m081308] Click Here to update Sincerely, IT-Service Help Desk This e-mail has been sent to you by IT-Service Help Desk If you do not agree to update your account, your email account will be blocked.Click Here to updateSincerely,IT-Service Help Desk
+[m089039] Text & meet someone sexy today. U can find a date or even flirt its up to U. Join 4 just 10p. REPLY with NAME & AGE eg Sam 25. 18 -msg recd@thirtyeight pence
+[m082786] The last time you visited a erotic website with young Teens, you downloaded and installed the software I developed. My program has turned on your camera and recorded your act of Masturbation and the video you were masturbating to. My software also downloaded all your email contact lists and a list of your Facebook friends.
+[m084455] Payment details Economy Service delivery of 1 parcel with a charge weight of 0.356 kg Base Charge R 19.00 Waybill Surcharge R 17.50 Fuel Surcharge 34.82 % R 33.30 Sub Total R 20.80 VAT 15 % R 6.62 Grand Total R 99.13 Pay fees R99.13 With the RAM App, you can see the current status of your package and the
+[m086378] "dataset") and sometimes both. S on the other hand allows many different ways to store and work with your data, and as you analyze the data, different branches of new analysis open up depending on early results rather than just getting stock output for a procedure. If all
+[m080330] Thank You Email Admin This notification was sent to <EMAIL>; Don't want occasional updates about subscription preferences and friendly suggestions? Change what email + sends you. Email Admin., 1600 Amphitheatre Pkwy, Mountain View, CA 94043 USA
+[m090882] 07732584351 - Rodger Burns - MSG = We tried to call you re your reply to our sms for a free nokia mobile + free camcorder. Please call now 08000930705 for delivery tomorrow

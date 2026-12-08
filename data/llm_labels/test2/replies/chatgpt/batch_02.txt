@@ -1,0 +1,25 @@
+m078022 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084639 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "PayPal" claims authority and "10 days" imposes a dispute deadline.\
+m085203 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m086107 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084783 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m086747 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m078944 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083146 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083223 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Navy Federal Credit Union" invokes customer protection to justify the link.\
+m087117 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082959 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Completely on the house" samples encourage clicking to confirm the gift.\
+m084697 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" invokes authority while "Blocked" and "Temporary Suspension" create pressure.\
+m091237 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092603 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081913 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080033 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080737 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Your login access has been compromised" creates pressure through an account security threat.\
+m087154 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084761 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079933 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Confirm now" pressures immediate action, while "PayPal customer" and "reset your account access" support credential solicitation.\
+m084726 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Our post" implies postal authority, while "the package will be returned" threatens a consequence for nonpayment.\
+m083296 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m072834 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082769 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089942 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

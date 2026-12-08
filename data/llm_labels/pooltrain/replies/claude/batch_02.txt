@@ -1,0 +1,100 @@
+m083571 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | Nedbank footer with "Beware of the latest scams" warning but no clear request
+m081676 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Absa Cheque Account Statement" brand notice
+m084279 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "SHAREPOINT" share notice with "View Documents" link
+m081112 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "deleted from our mail server within the period of 2 Hours" + "Click ... to migrate"
+m089377 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "1 wk FREE PLUS a FREE TONE"
+m081470 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" + "Update Your Account"
+m081421 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "Dear USAA Customer" + "Incoming E-Payment Transfer pending"
+m079121 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m078770 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m089395 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "camera phones 4 FREE" + "Call MobileUpd8 ... NOW!"
+m082460 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "sent by Absa" used to back request to download the reader
+m081692 | 1 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "Urgent Account Verification" subject; verification request implied only
+m080021 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | security questions asking personal details like "First name of maternal grandmother"
+m084467 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082130 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Verify Your Email ... immediately" + "VERIFY NOW"
+m080754 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082497 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | LinkedIn brand notice "would like to do business with you"
+m084177 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "login via portal"
+m090072 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT" + "£2000 Bonus Caller Prize" + "Valid 12hrs only"
+m090542 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m090718 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "CHOSEN TO RECEIVE A £350 AWARD" for a phone call
+m086253 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m083023 | 1 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "Upgrade Now to continue Banking"; unclear if upgrade means entering details
+m080935 | 1 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "access to your Email address will be Denied" + "follow the process to cancel termination"
+m079810 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m078577 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084241 | 1 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "Incoming messages were blocked due to Email Account Verification Failure"
+m085704 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Your RefWorks Login Information" brand notice
+m089326 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082380 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m078878 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082097 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080068 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Help Desk" + "Password will expire in 2 days"
+m078031 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082366 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m079695 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m091531 | 0 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | "valued Vodafone customer" + "win a £150 prize" + "Just call"
+m079736 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "To restore your access to your USAA account" + "update your profile data"
+m081599 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Wells Fargo" + "Sign On and verify your informations"
+m080694 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Your invoice from Apple" brand notice
+m080479 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "YOUR EMAIL HAS BEEN BLACKLISTED" + "Sign In and Restore your email account"
+m083236 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080315 | 1 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "disabled ... within 48 hours" + "re validate account"; administrator cited, not claimed
+m084896 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080820 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084273 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Your Huntington bank account has been temporarily disabled"
+m080868 | ? | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "verify your account" + "to gain access"; consequence only implied
+m090382 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Free Top ringtone" + "1st week free"
+m082303 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "limiting your access" + "sign in with below button to resolve"
+m086831 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m083730 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "if action is not taken by 15.09.2020, it will be returned"
+m088043 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Win a top Sony DVD player" quiz entry
+m092084 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m079712 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "final reminder ... by Dec 21" + "To update your account now, Log on"
+m081643 | ? | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Apple Support" + "cannot be used until you verify it"
+m088303 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "specially selected 2 receive £1000 cash or a 4* holiday"
+m083702 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "SYSTEM NOTIFICATION" + "will automatically delete the emails 24 hours"
+m084012 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081808 | 0 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | "$500 Bonus Shopping Gift Card" + "JPMorgan Chase & Co."
+m082588 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m083088 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m085092 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084470 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "if not verified now, we shall suspend your account"
+m080119 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Internal Revenue Service" + "Update your account information"
+m089691 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m091420 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m091407 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Update to the latest Camera/Video phones for FREE"
+m079739 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m079658 | 1 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "Urgent - Account Security Update"; unclear if reader must update
+m086472 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084221 | 0 | 0 | 1 | 1 | ? | 0 | 0 | 0 | "ACH deposit for $901.45" + "confirm deposit and update your account"
+m082691 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m085717 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080321 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "update your USAA profile immediately" + "will lead to suspension"
+m084629 | 1 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "Password ... expires today" + "Keep My Same Password" button
+m083001 | ? | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "EmiratesNBD" + "will be processed shortly" + cancel via button
+m079356 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084827 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m086190 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084615 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Email Deactivation in progress" + "processed shortly"
+m081595 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "DHL" + "CERTIFICATE OF ORIGIN Click Here"
+m092620 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "you r a lucky winner" + "over £1million to give away"
+m080925 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Incoming Payment Transfer" money as bait, no amount
+m081785 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "PayPal" + "temporarily locked it" + "pass a security check"
+m081343 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "sign in ... to review and verify" + "limitations may be placed on your debit card"
+m083778 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Wells Fargo" + "fill out all the requested information" + "prevent your account from being blocked"
+m080502 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Webmail system administrator" + "not be able to send or receive" + "update your mailbox"
+m082756 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084143 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Log on to ... Portal to recover your delay messages"
+m082406 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Avoid Account Suspension"
+m090838 | 0 | 0 | 0 | ? | 0 | 0 | 0 | 0 | "free text for 3 months" within a tariff advert
+m089119 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080517 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" + "restricting your USAA Checking account(s) until we can verify"
+m090692 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE RINGTONE text FIRST to 87131"
+m092401 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "To review and KEEP the fantastic Nokia N-Gage game deck"
+m083817 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Standard Bank" notice "YOUR IT3(B) CERTIFICATE HAS BEEN UPDATED"
+m083686 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m089915 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Ur cash-balance is currently 500 pounds" + "send COLLECT"
+m083800 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m091051 | 0 | 0 | 0 | 1 | ? | 0 | 0 | 0 | "Ur balance is now £600" quiz bait

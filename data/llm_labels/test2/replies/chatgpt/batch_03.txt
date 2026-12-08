@@ -1,0 +1,25 @@
+m082421 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Account suspension deadline, claimed subscription provider authority, and request for an alternative payment instrument.\
+m079189 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m085891 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084944 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080388 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "De-activation" and "Last Warning!!!" threaten an imminent consequence.\
+m083937 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Validate Now," "ISP Gateway," and login with email password establish all three signals.\
+m080294 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m067796 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083108 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Disabled account, "Pay Pal Policy Security," and requests for billing and credit card information.\
+m088146 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082662 | 1 | ? | 0 | 0 | 0 | 0 | 0 | 0 | Pending emails and "Upgrade ... now" create pressure; email provider authority is implied but not explicit.\
+m079831 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | Limited account access creates pressure, while "restore your access" claims account administration authority.\
+m081964 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "Avoid loss of email data," "Email Administrator," and "25GB for free" establish the signals.\
+m084382 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m087144 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081708 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "GOOGLE Team 2017" lends organizational authority to the document viewing request.\
+m081477 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Claims Microsoft service authority and asks the reader to "update your account."\
+m082249 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m072486 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082633 | 0 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "Upgrade your account" alongside password requirements ambiguously suggests credential entry.\
+m082810 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081155 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080486 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | Limited account privileges create pressure; "our monitoring system" implies official account security authority.\
+m084369 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m055865 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

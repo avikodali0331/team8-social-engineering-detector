@@ -1,0 +1,100 @@
+m088346 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080856 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "security has been weaken" + "USAA" + "follow our procedure" names no details asked
+m080765 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "in order to continue using your Apple ID" + "Verify your account information"
+m081966 | 1 | 1 | ? | ? | 0 | 0 | 0 | 0 | "avoid an account from being shutdown" + "Mail Administrator" + "Upgrade is Free"
+m080032 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Update your email account"
+m082936 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081457 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Card is currently suspended" + "American Express Team"
+m080473 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "log in as soon as possible" + "iTunes Secure Payments"
+m084514 | 0 | ? | ? | 0 | 0 | 0 | 0 | 0 | "EXPRESS DELIVERY" + "we need your confirmation" without naming what
+m085508 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m090788 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "call now"
+m087785 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "This is our final attempt to contact u"
+m083950 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "To reactivate your account" + "USAA" + contact customer care via link
+m084070 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Your Password has expired"
+m092538 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Today's Offer" + "now" + "Claim ur £150 worth of discount vouchers"
+m088225 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT" + "awarded a £2,000 Bonus Caller Prize"
+m090135 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081378 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m088539 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m088961 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m086623 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084351 | 1 | ? | ? | 1 | 0 | 0 | 0 | 0 | "check your scores TODAY" + "directing all users" + "available to you today for free"
+m083385 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | LinkedIn notice "You have 1 new message"
+m087618 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m086426 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m083064 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m083921 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m078724 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080013 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "USAA Account Protection Team" with no clear warning or request
+m079863 | ? | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "The sooner your provide the information we need" + "PayPal Resolutions Center"
+m082797 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "blocked within 24hours" + "System administrator" + "Click Here to update"
+m081165 | 0 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "Help desk Administrator Service" + "follow the activation procedure"
+m088390 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "selected to received a £350 award" + "call to claim"
+m091433 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m079948 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "The all mails drive security Team" + "click the link below"
+m081443 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "not to have your email account terminated" + "Email Administrator" + "upgrade your e-mail account"
+m080845 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Important Notice On Your USAA Savings Account"
+m089192 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "awarded 500 of CD vouchers or 125gift guaranteed"
+m082988 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "we have locked it" + "JPMorgan Chase" + "Confirm account"
+m085260 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080357 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Email account de-activation is being processed"
+m092480 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "5 Free Top Polyphonic Tones call"
+m091694 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "awarded £500 of CD gift vouchers or £125 gift guaranteed"
+m081363 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Mail Storage Closure Warning"
+m088086 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "1st Tone FREE" + "txt NOK"
+m088822 | 0 | 0 | 0 | ? | 0 | 0 | 0 | 0 | "Your B4U voucher" is for discount credit, unclear if gift
+m092646 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081369 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m078226 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m078949 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082922 | 1 | 1 | ? | ? | 0 | 0 | 0 | 0 | "permanent account shutdown" + "Mail Server Alert" + "upgrade your email storage for free"
+m087103 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m079702 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "expire within 24 Hours" + "BOA Member Services" + "update your billing information"
+m081285 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m086386 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m088356 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m087229 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m091880 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "a free eerie tone, txt CARD SPOOK"
+m085615 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m089171 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "a FREE eerie tone, txt CARD SPOOK"
+m082830 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Outlook Web App Please log in" + "credentials are submitted"
+m092246 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "call NOW" + "won the £750 Pound prize"
+m090755 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m083630 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Account Blocked"
+m081973 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Netflix" + "unable to verify your details"
+m084720 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "to avoid any delay on your service" + "Netflix support" + "verify your details"
+m080549 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "COMPLETELY LOSE YOUR EMAIL ADDRESS" + "Mail Team" + "Verify Your Account Now"
+m088054 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m088916 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m079893 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "USAA" + "Chief Security Officer" + "Security Preferences Update"
+m089205 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "won a nokia 6230 plus a free digital camera"
+m081673 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Your account has been Iimited"
+m090569 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "latest camera phones 4 FREE" + "Call MobilesDirect"
+m086532 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m083083 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Account suspension due to spam complaints"
+m080161 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082643 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "Email Quota exceeded" + "Admin" + "click below to upgrade your Inbox"
+m078294 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m079602 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082604 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m091268 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "ur chance to win a £250 wkly shopping spree"
+m082542 | 1 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "your account will be locked" + "We detected" with no org + "verify your identity"
+m079442 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081750 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Please enter your password"
+m080945 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "login access has been compromised" + "USAA" + "update everything"
+m079975 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Apple Store" + "verify that this e-mail address belongs to you"
+m091600 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080079 | 1 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "password will soon expire" + "To keep your password active" request cut off
+m086550 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m077962 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m086119 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m083525 | ? | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "American Express" + "Fraud Alert" with blocked purchase but no stated consequence
+m081354 | 0 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "PayPal" + "Confirm My Email" button only
+m090094 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m086176 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082697 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "expire In 2 days" + "enter your username and pass-word"
+m087685 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080334 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "YOUR MAILBOX WILL BE DE-ACTIVATION"
+m086996 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m089586 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Valid 12hrs only" + "£2000 prize GUARANTEED"

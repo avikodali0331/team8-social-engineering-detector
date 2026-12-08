@@ -1,0 +1,100 @@
+m083571 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081676 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Absa Cheque Account Statement" presents an official bank notice.\
+m084279 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "SHAREPOINT" presents an official document-sharing notification.\
+m081112 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Deleted from our mail server within 2 Hours" and "MAIL SERVER 2017" invoke administrative authority and urgency.\
+m089377 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "1 wk FREE PLUS a FREE TONE" encourages texting to subscribe.\
+m081470 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" requests a "full profile update."\
+m081421 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "USAA Customer" and "Incoming E-Payment Transfer pending" invoke bank authority and monetary bait.\
+m079121 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m078770 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089395 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Camera phones 4 FREE" and "Call MobileUpd8 ... NOW" offer gifts and demand immediate action.\
+m082460 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Sent by Absa" establishes bank authority to encourage downloading the reader.\
+m081692 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Urgent Account Verification" pressures the reader to verify their account.\
+m080021 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Answer Question #3" and the listed security questions solicit personal information.\
+m084467 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082130 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Email delivery system failure" and "Verify Your Email Spam Filter Account settings immediately" invoke service authority and urgency.\
+m080754 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082497 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Would like to do business with you on LinkedIn" presents a platform notification.\
+m084177 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Login via portal" requests account authentication.\
+m090072 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "£2000 Bonus Caller Prize" for calling and "Valid 12hrs only" promise substantial money under time pressure.\
+m090542 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090718 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "CHOSEN TO RECEIVE A £350 AWARD" promises substantial money for calling.\
+m086253 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083023 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Upgrade Now to continue Banking" pressures the reader to update their banking account.\
+m080935 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Cancel Termination" and "All files ... will be deleted" invoke email administration and threatened loss.\
+m079810 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m078577 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084241 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Blocked Incoming Messages" and "Email Account Verification Failure" present an administrative warning about restricted email access.\
+m085704 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Your RefWorks Login Information" presents an official service notification.\
+m089326 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082380 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m078878 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082097 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080068 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Help Desk" and "Password will expire in 2 days" establish authority and a deadline.\
+m078031 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082366 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079695 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091531 | 0 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | "Valued Vodafone customer" and "£150 prize ... Just call" invoke brand authority and easy monetary gain.\
+m079736 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Restore your access" to "USAA" and "update your profile data" pressure account authentication.\
+m081599 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Wells Fargo Customer Service" and "Sign On and verify your informations" invoke authority and solicit account details.\
+m080694 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Your invoice from Apple" presents an official brand notification.\
+m080479 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "YOUR EMAIL HAS BEEN BLACKLISTED" and "Sign In and Restore" invoke administrative authority and solicit authentication.\
+m083236 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080315 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Administrator" and "Account Would be disabled" unless revalidated "within 48 hours" establish all three signals.\
+m084896 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080820 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084273 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Huntington bank account has been temporarily disabled" invokes bank authority and restricted access.\
+m080868 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Unusual activity" and "verify your account ... to gain access" invoke financial authority and conditional access.\
+m090382 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Free Top ringtone" and "1st week free" encourage subscription.\
+m082303 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "We have taken action ... limiting your access" and "kindly sign in" invoke authority and solicit authentication.\
+m086831 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083730 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Returned to the sender" by "15.09.2020" invokes delivery-service authority and a deadline.\
+m088043 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Win a top Sony DVD player" encourages submitting a quiz answer.\
+m092084 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079712 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Final reminder," "Device Update Deadline," and "update your account now" invoke service authority and solicit account details.\
+m081643 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Apple Support" and "cannot be used until you verify it" invoke authority, restricted access, and verification.\
+m088303 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "£1000 cash or a 4\* holiday" promises substantial rewards for contacting an operator.\
+m083702 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "SYSTEM NOTIFICATION" and "automatically delete the emails 24 hours" establish administrative authority and a deadline.\
+m084012 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081808 | 0 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | "Customers Reward Unit," "JPMorgan Chase" and "$500 Bonus Shopping Gift Card" promise substantial rewards for compliance.\
+m082588 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083088 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m085092 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084470 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "If not verified now, we shall suspend your account" invokes service authority and demands verification.\
+m080119 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Internal Revenue Service" and "Update your account information" invoke government authority and solicit personal details.\
+m089691 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Update_Now" pressures immediate action on the promotional offer.\
+m091420 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091407 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Latest Camera/Video phones for FREE" and "extra free mins/texts" encourage replying.\
+m079739 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079658 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Urgent - Account Security Update" pressures the reader to update account details.\
+m086472 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084221 | 0 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | "We've processed an ACH deposit for $901.45" and "update your account" invoke financial authority and monetary bait.\
+m082691 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m085717 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080321 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "USAA profile immediately" and "Failure to update ... will lead to suspension" invoke bank authority and demand information.\
+m084629 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Password ... expires today" and "Keep My Same Password" present an administrative warning and solicit password confirmation.\
+m083001 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "EmiratesNBD" and "will be processed shortly" pressure cancellation of a potentially unauthorized account change.\
+m079356 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084827 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m086190 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084615 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Email Deactivation in progress" and "processed shortly" invoke administrative authority and imminent account loss.\
+m081595 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "CERTIFICATE OF ORIGIN Click Here" and "DHL" present an official delivery-company request.\
+m092620 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Lucky winner" and "claim your prize" offer a reward without specifying an individual prize amount.\
+m080925 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Incoming Payment Transfer On Hold" uses promised money and withheld access as pressure.\
+m081785 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "PayPal," "temporarily locked it" and "pass a security check" invoke authority, restricted access, and verification.\
+m081343 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Sign in to Mobile Banking" and "limitations may be placed on your debit card" invoke bank authority.\
+m083778 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Wells Fargo," "fill out all ... requested information" and "prevent your account from being blocked" establish three signals.\
+m080502 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Webmail system administrator" and "may not be able to send or receive" unless updating the mailbox.\
+m082756 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084143 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "SOME INCOMING MESSAGES WERE UNDELIVERED" and "Log on ... Portal to recover" invoke service authority and authentication.\
+m082406 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Avoid Account Suspension" pressures action through threatened account loss.\
+m090838 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Free text for 3 months" and "free delivery" encourage replying or calling.\
+m089119 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080517 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" and "restricting your USAA Checking account(s) until we can verify" establish three signals.\
+m090692 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE RINGTONE" encourages texting to obtain a free item.\
+m092401 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Review and KEEP the fantastic Nokia N-Gage game deck" offers a product for clicking and reviewing.\
+m083817 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Standard Bank" and "YOUR IT3(B) CERTIFICATE HAS BEEN UPDATED" present an official bank notification.\
+m083686 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089915 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Cash-balance ... 500 pounds" and "cash-in now send COLLECT" promise substantial money and immediate action.\
+m083800 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091051 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Ur balance is now £600" promises substantial monetary gain through answering simple quiz questions.

@@ -1,0 +1,100 @@
+m088346 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080856 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" warns of weakened account security and hackers to encourage action.\
+m080765 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Apple demands account information verification to continue using the Apple ID.\
+m081966 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "Mail Administrator" threatens account shutdown and offers a free storage upgrade.\
+m080032 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Update your email account" requests account information updates.\
+m082936 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081457 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "American Express Team" claims the card is suspended until the reader takes action.\
+m080473 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "iTunes Secure Payments" requests login "as soon as possible" to cancel an unauthorized payment.\
+m084514 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "EXPRESS DELIVERY" presents an official-looking delivery notice requesting confirmation.\
+m085508 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090788 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Call now" pressures immediate contact with a paid service.\
+m087785 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Final attempt to contact u" pressures the reader to text CHAT.\
+m083950 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | USAA claims account reactivation requires contacting its customer care unit.\
+m084070 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Your Password has expired" presents an adverse account consequence.\
+m092538 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Claim ur £150 worth of discount vouchers" and "Text YES ... now" offer rewards with immediate pressure.\
+m088225 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT" and "2nd attempt" pressure the reader to call for an implausible £2,000 prize.\
+m090135 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081378 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088539 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088961 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m086623 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084351 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | Possible data compromise pressures readers to check credit scores "TODAY" for free.\
+m083385 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "LinkedIn" and "You have 1 new message" imitate a branded notification.\
+m087618 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m086426 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083064 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083921 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m078724 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080013 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079863 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "PayPal Resolutions Center" pressures information submission sooner, but the requested information is unspecified.\
+m082797 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Help System administrator" demands mailbox updates to prevent blocking within 24 hours.\
+m081165 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Help desk Administrator Service" requires the reader to follow an activation procedure.\
+m088390 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | Today's selected numbers supposedly qualify for an implausible £350 award through a phone call.\
+m091433 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079948 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "The all mails drive security Team" requests clicking a link.\
+m081443 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Email Administrator" requires an email account upgrade to prevent termination.\
+m080845 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Subscribed Alert" and "Important Notice On Your USAA Savings Account" imitate an official bank notification.\
+m089192 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | Guaranteed vouchers or gifts of substantial value are offered for texting MUSIC.\
+m082988 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | JPMorgan Chase account-lock warning directs the reader to "Confirm account."\
+m085260 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080357 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Email account de-activation is being processed" threatens loss of account access.\
+m092480 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "5 Free Top Polyphonic Tones" encourages calling or subscribing.\
+m091694 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | Guaranteed £500 vouchers or a £125 gift provide implausible rewards for texting MUSIC.\
+m081363 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Mail Storage Closure Warning" and "100% Full" threaten account closure.\
+m088086 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "1st Tone FREE" offers a gift and "get txtin now" encourages immediate action.\
+m088822 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092646 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081369 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m078226 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m078949 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082922 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "Mail Server Alert" threatens data loss or shutdown and offers free storage upgrades.\
+m087103 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079702 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "BOA Member Services Team" requests billing updates through a link expiring within 24 hours.\
+m081285 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m086386 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088356 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m087229 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091880 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Free eerie tone" encourages texting CARD SPOOK.\
+m085615 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089171 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE eerie tone" encourages texting CARD SPOOK.\
+m082830 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Outlook Web App" presents a login form requesting credentials.\
+m092246 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Call ... NOW" pressures the reader to claim an implausible £750 prize.\
+m090755 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083630 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Account Blocked" presents an adverse account consequence.\
+m081973 | 0 | 1 | ? | 0 | 0 | 0 | 0 | 0 | Netflix claims failed details verification, but does not explicitly request their submission.\
+m084720 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Netflix support" requests payment details verification to avoid service delays.\
+m080549 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Mail Team" demands immediate account verification and threatens permanent email address loss.\
+m088054 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088916 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079893 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089205 | 1 | 0 | 0 | 1 | ? | 0 | 0 | 0 | "U have won" offers valuable electronics, but auction participation makes the reward uncertain; "send NOKIA ... now."\
+m081673 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Your account has been Iimited" presents an adverse account restriction.\
+m090569 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Latest camera phones 4 FREE" and "update now" encourage immediate contact.\
+m086532 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083083 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Account suspension due to spam complaints" presents an adverse account consequence.\
+m080161 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082643 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Admin" uses an exceeded email quota warning to encourage an inbox upgrade.\
+m078294 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079602 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082604 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091268 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Chance to win a £250 wkly shopping spree" encourages texting SHOP.\
+m082542 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "You must verify your identity" is reinforced by a threatened account lock.\
+m079442 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081750 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Please enter your password" directly requests credentials.\
+m080945 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" claims compromised login access and requests updating account details.\
+m079975 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Apple Store" claims an account problem and requests email address verification.\
+m091600 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080079 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Your e-mailbox password will soon expire" pressures action to maintain access.\
+m086550 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m077962 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Get your FREE download of MSN Explorer" offers free software through a link.\
+m086119 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083525 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "American Express Customer Care" issues a fraud alert about a blocked card purchase.\
+m081354 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Confirm My Email" requests email verification under PayPal branding.\
+m090094 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m086176 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082697 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | Password expiration in two days pressures immediate submission of username and password.\
+m087685 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080334 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "YOUR MAILBOX WILL BE DE-ACTIVATION" threatens loss of mailbox access.\
+m086996 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089586 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT" and "Valid 12hrs only" pressure a call to claim a guaranteed £2000 prize.

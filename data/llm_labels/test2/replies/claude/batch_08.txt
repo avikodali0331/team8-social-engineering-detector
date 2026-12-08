@@ -1,0 +1,25 @@
+m081778 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "USAA" notice + "Log on to view your documents"
+m080437 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "USAA Rewards Contact Centre" + "points... available in cashback" + "Redeem Here"
+m080701 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Bank of America Aler" + "Online Access Is Temporarily locked"
+m080893 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "pending PayPal payment" + "funds are available" + "will expire soon"
+m081528 | 1 | ? | ? | ? | 0 | 0 | 0 | 0 | "upgrade your account now, else... limited"; mailbox role implied; "15GB free" unclear
+m082054 | 1 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "deleted... within the next 48hrs" + "click... to verify"; sender only says "our system"
+m091976 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m091762 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "WIN a £200 Shopping spree" + "text STORE"; chance to win, not certain gain
+m083135 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m078619 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m064478 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m078653 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m088559 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082388 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "Outlook Exceeded its storage limit" + "or you wont be able to send"; "fill and SUBMIT" unclear
+m080401 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "DHL-AWB" package notice with download link
+m089735 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084671 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "shared with you on OneDrive" + "View Document"
+m079677 | 1 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "Urgent"; "Account Information Update" may or may not ask reader to update
+m090819 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m027393 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082778 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Wells Fargo Ceo" role claimed but no warning or request shown
+m082211 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "the Trust needs" + "Click HERE ASAP"
+m084723 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081001 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "will be Blocked" + "Account Service" + "verify your e-mail account"
+m080293 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Mail monitor service" + "blacklisted" + "risk of being blocked"

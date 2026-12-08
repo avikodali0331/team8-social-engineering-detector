@@ -1,0 +1,25 @@
+m083380 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Wellsfargo" claims bank authority, while "Temporarily Locked" conveys an account restriction.\
+m083081 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "General verification process" claims administrative authority, and "verify below" requests account verification.\
+m081520 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "FINAL-WARNING" pressures the reader to upgrade.\
+m090280 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081523 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Email will be blocked" threatens consequences, while "Email Administrator" claims authority.\
+m079578 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Your email is almost full" suggests pressure without explicitly threatening a restriction.\
+m083291 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | The purported "official document" shared through "OneDrive" uses Microsoft's authority to encourage access.\
+m081636 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m085138 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081023 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Within 48Hours" threatens suspension, "The Mail Team" claims authority, and updating account information requests details.\
+m078665 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090435 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083939 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Bloqueo del Vehiculo" threatens vehicle immobilization over an unpaid fine.\
+m081255 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Temporary Block on your card" threatens consequences, customer-service language claims authority, and "updating your profile" requests information.\
+m083353 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | The "WeTransfer" download notification invokes organizational authority to encourage downloading files.\
+m080065 | ? | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "PayPal" claims brand authority, while "now" suggests immediacy without a deadline or consequence.\
+m080906 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Email Administrator" claims authority, and deactivation being "processed shortly" creates pressure.\
+m081194 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080469 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Urgent technical notification" creates urgency, "IT Service Notice" claims authority, and "reconfirm login" requests credentials.\
+m082423 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "FedEx" claims organizational authority to encourage tracking and payment.\
+m082258 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Blocked" and "within 48hrs" threaten consequences, while "E-mail Support 2018" claims authority.\
+m081297 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Alibaba Inquiry Notification" impersonates a branded notification.\
+m081028 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Reversal of the payment" threatens consequences, "USAA" claims authority, and "verify your information" requests details.\
+m081981 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "We've noticed" implies account-monitoring authority without identifying an organization or official role.\
+m082560 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Security" claims authority, while "Delete & Close Your Account Within 48 hours" threatens account closure.

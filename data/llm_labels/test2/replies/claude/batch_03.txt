@@ -1,0 +1,25 @@
+m082421 | 1 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "avoid suspension" + "by Friday" + "add an alternative valid payment instrument"; sender voice unnamed
+m079189 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m085891 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084944 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080388 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Avoid De-activation" + "Last Warning!!!"
+m083937 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Validate Now" + "ISP Gateway" + "Login with your eMail Password"
+m080294 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | signed "Mail monitoring service" beside a hypothetical warning
+m067796 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m083108 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "temporarily disabled your account" + "Pay Pal Policy Security" + "Update Your Credit Card"
+m088146 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082662 | 1 | ? | ? | 0 | 0 | 0 | 0 | 0 | "12 new emails pending" + "Upgrade now"; unnamed provider; software update, not explicit login
+m079831 | 1 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Your account access has been limited"; provider voice but no organization named
+m081964 | 1 | 1 | ? | 1 | 0 | 0 | 0 | 0 | "avoid loss of email data" + "Email Administrator" + "upgrade your quota to 25GB for free"
+m084382 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Unusual Activity Detected" reports a state but no clear consequence
+m087144 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081708 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "GOOGLE Team" impersonated for "View Document Below"
+m081477 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Microsoft Services Agreement" + "click on the below to update your account"
+m082249 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m072486 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082633 | 0 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "until you upgrade your account": upgrade vs update not settled
+m082810 | 0 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "Update Your Security Status": unclear if this means account details
+m081155 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080486 | 1 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "your account has been limited"; "monitoring system" with no organization named
+m084369 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m055865 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

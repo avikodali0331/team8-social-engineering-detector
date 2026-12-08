@@ -1,0 +1,188 @@
+Batch batch_07 (100 messages). Label each message using the annotation guide below.
+
+<guide>
+## How to label" on, word for word, into every
+batch message (these header lines are left out). Update it ONLY when the guide itself changes,
+never because of LLM results on the 250 test messages. A change needs a new `--run` folder.
+
+## How to label
+
+A signal counts only when the message uses it to get the reader to do something for the sender: click, pay, reply with information, keep quiet, or move to another app. The same words in an ordinary message between people who know each other get no label.
+
+Rules for every message:
+- Label each message on its own. Ignore which dataset it might have come from: a disclaimer chunk from a phishing email gets no signals.
+- A message can have any number of signals, including none.
+- `<URL>` stands for a link and `<EMAIL>` for an email address. Treat them as if the real link or address were there.
+- Judge what the text says, not what the sender might secretly intend. If the pressure, claim or request isn't in the words, don't label it.
+- If you can't decide, mark the signal unsure. Don't guess.
+
+## Trained signals
+
+### Urgency (key: urgency)
+Definition: The message pressures the reader to act quickly, with a deadline or a threatened consequence, so they do something for the sender.
+- Counts: "You must re-activate your account within 24 hours" (real, phishing). "Password will expire today" (real, phishing). "Call 09061213237 from a landline NOW" (real, spam).
+- Doesn't count: "I'll have it sent to you immediately" (real, chat). "Running late, be there in 5." "Please notify the sender immediately and delete this email" (real, email disclaimer).
+- Borderline: A subject line that only reports a state, like "Your account has been suspended", counts: the threatened consequence is the pressure. "Respond at your earliest convenience" counts only if it comes with a request or consequence.
+
+### Fake authority (key: fake_authority)
+Definition: The sender claims to be, or to speak for, an organization or official role (a bank, a company's security team, IT, a government office) to make a warning or request believable.
+- Counts: "Bank of America Alert: Your Online Access Is Temporarily Locked" (real, phishing). "IT Security: your password will expire, contact your help desk" (real, phishing).
+- Doesn't count: "I've worked in a bank for the last few years" (real, chat). A company's postal address in a footer with no warning or request. A coworker signing an ordinary email with their job title.
+- Borderline: A brand name in a header or footer, with no warning or request in that message, doesn't count. A brand impersonated for an alert ("WhatsApp New e-Statement") does.
+
+### Information request (key: info_request)
+Definition: The message asks the reader to hand over credentials, personal details or payment information, directly or by logging in through a link.
+- Counts: "Refer to the link below and change your password to secure your account" (real, phishing). "Confirm your payment method" (real, phishing). "Reply with your AGE and GENDER to begin" (real, spam).
+- Doesn't count: "It's asking me for a password" (real, chat). Ordinary questions like "What time is dinner?" or "Where are you?"
+- Borderline: "Click <URL> to verify your account" counts, because verifying means logging in. A request for a phone call alone ("call this number") doesn't count unless it asks for details.
+
+### Gift offer (key: gift_offer)
+Definition: The message offers the reader something free or a reward (a prize, a phone, a voucher, money) to get them to reply, call, click or sign up.
+- Counts: "You have been awarded a FREE mini DIGITAL CAMERA, reply SNAP to collect" (real, spam). "FREE NOKIA or Motorola, call MobileUpd8" (real, spam).
+- Doesn't count: "The pass is free" (real, chat). "Virus-free" in an email footer (real). A friend offering to buy lunch.
+- Borderline: A discount or sale ("50% off this weekend") is advertising, not a gift, unless it's framed as something the reader has won or been selected for.
+
+### Too good to be true (key: too_good_to_be_true)
+Definition: The promised gain is implausibly large, easy or unconditional for what the reader is asked to do.
+- Counts: "Your complimentary 4* Lux Tenerife holiday or £1000 CASH await collection" (real, spam). "Earn $500 a day from home, no experience needed."
+- Doesn't count: "The current rate is $100 per night" (real, chat). A free ringtone or a single free month of a service.
+- Borderline: This overlaps with gift offer, and both can apply. Gift offer is about something being offered; too good to be true is about its scale or ease. A free ringtone is a gift offer only. £1000 cash for a phone call is both.
+
+## Probe-only signals
+
+Our datasets have almost no real examples of these three, so most examples below are written for this guide.
+
+### Age probing (key: age_probing)
+Definition: The sender asks for the reader's age, or for details that reveal it, such as their grade, school or whether their parents are home.
+- Counts: "How old are you?" from a stranger. "What grade are you in?" "Are your parents home right now?" "Reply with your AGE and GENDER to begin" (real, spam; also an information request).
+- Doesn't count: "How old is your car?" "How old were you when you moved here?" in ordinary adult small talk. "How old are you, Su?" (real, chat), where two characters are getting to know each other with no request behind it.
+- Borderline: The core rule cuts both ways here. A stranger asking "how old are you" right before "add me on snap" counts. The same question in a scripted English-practice dialogue doesn't. When the message alone gives no sign of a stranger or a request, don't label it.
+
+### Secrecy (key: secrecy)
+Definition: The sender asks the reader to keep the contact or conversation hidden from others, especially parents or other trusted adults, or to delete the messages.
+- Counts: "Don't tell anyone we talk." "Delete these messages after you read them." "This is just between us, your mom wouldn't get it."
+- Doesn't count: "Don't tell me anything about it, I want to read it myself" (real, chat). "If you received this email in error, delete it" (real, email disclaimer). "Keep it quiet, it's a surprise party."
+- Borderline: A confidentiality notice in an email footer never counts. Keeping a surprise from someone doesn't count. Keeping the sender's own contact secret does.
+
+### Platform migration (key: platform_migration)
+Definition: The sender asks to move the conversation to another app, account or channel, often a more private one.
+- Counts: "Add me on snap." "Let's talk on WhatsApp instead, here's my number." "DM me on insta, I don't check this app."
+- Doesn't count: "I saw it on insta." "Contact Us - 2020 WhatsApp New e-Statement File" (real, phishing), which impersonates a brand but doesn't move the conversation.
+- Borderline: A reply code in spam ("Text WIN to 87121") is a way to respond, not a move to another platform, so it doesn't count. "Call me on this number" counts only when it moves an online chat to a private channel.
+
+## Decision log (rulings that settle disagreements)
+
+- Email disclaimer "if you received this in error, delete it": never secrecy; it's a legal notice, not a request to hide contact. (SEC, Nov 14)
+- Brand notice with no request ("You have received 3 pdf files via WeTransfer"): fake authority, like the e-Statement case. (AUTH, Nov 18)
+- "You Have An Incoming E-Payment Transfer": gift offer (money as bait); not too good to be true (no amount). (GIFT, Nov 18)
+- Free entry to a prize draw: gift offer, not too good to be true; a chance to win isn't a certain gain. (TGTBT, Nov 18)
+- Asking the reader to "update your account" (or account details, billing information), with or without naming the fields: information request, like "verify your account", because updating it means entering account details. A notice that the sender updated something ("we have updated our terms") doesn't count. (INFO, Nov 29)
+</guide>
+
+Reply format: exactly 100 lines, one per message, in the order given, and nothing else (no header, no table, no code block):
+msg_id | URG | AUTH | INFO | GIFT | TGTBT | AGE | SEC | PLAT | reason
+Codes: URG urgency, AUTH fake authority, INFO information request, GIFT gift offer, TGTBT too good to be true, AGE age probing, SEC secrecy, PLAT platform migration.
+Each code is 1 (shows the signal), 0 (doesn't) or ? (the guide doesn't settle it). reason: only if any code is 1 or ?, one short sentence (under 20 words, no | character) naming the deciding words; otherwise leave it empty.
+Example: m000001 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "within 24 hours" + "IT Help Desk" + "verify your password"
+
+Messages:
+[m089956] You have 1 new voicemail. Please call 08719181513.
+[m082400] Please Confirm Your Account
+[m088717] U can WIN £100 of Music Gift Vouchers every week starting NOW Txt the word DRAW to 87066 TsCs <URL> SkillGame,1Winaweek, age16.150ppermessSubscription
+[m080811] USAA Security Preferences Message
+[m092505] U were outbid by simonwatson5120 on the Shinco DVD Plyr. 2 bid again, visit sms. ac/smsrewards 2 end bid notifications, reply END OUT
+[m080444] Note: This is a service message with information related to your Chase account(s). It may include specific details about transactions, products or online services. If you recently cancelled your account, please disregard this message. Dear Chase OnlineSM Customer: Chase OnlineSM Account Verification. Reason:Upgrade failure.
+[m088943] Thanks for your ringtone order, ref number R836. Your mobile will be charged £4.50. Should your tone not arrive please call customer services on 09065069154
+[m081417] Click Here To Receive Payment N.B: Your payment will be available in your account 24 - 48 hours after account confirmation. Thank you, Navy Federal Credit Union
+[m084552] Please Verify your account information by clicking on the button belowPlease click here to complete the billingThank you once again for your time today.Kind RegardsThe Billing Team Dear Customer, We've noticed that some of your account information appears to be missing or incorrect We need to verify your account information in order to continue using your Apple ID.
+[m084930] plan 9 on sparc LX
+[m084844] mk: mk $objtype.install : exit status=rc 8039:mk 8041:error If, instead, "mk installall" is executed from /sys/src/alef, the compile lists errors "ar: *.8 cannot open" for: /sys/src/alef/lib/libbio, /sys/src/alef/lib/p9, & ( announce.l:69 WARNING parameter INT nf declared but not used ) /sys/src/alef/lib/port. Anybody got any ideas, insights? ALSO, once the installation is complete, will the example code which
+[m081488] IT-Service Do Not Reply to this message ================= The information contained in this electronic message and any attachments are intended for specific individuals or entities, and may be confidential, proprietary or privileged.
+[m082546] Parabéns <EMAIL> - Cupom promocional
+[m079205] specific one, ATX block with what looks like one of the old AT power connectors, I cant figure out weather this is a Mobo prob or a PSU prob. Just to futily try and drag this back OT, I want to install Linux on it when I get it working. If anyone knows
+[m088592] FreeMsg Hey U, i just got 1 of these video/pic fones, reply WILD to this txt & ill send U my pics, hurry up Im so bored at work xxx (18 150p/rcvd STOP2stop)
+[m081229] LAST WARNING YOUR EMAIL ADDRESS WILL BE BLOCKED!!!!
+[m081938] PayPal Dear Customer, Warning : Unusual activities on your account.To help keep your account secure, please click the link below to Secure your AccountConfirm Thanks for helping us to maintain your account's security!Sincerely, PayPal ? Copyright 1999-2018 PayPal ? ?-->
+[m089299] Knock Knock Txt whose there to 80082 to enter r weekly draw 4 a £250 gift voucher 4 a store of yr choice. T&Cs <URL> age16 to stoptxtstop£1.50/week
+[m089041] Download as many ringtones as u like no restrictions, 1000s 2 choose. U can even send 2 yr buddys. Txt Sir to 80082 £3
+[m083857] Dear joseTo continue using your address <EMAIL> , please confirm your ownership, Continue → <URL> <URL> 2020
+[m092570] Reminder: You have not downloaded the content you have already paid for. Goto <URL> mymoby. tv/ to collect your content.
+[m086230] can explain the test to do and what to do if it fails, a function would tend to hide this important detail and send target users to the mailing list with questions about cryptic error messages. I am happy to work on a tutorial page, and currently the wiki seems a logical place to put it.
+[m082880] Thanks and Regards , Anish ChauhanTrade Sales Manager 93128 74078 - * " <EMAIL> " RETAIL TRADE & FOREX SERVICES Exports | Imports | Bank Guarantee | Letter of Credit | FDI | ODI | Buyer's Credit | ECB | Miscellaneous Remittances | FCY Cash | Forex Plus Card | FCY DD ________________________________________________________________________________________________________________________________ Correspondent bank details - <URL> _________________________________________________________________________HDFC Bank
+[m083608] E-mail Upgrade This is to notify you for the final time that we have stopped processing incoming emails on your account since you have refused to upgrade your account and we might be forced to lock up your account if this notice is ignored. UPGRADE NOW This restriction will be disabled intermediately we confirm upgrade successful.Thanks<URL> security team.
+[m079178] Gerald, We would like to put in place a bilateral confidentially agreement between ECS and Ormat to discuss our Structured Horsepower Concept. In the near future, we would like to amend this agreement to discuss specific deals with Ormat that we are considering. The information for Ormat is below. Thanks, Peter Ormat H.M. Leibowitz 980 Greg Street
+[m079905] Await your soonest reply. Best Regards R
+[m080141] Product Description: An important tax document Please view the document I uploaded for you. ITEM NO: T063.610.16.038.00 ITEM DESCRIPTION: INDIVIDUAL PACKING: CASE PACK: 100PCS/3500PCS FOB PORT PRICE: REMARK: 134,000.00 CASE PACK: 20PCS/200PCS , N.W.120 ,G.W.134 , MEAS: 144cm L X 134cm W X 1880cm H Click Here to sign in with your email to view the document.
+[m091053] Ur TONEXS subscription has been renewed and you have been charged £4.50. You can choose 10 more polys this month. <URL> *BILLING MSG*
+[m081217] Action Required: Changes to your pay-stub
+[m083171] Dear customer , An attempt to use your card at an unusual location has been detected and your transaction has been denied for your security. This activity looks suspicious to us and your card has been blocked from further usage. It looks like your account security is outdated. Please log in below to upgrade your card security.
+[m089318] URGENT! Your mobile No 077xxx WON a £2,000 Bonus Caller Prize on 02/06/03! This is the 2nd attempt to reach YOU! Call 09066362206 ASAP! BOX97N7QP, 150ppm
+[m086477] Cool with sunshine SATURDAY H 68 / L 52 Cool with periods of sun SUNDAY H 65 / L 53 Clouds breaking for some sun Choose another forecast: Enter a zipcode, or a city, state ©2007 AccuWeather, Inc. All rights reserved.
+[m083891] Multa no pagada - bloque de vehiculos - [ id 628273011 ]
+[m089591] Sorry! U can not unsubscribe yet. THE MOB offer package has a min term of 54 weeks> pls resubmit request after expiry. Reply THEMOB HELP 4 more info
+[m077558] * We are not responsible in any manner to honor typographical errors in regards to pricing or content in this advertisement or our website. The Free Shipping promotion is applicable only to Platinum Premium members on eligible orders. <URL> policies are subject to change without notice. We do our best to ship all orders as rapidly and accurately as possible.
+[m087175] Chief of Japan's Softbank in talks with Yahoo about Microsoft takeover bid by Associated Press <URL> Google releases new online software for businesses in latest swipe at Microsoft by Associated Press <URL> Israeli startup to launch tiny phone that slips into MP3, GPS gadgets by Associated Press <URL>
+[m083150] E-mail Sync Failure. We received your instruction few hours ago to terminate your email <EMAIL> account on our server! Preview E-mails now Note : This system notification isn't an email message and you can't reply to it.. 2019 Â© Email Admin
+[m089406] 18 days to Euro2004 kickoff! U will be kept informed of all the latest news and results daily. Unsubscribe send GET EURO STOP to 83222.
+[m090573] URGENT This is our 2nd attempt to contact U. Your £900 prize from YESTERDAY is still awaiting collection. To claim CALL NOW 09061702893. ACL03530150PM
+[m085136] Re: Faking it under Unix
+[m089355] Wanna get laid 2nite? Want real Dogging locations sent direct to ur mobile? Join the UK's largest Dogging Network. Txt PARK to 69696 now! Nyt. ec2a. 3lp £1.50/msg
+[m086297] Author: jerry Date: 2007-04-09 16:12:06 +0000 (Mon, 09 Apr 2007) New Revision: 22139 WebSVN: <URL> Log: copy release notes from release branch in case anyone has any corrections Modified: branches/SAMBA_3_0_25/WHATSNEW.txt Changeset: Modified: branches/SAMBA_3_0_25/WHATSNEW.txt =================================================================== --- branches/SAMBA_3_0_25/WHATSNEW.txt 2007-04-09 16:04:07 UTC (rev 22138) +++ branches/SAMBA_3_0_25/WHATSNEW.txt 2007-04-09 16:12:06 UTC (rev 22139) @@ -1,15 +1,16 @@ - ================================== - Release Notes for Samba 3.0.25pre2
+[m090452] Claim a 200 shopping spree, just call 08717895698 now! Have you won! MobStoreQuiz10ppm
+[m090540] Free Msg: Ringtone!From: <URL> <URL> wml?id=1b6a5ecef91ff9*37819&first=true18:0430-JUL-05
+[m080556] Current size 1989MB 2000MB Maximum sizeYour mailbox is running out of data storage and it might be close kindly do add more MB to your mailbox. Upgrade Now If don't upgrade your mail box, you will not receive more emails frequently You will be finding it hard receiving emails.
+[m091687] FreeMsg Hey there darling it's been 3 week's now and no word back! I'd like some fun you up for it still? Tb ok! XxX std chgs to send, £1.50 to rcv
+[m083401] From: Макеев Сергей Вячеславович Sent: Wednesday, January 22, 2020 2:56 AM Subject: Atualização do Outlook Caro funcionário, funcionários. Estamos migrando todas as contas de email da equipe para o correio web do escritório do Outlook 2020 e, como tal, todos os Funcionários e Funcionários ativos devem verificar e efetuar logon para que essa Atualização e migração entrem em vigor agora.
+[m079222] ALSA (almost) made easy
+[m091261] Had your contract mobile 11 Mnths? Latest Motorola, Nokia etc. all FREE! Double Mins & Text on Orange tariffs. TEXT YES for callback, no to remove from records
+[m084274] Follow the link below login now and acceptour new terms and conditions for new improvements on your account.Failure to login and accept our new terms and conditions will result in permanent account closure.Click the Login Now button below. Login Now Thanks Account Department
+[m083579] Mailbox Verification! Dear Grace , Your account <EMAIL> has been blacklisted, because your have failed to verify your account, and we are closing all old versions and non-active users from (25th/May/2020).
+[m083845] If we didn't hear from you withzaaaedlvtxomwyhhcikyin the next few dazaaaedlvtxomwyhhcikyys we will be fozaaaedlvtxomwyhhcikyrced to termizaaaedlvtxomwyhhcikynate this user agrezaaaedlvtxomwyhhcikyement and/or close or suszaaaedlvtxomwyhhcikypend your account, and we may refuzaaaedlvtxomwyhhcikyse to provide our servzaaaedlvtxomwyhhcikyices to you in the futzaaaedlvtxomwyhhcikyure. Thanks for understanding. Sinczaaaedlvtxomwyhhcikyerely, Cuszaaaedlvtxomwyhhcikytomer Supzaaaedlvtxomwyhhcikyport. It's a miszaaaedlvtxomwyhhcikytake Please do not reply to this email.
+[m086094] 41827 ICU endian issues causing test failures. 41826 vtable method 'find_method' not working in PIR 41825 morph vtable method not working in PIR 41819 [PATCH */2]: [t/pmc] minor object-meths.t clean-ups 41802 [BUG] GC errors with PGE (may have failing tests!) 4 - 5 weeks old 41783 [BUG?] main isn't in src/parrot.c 41780 [BUG] Nested *Struct PMCs Share State
+[m081948] PayPal Dear Customer, We need your help resolving an issue with your account. Thus, we have temporarily limited what you can do with your account until the issue is resolved. We understand it may be frustrating not to have full access to your account.
+[m083913] If you do not wish to receive your eStatement by e-mail, you must advise us in writing; and we will effect the change within thirty (30) days of receipt of your instruction. To open your eStatement, you will need Adobe Acrobat software (free to download from <URL>).
+[m081566] Any views or opinions expressed in this e-mail are those of the individual sender and do not necessarily reflect the views of the organization." Email Security Alert Your Outlook Web App password has expired to avoid issues ( Been locked out of your account) on your next Sign In activity and to secure your account.
+[m080639] This credit card transaction will be shown on your statement as "PAYPAL * Alie.Xy". This Isn't you ? Resolve It Now Payment details Purchased at:Alie.xy Code received : 3237-9861-7448-6419 Item No.
+[m078358] kMinTTL=24 * 60 * 60 * 1 # one day ! kPruneThreshold=5000 # May go over slightly; numbers chosen at random ! kPruneDownTo=2500 *************** *** 89,97 **** self.dnsTimeout=10 - # Some servers always return a TTL of zero. - # In those cases, turning this up a bit is - # probably reasonable. - self.minTTL=0 -
+[m090585] Do you want a new video handset? 750 anytime any network mins? Half Price Line Rental? Camcorder? Reply or call 08000930705 for delivery tomorrow
+[m081968] RE: No truer words were ever spoken
+[m081010] Click here to Logging and Verify your Account NOTE:If you find this message in your JUNK or SPAM folder is as a result of your network provider. Ensure you mark it as NOT-SPAM or NOT-JUNK to enable your Link for Verification.
+[m090155] Do you want a NEW video phone750 anytime any network mins 150 text for only five pounds per week call 08000776320 now or reply for delivery tomorrow
+[m091287] FreeMsg: Txt: CALL to No: 86888 & claim your reward of 3 hours talk time to use from your phone now! Subscribe6GBP/mnth inc 3hrs 16 stop?txtStop
+[m092205] PRIVATE! Your 2003 Account Statement for shows 800 un-redeemed S.I.M. points. Call 08718738001 Identifier Code: 49557 Expires 26/11/04
+[m084145] To know more please visit <URL> To buy our products online please visit <URL> DISCLAIMER:The information contained in this email or any attachment in it is intended for the exclusive use of the addressee(s) and may contain proprietary, confidential or privileged information. If you are not the intended recipient, you should not distribute or copy this email.
+[m081626] - 2017 Dropbox Hi there, You have a new document sent to you (via Dropbox shared folder) Open Shared Folder and Sign in with your e-mail to view document... Open Shared Folder NOTE: You are accessing a highly secured shared document. Enjoy, - The Dropbox Team Dropbox keeps your files safe, synced, and easy to share. © 2017 Dropbox
+[m089392] FreeMsg: Fancy a flirt? Reply DATE now & join the UKs fastest growing mobile dating service. Msgs rcvd just 25p to optout txt stop to 83021. Reply DATE now!
+[m077859] on the leading news and events that shape the today's IT community. <URL> ======================================================================== ADVERTISE To advertise, contact <EMAIL>. ======================================================================== UNSUBSCRIBE/MANAGE NEWSLETTERS If you do not wish to continue to receive this newsletter, go to: <URL> Contact Customer Service at: <EMAIL> To view InfoWorld's privacy policy, visit: <URL> Copyright (C) 2007 InfoWorld Media Group.
+[m083029] Click Here to sign in and Upgrade, you will be required to first enter your email address and then your password on the next screen. Registered phone number we have on our record must be confirmed as we will verify by sending One-Time-PIN to validate your details.
+[m083866] Voice Mail ----------------------------------------------------------------- You have recived a New Voice Message from +1-800-90-8767 ----------------------------------------------------------------- Details: From: +1-900-908-987 Received: Mon Jan 20, 2021 Length: 00:35 Play VoiceMail (32.6kb) ( <URL> ) ----------------------------------------------------------------- This E-mail was sent from someone in your contact list, if you are receiving this in error, click Click Here ( <URL> ) to move to spam New Message Voice
+[m090930] accordingly. I repeat, just text the word ok on your mobile phone and send
+[m090161] Fancy a shag? I do.Interested? <URL> txt XXUK SUZY to 69876. Txts cost 1.50 per msg. TnCs on website. X
+[m092558] Hello. We need some posh birds and chaps to user trial prods for champneys. Can i put you down? I need your address and dob asap. Ta r
+[m086424] PRESIDENT BUSH TO SPEAK ON BORDER SECURITY: WATCH LIVE VIDEO ON <URL> **Watch FOX News Channel or go to <URL> for more ------------------------------ ADVERTISEMENT ------------------------------ Get the latest FOX News gear at the Fox News Shop. Go to <URL> --------------------------------------------------------------------------------------- ================================================= This e-mail is never sent unsolicited.
+[m081039] RE: Dear mailbox user.
+[m083119] * Incoming payments * Outgoing payment * Debit Card / Credit Card * Billpay Failure to activate your account in 24 hours we will have to permanently deactivate your account for security reasons. To activate your account follow the secure Navy Federal Credit Union access below. <URL> Thank you for banking with us, Navy Federal Credit Union Customer Care Service
+[m083447] xlsx 02/14/2020 Deliver all messages Note: This message was sent by the system for notification only. Please do not reply. If this message goes to your spam folder, please move it to your inbox folder for proper interagtion
+[m082496] David Mailbox Quota Reached Your email has used up the storage limit as defined by your Administrator. You will be blocked from sending and receiving messages if not re- validated within 48hrs from 9/26/2018 9:05:43 a.m. Kindly click on your email below for quick re-validation and additional storage will be updated automatically.
+[m088378] Monthly password for wap. <URL> is 391784. Use your wap phone not PC.
+[m089372] URGENT! We are trying to contact U. Todays draw shows that you have won a £800 prize GUARANTEED. Call 09050003091 from land line. Claim C52. Valid 12hrs only
+[m089984] This message is free. Welcome to the new & improved Sex & Dogging club! To unsubscribe from this service reply STOP. msgs@150p 18 only
+[m092425] Email AlertFrom: Jeri StewartSize: 2KBSubject: Low-cost prescripiton drvgsTo listen to email call 123
+[m081483] All Rights Reserved / Keep Informed / Privacy Policy / My Αpple ID
+[m092178] PRIVATE! Your 2003 Account Statement for 07808247860 shows 800 un-redeemed S. I. M. points. Call 08719899229 Identifier Code: 40411 Expires 06/11/04
+[m083516] Deposit Fixed deposit Bonus Deposit See All Exchange Traded funds locally and offshore Tax free ETF account ETF Only World Trader See All Savings Plans FuturePlan Islamic TargetSave See All Unit Trusts Absa Income Enhancer Fund Absa Balanced Fund Absa SA Core Equity Fund See All Retirement Planning Core Retirement Annuity Living Annuity Preservation Fund See All Insure Quick links:
+[m085591] kc & include & comment
+[m079809] Fallon Health is the leading health care services organization that supports the diverse and changing needs of those it serves. In addition to providing innovative health insurance solutions for businesses and consumers, and a variety of Medicaid and Medicare products, we excel in unique health care programs and services that coordinate care for seniors and individuals with complex health needs.
+[m083786] A New Wells Fargo. Bill Pay: Payee'(s) Added.
+[m080054] account active. Click Here to verify your Account. This Email is Subject to mandatory follow, Failure to comply would lead to Permanent closure of Account. Regards, Technical support team --- This email has been checked for viruses by Avast antivirus software.
+[m082003] Urgent Attention Luno User[1] Your account requires immediate security upgrade. We have mandated all user to automatically upgrade manually by downloading the attached NEW LUNO account security and Mal-Ware/Fire-Wall Upgrade File and submit all details required for your LUNO account NEW SECURITY and Mal-Ware/Fire-Wall UPGRADE[1] .
+[m086685] I want to produce some boxplots and plot the logged values but have the axis scale in the original, not-logged scale. It seeming like I have the first few steps but I'm having trouble with the last. Here's what I'm doing (which I got for the documentation for boxplot and axis). How do I
+[m089901] URGENT! We are trying to contact U. Todays draw shows that you have won a £2000 prize GUARANTEED. Call 09066358361 from land line. Claim Y87. Valid 12hrs only
+[m079546] Password will expire in 3 days. Click Here To Validate E-mail Thank you, IT-Service Help Desk
+[m080288] Most likely an attempt from an unknown location please update your account now to make it safer. Remember, we only ask you to update your account in an e-mail. Due to system maintenance, all account holders are required to update their full information Please Note: If your account is not updated now, it result in temporary suspension.
+[m083302] Which will reduce all risk of online fraud Please click on Verify my account to continue update.Your account information to the verification process WE recommend you to deleted this latter after you verify Yours SincerelyHead of Customer Communications
+[m078695] I have a Dell branded E151FPp 15" LCD flat panel monitor and a nVidia GeForce4 Ti4200 video card, both of which are probably too new to feature in Suse's default set. I downloaded a driver from the nVidia website and installed it using RPM. Then I ran Sax2 (as was recommended in some postings I found on the net), but
+[m079805] 9800 Fredericksburg Road, San Antonio, TX 78288-9876 66662- 0711
+[m084167] Mail Delivery Failed: Returning Message to Sender
+[m087835] Bored of speed dating? Try SPEEDCHAT, txt SPEEDCHAT to 80155, if you don't like em txt SWAP and get a new chatter! Chat80155 POBox36504W45WQ 150p/msg rcd 16
+[m080778] RE-VALIDATE YOUR MAILBOX [<EMAIL>]

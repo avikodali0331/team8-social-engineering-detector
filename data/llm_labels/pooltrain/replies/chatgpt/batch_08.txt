@@ -1,0 +1,100 @@
+m092490 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "£900 prize reward" for calling, "Valid 12 hours only".\
+m084171 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Microsoft Failure Delivery Notice" and "Action Required" pressure the reader to click.\
+m081738 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Account is Almost Full" and "53 Incoming Mails Pending" imply threatened service interruption.\
+m082654 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Our monitoring process" claims authority and "temporarily suspended your online access" pressures compliance.\
+m077713 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082980 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Sent by the system" claims official authority for the portal link.\
+m091415 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Chance 2 win orig Arcade Game console" offers a prize.\
+m092053 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Free entry" offers a chance to win electronics or cash.\
+m083588 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090758 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "2wks FREE goals & news" encourages texting.\
+m089367 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "25 Free credits" and "choose content now" encourage immediate action.\
+m077496 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m086139 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082745 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "American Express Online" claims authority for the attachment request.\
+m077524 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084018 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Contact us immediately" and "prompted with your security features" accompany an official eStatement request.\
+m088210 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE link" and "reply with SING now" encourage immediate response.\
+m084046 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Claims delivery-service authority and requests "confirm your address and pay the shipping cost".\
+m087818 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "Important information for O2 user" and "fantastic surprise awaiting you" encourage visiting the link.\
+m080792 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088879 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE camera phones" encourage calling about a paid contract.\
+m079923 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "COMPLETE YOUR ACCOUNT UPGRADE IMMEDIATELY" requests urgent account updating.\
+m084121 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Please login your email" requests account access.\
+m080206 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Bigpond Technical Support" threatens "deactivation of your account".\
+m085713 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079897 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Custom Allowance Operation Department DHL Express" lends authority to shipment-related requests.\
+m083885 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088171 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Guaranteed" expensive electronics or a "£500 prize" for texting COLLECT.\
+m080942 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "As soon as possible", "SunTrust Security Team" and "Log in to activate now" establish the signals.\
+m089742 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084810 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084597 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Server Message" claims authority and threatens blocked email access until verification.\
+m090399 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Txt CHAT to 86688 now" pressures immediate response.\
+m077873 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m087720 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | Multiple "FREE" phones encourage calling MobileUpd8.\
+m092361 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m077566 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "THIS WEEKEND ONLY" imposes a purchase deadline.\
+m044545 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080913 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | Claims account-control authority and threatens that the account "will be fully blocked".\
+m084396 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Failure to review your account may cause login interruption" threatens a consequence.\
+m084768 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084303 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082412 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083063 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Blocked incoming messages" and "sent by the system" pressure clicking Release Messages.\
+m084596 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080122 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079917 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082595 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089100 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Send CHAT to 86688 now" urges immediate response.\
+m079623 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Purchase Executive" at "Al Attiyah Group Holding" requests reconfirmation of bank account details.\
+m077902 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m087677 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089349 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Tell me what you look like and what you are in to" solicits personal details.\
+m083183 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "NavyFederal Online Team", "account has been frozen" and registered verification questions establish the signals.\
+m082615 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079369 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090845 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Entitled to Update to the latest colour mobiles with camera for Free" encourages calling.\
+m091563 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084016 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088343 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m085459 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m085093 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m078988 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092072 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m086582 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082606 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "DocuSign" claims official service authority and requests readers "sign into your account".\
+m081046 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Banking-branded form requests "User ID", "Password", "PIN" and account and contact details.\
+m090351 | 0 | 0 | 1 | 1 | ? | 0 | 0 | 0 | "UR awarded a City Break" offers a reward of unclear scale; "Age16" states eligibility only.\
+m080772 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083697 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Someone else may have accessed your Email Account" pressures account activity review.\
+m084404 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083617 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081017 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Maersk Line" presents fields for consignee names, addresses and telephone numbers.\
+m084237 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Within 24hrs", "E-mail Administrator" and "Revalidate your account" establish the signals.\
+m091865 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Auction today" and "Txt NOKIA to 86021 now" pressure immediate participation.\
+m079605 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "USAA has restricted access" and "confirm/verify your identity" establish the signals.\
+m091707 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "This is our final attempt to contact u" pressures texting CHAT.\
+m089798 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084753 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091158 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Ring 02073162414 now" pressures immediate calling.\
+m087018 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088955 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089270 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092245 | 0 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | "REMINDER FROM O2" offers free call credit for name, house number and postcode.\
+m078457 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090684 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "£400 prize" for an easy claim and "call NOW" encourage immediate calling.\
+m081015 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Money System Support" claims authority for the balance-checking request.\
+m089399 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m077901 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084234 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Citizens" claims authority and threatens account restriction and suspension.\
+m092619 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "WON a guaranteed £1000 cash or £5000 prize" encourages calling.\
+m081197 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079908 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084084 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Do Not Ignore this Notice", pending messages and "Email Administrator Web Admin" pressure clicking.\
+m084442 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Mail Center" claims service authority and requests "Log in to Mail Center".\
+m083498 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m078855 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m087505 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079798 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Unlock your Apple ID" claims account-security authority and threatens permanent suspension.\
+m082758 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | Claims mailbox-service authority, threatens lost incoming emails and instructs visiting the link "NOW".

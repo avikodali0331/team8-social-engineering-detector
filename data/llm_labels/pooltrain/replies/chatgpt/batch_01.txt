@@ -1,0 +1,100 @@
+m081416 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | Navy Federal claims a money transfer is on hold pending account information confirmation.\
+m077845 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089619 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092162 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080143 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Account will be De-Activation" threatens account loss.\
+m080362 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" presents a pending E-Payment notification.\
+m081050 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "SiteKey Challenge Question" requests personal security answers.\
+m088940 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091634 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083746 | 0 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "Verification for deliverability" does not specify what information verification requires.\
+m092277 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Call 08002988890 now" pressures immediate contact.\
+m090098 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "1-month unlimited free calls" encourages activation by text.\
+m080610 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Windows Server update" requests an account update to avoid closure.\
+m080267 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "IT Urgent Message" invokes IT authority and urgency.\
+m080149 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Your mailbox is almost full" pressures the reader to reduce storage.\
+m078337 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082514 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Nedbank banking registration requests a profile, PIN, password and old login details.\
+m083831 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | PayPal claims regulatory noncompliance and states "We need to verify your identity."\
+m091650 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Have your next meal on us" encourages voucher redemption through a link.\
+m091639 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084090 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080522 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Email Administrator" claims the full mailbox prevents receipt of pending messages.\
+m080605 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | The Dropbox document notice requests signing in with an email.\
+m082356 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | ICICI Bank threatens disabling the account within 48 hours unless details are updated.\
+m080041 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091254 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088277 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Auction today" and "Txt NOKIA ... now" encourage immediate participation.\
+m090655 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Free video camera phones" encourages calling MobileUpd8.\
+m080355 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "nate team" threatens email shutdown unless verification occurs within 24 hours.\
+m084882 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079757 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088367 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084456 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083461 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Password is due for expiration Yesterday" pressures clicking to retain the password.\
+m089807 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Win £200 this week" and "text PLAY ... now" offer a time-limited prize.\
+m084353 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Account has been disabled" presents a threatened consequence.\
+m088204 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081712 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m085791 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082353 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Bank of America claims restricted money transfers and requests account verification.\
+m087124 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m077990 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081817 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | USAA payment of $5,565 is withheld until the reader signs on and verifies their account.\
+m084225 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Support" claims a system glitch and offers message restoration through a link.\
+m080140 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090849 | 1 | 0 | 0 | ? | 0 | 0 | 0 | 0 | "Claim this weeks offer" implies limited availability but does not specify a reward.\
+m083807 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "TSB Online Banking Team" requests completing an account update through a link.\
+m088773 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE>Ringtone" encourages replying REAL.\
+m084622 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | LinkedIn claims requested account cancellation and encourages clicking to continue account access.\
+m081527 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "IT Service Desk Support" directs the reader to complete a server update.\
+m080654 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | PayPal threatens closure within 36 hours and demands immediate login.\
+m091731 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089001 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Win a £100 High Street prize" encourages texting a quiz answer.\
+m082564 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Apple Support threatens Apple ID locking unless billing information is updated.\
+m082899 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Email will be locked" pressures signing in and confirming identification details.\
+m088095 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE Hardcore services" encourages texting GO.\
+m083066 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Administrator" demands mailbox revalidation within 24 hours to avoid deactivation.\
+m081200 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079997 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | USAA requests logging on through a link to update a security document.\
+m080816 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090816 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080474 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Sign On" requests account login to view a notice.\
+m081906 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Your AppleID has been locked" presents a branded account security warning.\
+m081504 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Admin" claims normal service depends on sanitizing the email account.\
+m085861 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080678 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Standard Bank threatens suspension unless account verification occurs within 24 hours.\
+m077437 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079359 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082282 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Updated your account information" and "Confirm account" request account verification.\
+m080135 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "IT- Desk Service Desk" requests updating the password to keep it active.\
+m082287 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082044 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Apple Account Team threatens permanent closure unless identity and payment ownership documents are provided.\
+m078737 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084547 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Login to Update Now" requests immediate login under a garbled Mail Server signature.\
+m083654 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Server host" claims email will stop working from 07/15/2020 unless upgraded.\
+m084318 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Account Suspention Notice" presents account suspension as a consequence.\
+m079996 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Our Internet Banking" claims access must be updated to prevent identity theft.\
+m080652 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083762 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082994 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091966 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089748 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080451 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Update your account information" requests account details.\
+m082067 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083130 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | Swiss Bank and American Government backing is claimed for fund distribution encouraging contact.\
+m084474 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080254 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083873 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Fidelity account reactivation requires identity verification and submission of requested information.\
+m091821 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082479 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "EMAIL SEVER WARNING" threatens closure on 26/09/2019 unless the account is updated.\
+m089086 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082701 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Action Required" and "Undelivered messages" pressure action to restore delivery.\
+m084244 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "E-Mail Support" claims blocked messages following verification failure, but the link's information requirements are unspecified.\
+m089530 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084707 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Support" claims pending message delivery requires signing in and verifying the mailbox.\
+m084117 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Support Team" requires immediate account verification before sending mail.\
+m082677 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081467 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m085052 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092567 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Win a top Sony DVD player" encourages texting a quiz answer.

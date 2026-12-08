@@ -1,0 +1,100 @@
+m081164 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088055 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE2DAY" and "dont miss out" promote an immediately available free picture.\
+m087837 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "call 08000776320 now" pressures the reader to respond quickly.\
+m087502 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089387 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084851 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081564 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "IT REMINDER" claims technical authority, while "Password Has Expired" creates pressure.\
+m079559 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081496 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Apple ID" security alert uses account locking to demand identity verification.\
+m083356 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Verify your account Immediately" demands urgent account verification.\
+m090929 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "collect your polyphonic ringtones" offers rewards for texting PASS.\
+m085081 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m085065 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081494 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084483 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "SUPP0RT ADMIN" invokes authority and requests authentication to repair a failed mailbox.\
+m086800 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080419 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090670 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m085055 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080706 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Full Contact information" explicitly requests personal details.\
+m079979 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081687 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Apple Inc." threatens ID destruction within 48 hours and demands login verification.\
+m090097 | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | "reply with your AGE and GENDER" requests personal information and age.\
+m080458 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Request To Close Your Email Address" implies impending account loss.\
+m092329 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Dear Voucher Holder" invites the reader to claim an allocated offer.\
+m081368 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079091 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088377 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Valid 12hrs only" pressures collection of a guaranteed £800 prize by phone.\
+m079955 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "USAA Security" demands an immediate update of missing contact information.\
+m086464 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092524 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092350 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079589 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "account access will remain limited" creates pressure through continued account restrictions.\
+m082115 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091574 | 0 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | "Vodafone numbers" lends authority to a £350 award obtainable through a call.\
+m082203 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "ACCOUNT DE-ACTIVATION NOTICE" threatens permanent closure unless the reader immediately cancels.\
+m091260 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "500 of CD vouchers or 125gift guaranteed" promises substantial rewards for texting.\
+m091717 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "Account Statement" offers unredeemed points with an expiration date.\
+m088400 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "service you ordered" presents a provider notification requesting a credit top-up.\
+m089459 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "chance to win a £250 cash every wk" offers prize-draw participation.\
+m081682 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092528 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Last chance" pressures the reader to claim £150 worth of discount vouchers.\
+m091492 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "Account Statement" offers unredeemed bonus points with a claim deadline.\
+m080781 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Closing of your account is been processed" threatens account loss.\
+m090701 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "FOR NOTHING" promises a £350 hotel holiday for making a call.\
+m082435 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "will no longer work 12hours" threatens imminent loss of email functionality.\
+m079407 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092341 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "won ?1,000 cash or a ?2,000 prize" promises substantial rewards for calling.\
+m085948 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m087912 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "WIN a year supply of CDs" offers prizes for entering a competition.\
+m089839 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080602 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "PayPal account" and alleged fraud support a threatening account closure notice.\
+m082116 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082340 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080327 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | "verify your email ID" within five days avoids suspension and earns free storage.\
+m080607 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | The security warning and Avast endorsement demand an immediate scan to prevent mailbox failure.\
+m080715 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" claims an incoming money transfer is temporarily held.\
+m080514 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090309 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Customer service announcement" invokes delivery-service authority to request a call.\
+m088962 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | "find out free" offers a horoscope in exchange for the reader's star sign.\
+m078957 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081161 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Administrator" invokes authority and threatens mail restrictions unless the account is revalidated.\
+m084036 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "trusted source" demands login to release withheld messages.\
+m090602 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "1st tone FREE" offers a free ringtone for replying.\
+m084717 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Rectify Your Password With" directs the reader to a password-related link.\
+m082836 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090099 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "camera/video phones for FREE" offers free phones to encourage a response.\
+m084140 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Walmart online store" and invoice details lend authority to the transaction inquiry.\
+m078558 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080883 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "ITS help desk" demands immediate completion of an Outlook authentication form.\
+m079595 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "our database" claims service authority and demands immediate Outlook account validation and updating.\
+m079984 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | The banking security notice demands account reactivation in less than 24 hours.\
+m081461 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Incoming E-Payment" uses an anticipated monetary transfer as bait.\
+m088577 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "500 pounds of genuine HMV vouchers to be won" offers a competition prize.\
+m089850 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "call now" pressures the reader to use the paid service immediately.\
+m081387 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "LinkedIn Ireland" supports the request to sign in through a link.\
+m084532 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "PARGOPOINTS (PTY) LTD" lends organizational authority to the payment demand.\
+m086558 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092044 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "final contact attempt" and expiration pressure support the purported customer claims department.\
+m089848 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "£1450 prize" is promised for calling before the specified deadline.\
+m080665 | 0 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "complete update" does not specify whether account information is involved.\
+m084372 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Alert" and "Passsword Expire" imply threatened account access.\
+m090244 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "get yours Now" pressures an immediate response to the auction advertisement.\
+m086498 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080657 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "Security Alert" claims threat-detection authority, warns of shutdown, and offers a free scan.\
+m085280 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m077807 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089034 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Motorola and SonyEricsson with B/Tooth FREE-Nokia FREE" offers free phones.\
+m084679 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082913 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "UPS My Choice" invokes delivery-service authority to encourage clicking a tracking number.\
+m090247 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Reply G now" urges an immediate paid response.\
+m077589 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081131 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "DocuSign" invokes brand authority to request email verification and account registration.\
+m083799 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080586 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "PayPaI" and "our Help Center" invoke organizational authority to encourage clicking.\
+m091481 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083790 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080907 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Bank-to-Bank Transfers: Transfer Initiated" presents an official banking notification.\
+m081179 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "USAA", "24hours", and "Sign-On" combine security authority, time pressure, and login solicitation.\
+m091810 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Your 2003 Account Statement" suggests official authority, but the message is incomplete.

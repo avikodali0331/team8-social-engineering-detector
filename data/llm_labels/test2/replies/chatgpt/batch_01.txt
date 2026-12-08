@@ -1,0 +1,25 @@
+m080240 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "immediate and continious access" + "USAA Online Team" + "follow LOGIN"\
+m083147 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "FINAL WARNING" and "today" threaten permanent loss of email data.\
+m091299 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082779 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081429 | 0 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "The Email Security Team" claims authority, but "Continue verification" does not specify what is being verified.\
+m081572 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "within the next 72hrs" + "our system" + "Verify your mailbox"\
+m081408 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Email Administrator" warns that the shutdown request will be "processed shortly".\
+m081888 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Account termination notice" threatens loss of account access.\
+m080739 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "CAPITAL ONE ONLINE NEW MESSAGE" impersonates a bank notification.\
+m081873 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "verify today" + "Bank of America Corporation" + "login" and "provide accurate information"\
+m083022 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m006776 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m085655 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m086245 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082618 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091050 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Reply or Call now" pressures the reader to respond immediately.\
+m050607 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084908 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082256 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Email Server Message" threatens blocked email access unless upgraded "within 48hrs".\
+m082657 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "FNB" and "Account Card Activation Request" impersonate a bank notice.\
+m086467 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080740 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "avoid been blocked" + "Technical services of the Capital One Bank" + "sign in"\
+m081190 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" threatens permanent account disabling "within 24hours".\
+m082085 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080563 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "password will expire in 2 days" + "IT-Service Help Desk" + "CLICK=HERE to update immediately"

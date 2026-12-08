@@ -1,0 +1,100 @@
+m083768 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082625 | 0 | 1 | 0 | 0 | 0 | 0 | ? | 0 | "using the DocuSign" notice + "do not share this email, link, or access code"
+m078718 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082834 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "our Online team" + "complete a validation task by confirming what they have on record"
+m088490 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "More exciting prizes soon" + "visit <URL>"
+m080450 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "payment notification alert from USAA"
+m081431 | 0 | ? | ? | 0 | 0 | 0 | 0 | 0 | "required to Click here to complete update" with only a county footer naming the sender
+m082641 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "UNBLOCK AND SECURE ACCOUNT" + "E-mail security server"
+m083215 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "received a file via WeTransfer" + "Will be deleted on 05th Oct"
+m091008 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Nokia 3650 video camera phone is your Call"
+m080047 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m088585 | 1 | ? | 0 | 1 | 1 | 0 | 0 | 0 | "Urgent! call" + "ABTA complimentary 4* Tenerife Holiday or £5000 cash"
+m079868 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "WhatsApp Mensagem de Voz" brand notice
+m084614 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Email Deactivation" reports a threatened state
+m083540 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Nedbank" + "your encrypted electronic statement"
+m090494 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "ur awarded either £500 CD gift vouchers" + "txt MUSIC"
+m086811 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m088480 | 0 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | "BIG BROTHER ALERT" + "selected u for 10k cash"
+m077983 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m079192 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m088982 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Update for FREE to Oranges latest colour camera mobiles"
+m084395 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "We have upgraded our servers" + "upgrade your Email" + "deleted after 24 hours"
+m088120 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "This is our final attempt to contact u"
+m081739 | ? | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "mailbox is almost full" + "Upgrade 9500GB for free"
+m082459 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m085814 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m092544 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m092442 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084363 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "will be terminated Today" + "Mailbox system"
+m083613 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "To avoid account from being shutdown" + "provider" + "Upgrade is Free"
+m080112 | 0 | 0 | 1 | 0 | 0 | ? | 0 | 0 | Form asking "First Name", "Last Name", "Date of Birth"
+m086731 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m090465 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m089686 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "won tkts to the EURO2004 CUP FINAL or £800 CASH" + "b4190604"
+m079393 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080987 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Barclay Bank Reference attached" could be brand notice or ordinary
+m082012 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m083059 | 0 | 1 | 0 | 0 | 0 | 0 | ? | 0 | "[HSBC]" + "sent by the system" + "Do NOT forward this message"
+m090636 | 1 | 0 | 0 | 0 | ? | 0 | 0 | 0 | "Call free now" + "Can't get credit? ... we will!"
+m091507 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m083121 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "we have temporarily deactivated your account"
+m081341 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Unusual debit card activity detected" reports a threatening state
+m081836 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "We discovered conflicts with your Chase Bank account"
+m084975 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m089733 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m087691 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m092216 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Ring 02073162414 now!"
+m081910 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Update Your Payment Method"
+m089262 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "2 mobile 3G Videophones R yours" + "call now!"
+m090938 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080649 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081476 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Server Message" + "request to shutdown your email ... processed shortly"
+m088466 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "get Yours Now!"
+m079530 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084123 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082888 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m092568 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m092121 | 0 | 0 | 0 | ? | ? | 0 | 0 | 0 | "won a guaranteed 32000 award or ... £1000 cash" but sender seems to ask a friend
+m089907 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m092362 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Get ur 1st RINGTONE FREE NOW!"
+m089638 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m090064 | 0 | 0 | 0 | ? | 0 | 0 | 0 | 0 | "call ... to have charges refunded" may be money as bait
+m083865 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Please DocuSign" + "VIEW COMPLETED DOCUMENT" brand notice
+m083814 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081127 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084048 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m083677 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "(7) failed email deliveries" + "click here to verify your information"
+m086868 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m079624 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m089485 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m089528 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "call now"
+m089311 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE RING TONE just text POLYS"
+m088317 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m092051 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m083941 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Server" + "created automatically by mail delivery software"
+m080860 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m092589 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Your free ringtone is waiting to be collected"
+m080924 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "SunTrust ... online banking" + "fill in your Memorable word"
+m080582 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "fill-in the correct details for verification" + "prevent this email account from terminating"
+m083210 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "disconnected from sending and receiving" + "Re-Confirm account" + "Database Monitor"
+m084690 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Action Required" with no deadline or consequence
+m092446 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m091591 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "get 1 free med. Popcorn"
+m082368 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m090475 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "offer of a Video Handset" + "Reply or call ... NOW"
+m080117 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Internal Revenue Service" + "Logon" + "Update your account information"
+m089413 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Urgent Please call" + "£5000 cash or a luxury 4* Canary Islands Holiday"
+m081240 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "validate your informations" + "account functions will be fully restored" + "The Netflix Team"
+m089511 | 0 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "Txt LOVE NAME1 NAME2 MOBNO" asks for names and a phone number
+m081233 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "IF YOU DO NOT UNBLOCK NOW" + "Mail Service Inc"
+m082013 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Would be Shutdown" reports a threatened state
+m082138 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Navy Federal Credit Union" + "STATEMENT NOTIFICATION"
+m080277 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "locked your account" + "sign in ... update your details" + "USAA"
+m088447 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m089623 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m083665 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m088136 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084705 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082966 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "verify your account immediately prior to termination" + "NetEase"
+m088293 | 1 | ? | 0 | ? | 0 | 0 | 0 | 0 | "Customer service annoncement" + "delivery waiting for you" + "call ... now"

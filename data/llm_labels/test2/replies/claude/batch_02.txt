@@ -1,0 +1,25 @@
+m078022 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084639 | ? | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "PayPal" order notice for $699.99 + "You have 10 days" to dispute, unclear if pressure
+m085203 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m086107 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084783 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m086747 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m078944 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083146 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Low quota notice" reports a state but names no consequence
+m083223 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "necessary in order to protect our customers" signed "Navy Federal Credit Union"
+m087117 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082959 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "samples, completely on the house" + "confirming this gift by clicking below"
+m084697 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" + "Authorized User Blocked" + "Temporary Suspension"
+m091237 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m092603 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081913 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "get your account back to normal as quickly as possible" + "Security Center" + "Log In"
+m080033 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080737 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Your login access has been compromised" reports a threatening state
+m087154 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084761 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079933 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "reset your account access" + "Confirm now" + "PayPal customer"
+m084726 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "package is stopped at our post" + "if shipping cost is not paid, the package will be returned"
+m083296 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "PSECU Security Assistance" brand header, no explicit warning or request
+m072834 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082769 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Unusual Signing" subject reports a state with no explicit consequence
+m089942 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

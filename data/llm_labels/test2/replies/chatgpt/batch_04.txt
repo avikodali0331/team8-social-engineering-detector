@@ -1,0 +1,25 @@
+m085744 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080929 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" claims authority and "temporarily prevented access" creates pressure.\
+m080830 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Server Message" claims authority while "cancel the request now" threatens deactivation.\
+m090827 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084151 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084028 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Emails are on hold", "Acct Team" and "Log In" establish pressure, authority and information solicitation.\
+m003934 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m087603 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084658 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Your password expires", "Mail Team" and "continue with the same password" through a link establish signals.\
+m080082 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082277 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "American Express Customer Care" uses claimed authority to request a review of details.\
+m082709 | 0 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "The Email Team" claims authority; "Continue Account Maintenance" leaves the information requested unclear.\
+m089689 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m030816 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082301 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "24 Hours", "Webmail account team" and "Validate your Email and Password" establish all three signals.\
+m082947 | 1 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Payment Was Declined" creates pressure, but "TDS" leaves the sender's claimed authority unclear.\
+m081886 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "48hrs", "deleted from our system" and "Verify" invoke urgency, account administration authority and verification.\
+m080686 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Activate it again" implies restricted access, while "PayPaI" and "Log In and confirm" establish other signals.\
+m081336 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083966 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082322 | 0 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "Card Membership" invokes issuer authority; "filling out the Form" does not specify the information required.\
+m070518 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081352 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Will be deleted on 9 april" creates deadline pressure within a purported WeTransfer download notice.\
+m086927 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080088 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Fully restored once", "JPMorgan Chase" and "Upgrade Account" establish conditional access, claimed authority and information solicitation.

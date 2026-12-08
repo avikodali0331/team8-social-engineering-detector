@@ -1,0 +1,100 @@
+m079603 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Click here to proceed with your Email update" requests an account update.\
+m037434 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084584 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Coinbase" claims authority and requires account validation.\
+m084802 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091864 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081881 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081144 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Cpanel Team" threatens imminent account expiration and requests reactivation through a link.\
+m083061 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Domain Admin provider" threatens deactivation and demands "UPDATE SETUP NOW."\
+m085506 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090584 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "786 unredeemed points" are offered for claiming before an expiration date.\
+m085869 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092142 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080599 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089279 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Sex 2nite" and "Txt ENTRY ... now" encourage immediate action.\
+m082873 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080475 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" impersonates an organization and instructs the reader to log on.\
+m083484 | 0 | ? | 1 | 0 | 0 | 0 | 0 | 0 | References to customer records and legislation imply authority while requesting updated contact details.\
+m080120 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081991 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Security Alert" invokes banking authority and requires verification before continued service.\
+m088530 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Text PICS to 89555 now" pressures immediate action.\
+m081755 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "RE-VALIDATE YOUR EMAIL ADDRESS" threatens deactivation without verification.\
+m080992 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Email Team" requires quick email verification and upgrading.\
+m082396 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Administrator" threatens wallet access and data loss unless the software is updated.\
+m082327 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Support - AppleID" requests login and information updates "as soon as possible."\
+m088329 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "500 free text msgs" are offered in exchange for texting.\
+m089272 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "3 FREE TAROT TEXTS" and "Find out ... now" encourage immediate participation.\
+m084539 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | The automated banking notice threatens suspension, but "restore your account" leaves information submission unclear.\
+m081280 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Technical Support" threatens account closure within 24 hours unless usage is renewed.\
+m082437 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Server Message" claims administrative authority over unsynchronized emails.\
+m081700 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092447 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Customer service announcement from PREMIER" invokes organizational authority.\
+m080746 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Account Locked" threatens restricted access while "USAA" requires verification.\
+m089357 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | The Nokia phone and camcorder offer encourages replying or calling for delivery.\
+m085494 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088639 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080193 | 0 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "Security Update Notice" claims security authority, but "Review your account" does not explicitly request information.\
+m081757 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Unlimited space ... for free" attracts clicks while threatened mail disruption pressures upgrading.\
+m086408 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083682 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m078785 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079027 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081846 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088912 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | A "guaranteed £1000 cash or a £2000 prize" requires only a claim call.\
+m080714 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Account Locked - Urgent Action Required" explicitly pressures action.\
+m081439 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Server Message" reports bounced emails and instructs the reader to update their account.\
+m082487 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Will no longer work 12hours from" establishes a service termination deadline.\
+m080994 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m087758 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080603 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Need a little more information about your account or latest transactions" requests sensitive details.\
+m080356 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091653 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m085624 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084702 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Update Information Now" urgently requests updated billing information.\
+m080106 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Mail Notification Team" requests signing back in through a link.\
+m082189 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "PayPal" threatens limited account use unless expired card information is updated.\
+m083976 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Dispatch Confirmation" presents an official merchant notification encouraging order review.\
+m082114 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Enter your PIN" and "Enter your user number" request credentials.\
+m084511 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m085872 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m087933 | 0 | 0 | 1 | 1 | 1 | 0 | 0 | 0 | Providing a name and address supposedly guarantees a completely free week of accommodation.\
+m054516 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m085102 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082057 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Outlook web app for Staff" invokes institutional authority to encourage service migration.\
+m080302 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Verify and upgrade your account within 24hrs" threatens deactivation.\
+m083547 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Highly Important" and "Emergency" frame the outbreak notification as requiring immediate attention.\
+m088202 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089473 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Awarded £50 to Play" offers gaming credit and a chance to win cash.\
+m079014 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091262 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Urgent!" demands a call to collect a complimentary luxury holiday or 10,000 cash.\
+m084652 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m087853 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "£1000 prize GUARANTEED" encourages a claim call within 12 hours.\
+m080072 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Apple account unusual sign-in activity" impersonates a branded security alert.\
+m080129 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Capital One" claims suspended access and requests login to update account information.\
+m084155 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Mail Client Support Team" pressures link use through a stated 72-hour validity restriction.\
+m085172 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082924 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Mail Server" claims administrative authority and threatens data loss or permanent account shutdown.\
+m083586 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "0nline Team" claims authority when reporting potentially unauthorized account activity.\
+m083633 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084297 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090100 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Leave msg 2day wiv ur area" requests location information within a deadline.\
+m084582 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Account Verification Request" explicitly requests account verification.\
+m088300 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | A correct texted answer earns entry into a £100 gift voucher draw.\
+m083042 | 0 | 0 | ? | 1 | 0 | 0 | 0 | 0 | Pending payment notices bait portal access, but "Proceed Message Portal" does not explicitly require login.\
+m086214 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081502 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Urgently required" and permanent account deactivation pressure use of the scanner.\
+m084200 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Account team" demands account confirmation within 12 hours to avoid deactivation.\
+m082430 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081205 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Customer Service" and "Fraud Information Center" encourage signing on and updating account information.\
+m091156 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083604 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "WeTransfer" claims file delivery authority and specifies a download expiration date.\
+m081624 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m085181 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080589 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Tech Team" withholds pending emails until the reader follows a link to log in.\
+m080146 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Upgrade Now" threatens disrupted email reception unless storage is increased.\
+m081978 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | The obfuscated Apple ID payment notification requests verification of account information through an attachment.\
+m085911 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m086219 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081714 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082146 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "New Payment Transfer" uses an incoming payment as bait.\
+m079344 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

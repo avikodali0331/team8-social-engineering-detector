@@ -1,0 +1,100 @@
+m081433 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084558 | ? | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Urgent" has no deadline or consequence. "Server Update Notification" implies IT but names no org
+m082722 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m091633 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "claim your guaranteed £1000 CASH" + "NOW"
+m083739 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Last Warning your response is Needed"
+m083926 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083987 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Microsoft 365 account" sign-in page + "Sign in with a security key"
+m081113 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080209 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082738 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Uber account has been blocked" + "check your payment details"
+m083376 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "To avoid interruption" + "Amazon Prime Team" + "update your payment information"
+m089633 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT" + "final attempt" + "£1,500 Bonus Caller Prize"
+m085189 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083720 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "PayPal" + "Fecharemos sua conta após 1 dia (24 horas)"
+m083086 | 1 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "We Blocked This Transaction" reports a block. The unnamed "We" implies a payment provider
+m079673 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Office Messaging" + "CLICK HERE To Perform your updates"
+m081267 | 1 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "cannot be used until you verify it" with the account provider unnamed
+m082695 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m089108 | 0 | 0 | ? | ? | 0 | 0 | 0 | 0 | "gotto <URL> login" gives a code. "inclusive text credits" may not be a gift
+m087979 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083475 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "The $11500 has been credited to your account"
+m080121 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Dropbox" + "Login with your email and password"
+m079845 | 1 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "sign these at your earliest convenience" + unclear brand use "via Google secure"
+m088416 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Call 09094646899 now"
+m082068 | 0 | ? | ? | 0 | 0 | 0 | 0 | 0 | "Absa" security page text. "You have to enter" password characters in an example
+m089639 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "T-Mobile customer" + "FREE CAMERA PHONE" + "Offer ends 28thFeb"
+m091208 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084293 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Call 1-844-505-2993" under "your Netflix membership"
+m080123 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | Bank-style "Dear Member" + "Online Security Guarantee" upgrade notice
+m084711 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | Brand notice "Receipt for Your Payment to FTX"
+m086347 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084377 | 0 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "Activate your account ( <URL> )" may or may not mean logging in
+m078073 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m089244 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "awarded a FREE mini DIGITAL CAMERA, just reply SNAP"
+m090896 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Missed call alert" implies a network operator but names none
+m083480 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082280 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Email Administrator" + "request to shutdown your email... processed shortly"
+m091652 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "won a £2000 prize GUARANTEED" + "Valid 12hrs only"
+m083975 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081284 | 1 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "Upgrade your mailbox" + "within 24hrs" + unnamed mailbox admin
+m089819 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084360 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "E-mail Notice" implies an email system but names no org
+m089857 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Dear Voucher Holder, To claim this weeks offer"
+m081892 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Sincerely, PayPaI" + "your account's issue"
+m079924 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Dear USAA Member" + "please complete the process" for the account upgrade
+m080053 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Zimbra" + "update and verify your account" + "only 12 hours"
+m084970 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090141 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "won a £800 prize GUARANTEED" + "Valid12hrs only"
+m082008 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079705 | 0 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" + "Account Information Update" with no explicit request
+m082050 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "customers security desk" + "some issue with your profile"
+m079104 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m092041 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082242 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Please Update Your Payment Method Now"
+m087037 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081801 | 0 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "strongly encourage you to verify" + unnamed mail provider
+m083846 | ? | 1 | 0 | 0 | 0 | 0 | 0 | 0 | Obfuscated "PayPal" + "raised a security flag" with no explicit consequence
+m085214 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082056 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082491 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | E-sign service style "our Support Center" with no brand named
+m090728 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Win a £1000 cash prize" is a chance, not a certain gain
+m083742 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090862 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE entry into our £250 weekly competition" + "NOW"
+m089017 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "WON a £2000 Bonus Caller prize" + "Call ASAP"
+m083386 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Verify ownership of your account now"
+m088941 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Chat NOW 09099726481"
+m086064 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083712 | 1 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Email Account Blocked" with the provider unnamed
+m084856 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m088166 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082629 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090538 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Win the newest Harry Potter... reply HARRY" is a chance only
+m091142 | 0 | 0 | 0 | ? | 0 | 0 | 0 | 0 | "free calling to 08719839835" may be bait or just service terms
+m083372 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "PayPal" + "cannot Receive payments" + "restore my account" link
+m088597 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090784 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m085154 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080303 | 1 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "email account has been temporarily suspended" with the provider unnamed
+m087832 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "You have won a £2,000 price! To claim, call"
+m091876 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "entitled to 5000 pounds in compensation" + "reply with CLAIM"
+m081482 | 0 | 0 | ? | 0 | 0 | 0 | 0 | 0 | Footer says "sign in with your Αpple ID and password" as a conditional instruction
+m082761 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m078810 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m089172 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Urgent! call" + "Tenerife Holiday or £10,000 cash await collection"
+m089073 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083802 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084408 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "undelivered emails to your mailbox" implies a mail system but names no org
+m087025 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m078933 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079971 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "USAA Credit/Debit Card Number" + "Card Security Code (CVV)" + "PIN"
+m080564 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084575 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m089525 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080221 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | Brand notice "Parcel from DHL EXPRESS"
+m088834 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080058 | 0 | ? | ? | 0 | 0 | 0 | 0 | 0 | "ITS HELPDESK: WEBMAIL ACCOUNT GENERAL SURVEY" may imply a request for details
+m090230 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079492 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m087936 | 0 | ? | 0 | 1 | 1 | 0 | 0 | 0 | "selected to receive a $350 award" + "call quoting claim code" + unclear "Voda"
+m080028 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

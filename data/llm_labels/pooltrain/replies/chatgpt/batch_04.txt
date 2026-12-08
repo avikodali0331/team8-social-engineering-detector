@@ -1,0 +1,100 @@
+m081433 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084558 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Urgent" pressures attention to the server update.\
+m082722 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091633 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "NOW" pressures immediate action to claim guaranteed £1000 cash or a £2000 gift.\
+m083739 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Last Warning" pressures the reader to respond.\
+m083926 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083987 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Microsoft 365 account" establishes authority, while "Sign in with a security key" requests credentials.\
+m081113 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080209 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082738 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Uber account has been blocked" creates authoritative pressure to check payment details.\
+m083376 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Avoid interruption" pressures payment information verification under the obfuscated Amazon Prime Team identity.\
+m089633 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT" and "final attempt" pressure a call to collect an implausibly easy £1,500 prize.\
+m085189 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083720 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | PayPal claims authority and threatens permanent account closure within 24 hours.\
+m083086 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "We Blocked This Transaction" reports a consequential restriction.\
+m079673 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Office Messaging" claims authority and requests a mailbox update through "CLICK HERE."\
+m081267 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Account cannot be used" pressures account verification through a link.\
+m082695 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089108 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Login 3qxj9" directs the reader to authenticate through a link.\
+m087979 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083475 | 0 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | OneDrive branding accompanies an apparent windfall of $11500 credited to the reader's account.\
+m080121 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Dropbox branding supports the request to "Login with your email and password."\
+m079845 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Google secure" lends authority, while "earliest convenience" pressures the reader to sign.\
+m088416 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Call 09094646899 now" pressures immediate engagement with the paid service.\
+m082068 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089639 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | T-Mobile offers a "FREE CAMERA PHONE" for loyalty, with an expiration date encouraging calls.\
+m091208 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084293 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Part of your Netflix membership" gives authority to the telephone contact request.\
+m080123 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Online Security Guarantee" and "Dear Member" frame an official account upgrade notice.\
+m084711 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Receipt for Your Payment to FTX" suggests an official notice without clearly identifying its sender.\
+m086347 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084377 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Activate your account" directs the reader through an account authentication link.\
+m078073 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089244 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE mini DIGITAL CAMERA" incentivizes replying SNAP to collect a prize.\
+m090896 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083480 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082280 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Email Administrator" claims authority and warns that account shutdown will occur shortly.\
+m091652 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Valid 12hrs only" pressures a call to claim a guaranteed £2000 prize.\
+m083975 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081284 | 1 | 0 | ? | 1 | 0 | 0 | 0 | 0 | "Within 24hrs" threatens deactivation; a free mailbox data upgrade is offered without specifying required information.\
+m089819 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | LookAtMe! claims an official purchase relationship to solicit another video submission.\
+m084360 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089857 | 0 | 0 | 0 | ? | 0 | 0 | 0 | 0 | "Voucher Holder" and "claim this weeks offer" leave unclear whether the benefit is free or discounted.\
+m081892 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Sincerely, PayPaI" lends authority to the account issue and attachment request.\
+m079924 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Dear USAA Member" establishes authority and requests completion of an account security update.\
+m080053 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Zimbra security warning gives "only 12 hours" to sign in, update and verify the account.\
+m084970 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090141 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT" and "Valid12hrs only" pressure a call to claim a guaranteed £800 prize.\
+m082008 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079705 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" presents an official account security safeguard notice.\
+m082050 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Customers security desk" claims official authority when reporting a profile issue.\
+m079104 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092041 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082242 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Update Your Payment Method Now" pressures immediate submission of payment information.\
+m087037 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081801 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "No longer able to verify your identity" presents an authoritative security problem and requests verification.\
+m083846 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | Obfuscated PayPal branding supports an official-sounding account security warning.\
+m085214 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082056 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082491 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Support Center" and "EnvelopeActivation" frame an official document-signing request.\
+m090728 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Win a £1000 cash prize" offers a potential reward rather than guaranteed winnings.\
+m083742 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090862 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE entry" offers a competition incentive and "NOW" pressures an immediate text.\
+m089017 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT" and "ASAP" pressure a call to collect a £2000 prize.\
+m083386 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Verify ownership of your account now" pressures immediate account authentication.\
+m088941 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "B4 I have 2 go back" and "Chat NOW" pressure immediate paid contact.\
+m086064 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083712 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Email Account Blocked" reports a consequential account restriction.\
+m084856 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088166 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082629 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090538 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Win" the Harry Potter book incentivizes replying and answering competition questions.\
+m091142 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Free calling" offers a benefit to encourage contacting the dating service.\
+m083372 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | PayPal claims payment restrictions and directs the reader through an account restoration link.\
+m088597 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090784 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m085154 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080303 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Email account has been temporarily suspended" reports a consequential account restriction.\
+m087832 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Won a £2,000 price" promises a substantial reward for calling.\
+m091876 | 0 | 0 | 0 | 1 | ? | 0 | 0 | 0 | "Maybe entitled to 5000 pounds" offers money, but compensation eligibility makes the promised gain uncertain.\
+m081482 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082761 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m078810 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089172 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Urgent" pressures a call to collect a complimentary holiday or £10,000 cash.\
+m089073 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083802 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084408 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Undelivered emails to your mailbox" uses interrupted email delivery to encourage clicking.\
+m087025 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m078933 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079971 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | USAA-branded fields request security answers, card numbers, CVV, PIN and email address.\
+m080564 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084575 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089525 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Get the crazy frog sound now" encourages immediate action through paid text codes.\
+m080221 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Parcel from DHL EXPRESS" presents a branded parcel notification.\
+m088834 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080058 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "ITS HELPDESK" lends official authority to a webmail account survey.\
+m090230 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079492 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m087936 | 0 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | Voda-associated selection promises a $350 award for matching digits and making a call.\
+m080028 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

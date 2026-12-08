@@ -1,0 +1,25 @@
+m084081 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Will Expires Tomorrow" + "Web App Support" + "Click On Keep Current Password"
+m084309 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082519 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Absa NotifyME Technical Issue" brand notice with no request
+m006059 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081383 | 1 | ? | ? | 1 | 0 | 0 | 0 | 0 | "upgrade your account now" + "Email Storage Alert" + "15GB free"
+m080217 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082001 | 1 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "to avoid mail malfunction" + "mail server" + "Password confirmation is required"
+m082996 | 1 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "stopped processing incoming emails" + "Update <EMAIL> Here"
+m086880 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084326 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "trouble with your billing information" states a problem but gives no clear consequence
+m082022 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "MailBox De-activation" + "E-mail Server Admin" + "verify your account"
+m000366 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079669 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Your USAA Account" brand notice with no request
+m082661 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083219 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Support Department" + "network administrator" server notice
+m086031 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m028189 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080470 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "mailbox quota is full" + "Mail Administrator" + "complete the required details"
+m081005 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "will be Blocked" + "Account Service" + "verify your account"
+m081406 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Final Warning: Account De-activation Notice"
+m081409 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Incoming E-Payment Is Pending" offers money as bait
+m084211 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "G-Squad" renewal notice with no request
+m080898 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m088781 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m008304 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

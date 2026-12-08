@@ -1,0 +1,100 @@
+m083768 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082625 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m078718 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082834 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Our Online team" claims authority and requests confirmation of information on record.\
+m088490 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | "More exciting prizes soon" encourages visiting the link, though no personal details are requested.\
+m080450 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Payment notification alert from USAA" invokes banking authority to encourage opening the attachment.\
+m081431 | 0 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "Complete update" does not specify whether account information must be entered.\
+m082641 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "UNBLOCK AND SECURE ACCOUNT" invokes account restriction and claimed "E-mail security server" authority.\
+m083215 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Will be deleted on 05th Oct" creates a deadline under WeTransfer's claimed authority.\
+m091008 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Close 300603" sets a deadline for claiming an expensive Nokia phone by calling.\
+m080047 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088585 | 1 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | "Urgent" and "ABTA complimentary 4\* Tenerife Holiday or £5000 cash" combine pressure, authority and extravagant rewards.\
+m079868 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "WhatsApp Mensagem de Voz" presents an apparent official voice-message notification.\
+m084614 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Email Deactivation" signals a threatening account consequence.\
+m083540 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | Nedbank's claimed electronic statement encourages opening an attachment.\
+m090494 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "£500 CD gift vouchers" and free prize-draw entry are offered for texting MUSIC.\
+m086811 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088480 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Selected u for 10k cash or #150 voucher" promises an extravagant reward for calling.\
+m077983 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079192 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088982 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Update for FREE" offers a mobile upgrade to encourage calling.\
+m084395 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Claimed server administrators require an email upgrade through a link before deletion "after 24 hours".\
+m088120 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Final attempt to contact u" pressures the reader to text CHAT.\
+m081739 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Mailbox is almost full" pressures acceptance of an implausible "9500GB for free" upgrade.\
+m082459 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "Free evaluation" encourages downloading, while the electronic statement claims financial-service authority.\
+m085814 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092544 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092442 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084363 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Mailbox system" claims authority and threatens termination "Today" unless the reader responds.\
+m083613 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | Claimed provider threatens account shutdown and offers a free storage upgrade.\
+m080112 | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | "First Name", "Last Name" and "Date of Birth" request personal information revealing age.\
+m086731 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090465 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Don't miss the weekend's fun" pressures the reader to call.\
+m089686 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Won tkts to the EURO2004 CUP FINAL or £800 CASH" promises substantial rewards for calling.\
+m079393 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080987 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Barclay Bank Reference attached" presents an apparent bank document notification.\
+m082012 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083059 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Sent by the system" claims authority to encourage moving and delivering messages.\
+m090636 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Call free now" pressures immediate contact about obtaining credit.\
+m091507 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083121 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "We have temporarily deactivated your account" claims administrative authority and threatens account access.\
+m081341 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Unusual debit card activity detected" presents a threatening financial security alert.\
+m081836 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "We discovered conflicts with your Chase Bank account" invokes banking authority and account concerns.\
+m084975 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089733 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m087691 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092216 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Ring 02073162414 now" pressures immediate calling.\
+m081910 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Update Your Payment Method" requests payment information.\
+m089262 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "2 mobile 3G Videophones R yours" promises valuable prizes and demands calling "now".\
+m090938 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080649 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081476 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Server Message" claims administrative authority and threatens email shutdown "shortly".\
+m088466 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Txt word:START" and "get Yours Now" encourage immediate participation.\
+m079530 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084123 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082888 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092568 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092121 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Guaranteed 32000 award or maybe even £1000 cash" promises a substantial reward for calling.\
+m089907 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092362 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Get ur 1st RINGTONE FREE NOW" offers a gift and urges immediate reply.\
+m089638 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090064 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083865 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Your document has been completed" uses DocuSign's claimed authority to encourage viewing.\
+m083814 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081127 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084048 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083677 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Failed email deliveries create pressure while claimed mail administrators request verification of information.\
+m086868 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079624 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089485 | 0 | 0 | 0 | ? | 0 | 0 | 0 | 0 | "FreeMsg" may describe the message rather than the offered Christmas tones.\
+m089528 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Call now" pressures immediate participation in the reality show opportunity.\
+m089311 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE RING TONE" offers a reward for texting POLYS.\
+m088317 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092051 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083941 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Mail delivery software" claims system authority and reports messages withheld pending approval.\
+m080860 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092589 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Your free ringtone" offers a reward for texting the supplied code MIX.\
+m080924 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | SunTrust claims banking authority and requests sign-in and the reader's "Memorable word".\
+m080582 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Claimed account administration requests verification details to prevent account termination.\
+m083210 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Database Monitor" claims authority and requests account reconfirmation to reverse disconnection.\
+m084690 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Action Required" implies obligation but specifies neither a deadline nor a consequence.\
+m092446 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091591 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "4-7/12" limits the offer of "1 free med. Popcorn".\
+m082368 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090475 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Reply or call 08000930705 NOW" pressures immediate contact.\
+m080117 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Internal Revenue Service" claims government authority and requests login and account information updates.\
+m089413 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Urgent" and "£5000 cash or a luxury 4\* Canary Islands Holiday" pressure collection of extravagant rewards.\
+m081240 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "The Netflix Team" requests information validation to restore restricted account functions.\
+m089511 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Txt LOVE NAME1 NAME2 MOBNO" requests names and a mobile number.\
+m081233 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "IF YOU DO NOT UNBLOCK NOW" creates pressure under claimed Mail Service Inc authority.\
+m082013 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Would be Shutdown As Requested" threatens shutdown.\
+m082138 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | Navy Federal Credit Union's claimed "STATEMENT NOTIFICATION" encourages clicking.\
+m080277 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | USAA claims authority, threatens continued account locking, and requests sign-in and updated details.\
+m088447 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089623 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083665 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Import Manager" and "Nautril Holdings" lend organizational authority to the attached order request.\
+m088136 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084705 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "MCFT Trading LLC" and "Get your files" present a company-associated file notification.\
+m082966 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | NetEase claims service authority and demands account verification "immediately prior to termination".\
+m088293 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Customer service annoncement" claims official authority and requests calling "now" to arrange delivery.

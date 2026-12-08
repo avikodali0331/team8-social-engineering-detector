@@ -11,6 +11,8 @@ left blank for a person.
 Subcommands
   batches    split a CSV (msg_id, text) into paste-ready batch files (guide included),
              plus short project instructions to paste into each app once
+  collect    clipboard helper: puts each batch on the clipboard and saves the reply you copy
+             as replies/<app>/batch_NN.txt (no saving or renaming by hand)
   parse      check the saved replies and turn them into <run>/<app>.jsonl
   merge      combine both apps -> consensus.csv (+ per-app label CSVs) and
              review.csv (rows a person must decide; --exclude drops the blind-check set)
@@ -26,6 +28,8 @@ Workflow for one set (see CLAUDE.md for the full labeling plan):
      instructions (strongest model; memory and custom instructions off).
   3. For every <run>/batches/batch_NN.txt: new chat in the project, paste the file,
      save the reply as <run>/replies/claude/batch_NN.txt (and replies/chatgpt/).
+     Or run `collect --run ... --app claude`: it puts the next batch on the clipboard, you paste it
+     into a new chat and click the reply's Copy button, and it saves the reply under the right name.
   4. parse --run ... ; redo any batch it lists, save over the reply, parse again.
   5. merge --input X.csv --run ...
 
@@ -37,6 +41,7 @@ import hashlib
 import json
 import re
 import sys
+import time
 from pathlib import Path
 
 import pandas as pd
@@ -204,6 +209,153 @@ def cmd_parse(args):
             print("  " + t)
     else:
         print("\nAll batches parsed cleanly. Next: merge.")
+
+
+# ------------------------------------------------------------------ collect
+REPLY_ID = re.compile(r"^[\s`*\[|]*(m\d{6})[\]\s*]*\|", re.MULTILINE)  # also table rows: "| m000001 | 1 | ..."
+
+
+class Clipboard:
+    """Unicode plain-text clipboard through the Windows API (ctypes, standard library). tkinter's clipboard
+    is not used: other apps can only read it while tkinter's event loop is running."""
+    CF_UNICODETEXT, GMEM_MOVEABLE = 13, 0x0002
+
+    def __init__(self):
+        if sys.platform != "win32":
+            sys.exit("collect needs Windows (it uses the Windows clipboard); save replies by hand instead")
+        import ctypes
+        from ctypes import wintypes
+        self.ctypes = ctypes
+        self.user32, self.kernel32 = ctypes.WinDLL("user32"), ctypes.WinDLL("kernel32")
+        self.user32.OpenClipboard.argtypes = [wintypes.HWND]
+        self.user32.GetClipboardData.restype = wintypes.HANDLE
+        self.user32.SetClipboardData.argtypes = [wintypes.UINT, wintypes.HANDLE]
+        self.user32.SetClipboardData.restype = wintypes.HANDLE
+        self.kernel32.GlobalAlloc.argtypes = [wintypes.UINT, ctypes.c_size_t]
+        self.kernel32.GlobalAlloc.restype = wintypes.HGLOBAL
+        self.kernel32.GlobalLock.argtypes = [wintypes.HGLOBAL]
+        self.kernel32.GlobalLock.restype = wintypes.LPVOID
+        self.kernel32.GlobalUnlock.argtypes = [wintypes.HGLOBAL]
+
+    def _open(self):
+        for _ in range(20):  # another app may hold the clipboard for a moment
+            if self.user32.OpenClipboard(None):
+                return
+            time.sleep(0.05)
+        raise OSError("could not open the clipboard")
+
+    def get(self) -> str:
+        self._open()
+        try:
+            handle = self.user32.GetClipboardData(self.CF_UNICODETEXT)
+            if not handle:  # empty, or not text (e.g. an image)
+                return ""
+            ptr = self.kernel32.GlobalLock(handle)
+            try:
+                return self.ctypes.wstring_at(ptr)
+            finally:
+                self.kernel32.GlobalUnlock(handle)
+        finally:
+            self.user32.CloseClipboard()
+
+    def set(self, text: str):
+        data = self.ctypes.create_unicode_buffer(text)
+        handle = self.kernel32.GlobalAlloc(self.GMEM_MOVEABLE, self.ctypes.sizeof(data))
+        ptr = self.kernel32.GlobalLock(handle)
+        self.ctypes.memmove(ptr, data, self.ctypes.sizeof(data))
+        self.kernel32.GlobalUnlock(handle)
+        self._open()
+        try:
+            self.user32.EmptyClipboard()
+            if not self.user32.SetClipboardData(self.CF_UNICODETEXT, handle):
+                raise OSError("could not set the clipboard")
+        finally:
+            self.user32.CloseClipboard()
+
+
+def match_batch(text: str, batches: dict):
+    """(batch name, ids found) for the batch whose msg_ids the copied reply contains most, or (None, ids)."""
+    ids = set(REPLY_ID.findall(text))
+    overlap = {name: len(ids & set(b)) for name, b in batches.items()}
+    best = max(overlap, key=overlap.get)
+    return (best if overlap[best] else None), ids
+
+
+def cmd_collect(args):
+    run = Path(args.run)
+    meta = json.loads((run / "run_meta.json").read_text(encoding="utf-8"))
+    batches = meta["batches"]
+    folder = run / "replies" / args.app
+    folder.mkdir(parents=True, exist_ok=True)
+
+    def problems(name):
+        path = folder / f"{name}.txt"
+        if not path.exists():
+            return ["no reply saved yet"]
+        return parse_reply(path.read_text(encoding="utf-8"), batches[name])[1]
+
+    pending = [name for name in batches if problems(name)]
+    if not pending:
+        print(f"{args.app}: every batch already has a clean reply. Next: parse.")
+        return
+    clip = Clipboard()
+
+    def prompt_of(name):
+        return (run / "batches" / f"{name}.txt").read_text(encoding="utf-8")
+
+    def offer(name):
+        prompt = prompt_of(name)
+        clip.set(prompt)
+        print(f"\n{name} is on the clipboard ({len(batches[name])} messages). Paste it into a NEW chat in the "
+              f"{args.app} Project, wait for the full reply, then click the reply's Copy button.")
+        return prompt
+
+    print(f"{args.app}: {len(pending)} of {len(batches)} batches to do. Ctrl+C stops; run again to resume.")
+    last = offer(pending[0])
+    try:
+        while pending:
+            time.sleep(0.5)
+            text = clip.get()
+            if not text or text == last:
+                continue
+            last = text
+            if "<guide>" in text:  # a batch prompt, not a reply
+                continue
+            name, ids = match_batch(text, batches)
+            if name is None:
+                if ids:
+                    print("  copied text has msg_ids from no batch of this run; ignored")
+                continue
+            path = folder / f"{name}.txt"
+            old = path.read_text(encoding="utf-8") if path.exists() else ""
+            old_clean = bool(old) and not problems(name)
+            old_ids = set(REPLY_ID.findall(old))
+            if old and not old_clean and not (ids & old_ids):
+                text = old.rstrip("\n") + "\n" + text  # the rest of a reply split over several messages
+                print(f"  {name}: added {len(ids)} lines to the {len(old_ids)} saved before")
+            left = parse_reply(text, batches[name])[1]
+            if old_clean and left:
+                print(f"  {name}: already has a clean reply; this incomplete copy was not saved")
+                continue
+            if old_clean:  # a redo: keep the earlier reply next to it
+                path.with_name(f"{name}.prev.txt").write_text(old, encoding="utf-8")
+            path.write_text(text, encoding="utf-8")
+            if left:
+                print(f"  {name}: saved, but not complete: " + "; ".join(left))
+                print("  If the app stopped early, ask it to continue and copy the rest; "
+                      "otherwise redo the batch in a new chat (it is on the clipboard again).")
+                last = prompt_of(name)
+                clip.set(last)
+                continue
+            print(f"  {name}: saved {path} ({len(batches[name])}/{len(batches[name])} messages)")
+            if name in pending:
+                pending.remove(name)
+            if pending:
+                last = offer(pending[0])
+    except KeyboardInterrupt:
+        print(f"\nStopped. {len(pending)} batches left; run collect again to resume.")
+        return
+    print(f"\n{args.app}: all batches saved. Next: collect --app for the other app, then parse.")
 
 
 # ------------------------------------------------------------------ merge
@@ -439,6 +591,11 @@ def main():
     p.add_argument("--size", type=int, default=BATCH_SIZE, help=f"messages per batch (default {BATCH_SIZE})")
     p.add_argument("--force", action="store_true", help="remake batches in an existing run folder")
     p.set_defaults(func=cmd_batches)
+
+    p = sub.add_parser("collect", help="clipboard helper: batch to clipboard, copied reply saved by name")
+    p.add_argument("--run", required=True)
+    p.add_argument("--app", required=True, choices=APPS)
+    p.set_defaults(func=cmd_collect)
 
     p = sub.add_parser("parse", help="check saved replies, write <app>.jsonl")
     p.add_argument("--run", required=True)

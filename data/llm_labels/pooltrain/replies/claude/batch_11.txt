@@ -1,0 +1,100 @@
+m081164 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m088055 | ? | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE2DAY" pic for "Txt PIC", "dont miss out" may or may not be a deadline
+m087837 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "call 08000776320 now"
+m087502 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m089387 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084851 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081564 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "IT REMINDER" + "Password Has Expired"
+m079559 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081496 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Apple ID... has been locked" + "you must verify your identity"
+m083356 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Verify your account Immediately!!"
+m090929 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Text PASS... to collect your polyphonic ringtones"
+m085081 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m085065 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081494 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084483 | ? | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "SUPP0RT ADMIN" + "Re-authenticate your session", "failed mailbox" unclear as pressure
+m086800 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080419 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090670 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m085055 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080706 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "contact DHL Delivery Service with your Full Contact information"
+m079979 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081687 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Apple Inc." + "expires in less than 48 hours" + "log in to verify"
+m090097 | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | "reply with your AGE and GENDER"
+m080458 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Request To Close Your Email Address" threatens closure
+m092329 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Dear Voucher Holder, 2 claim this weeks offer"
+m081368 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079091 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m088377 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "won a £800 prize GUARANTEED" + "Valid 12hrs only"
+m079955 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "USAA Security" + "quick update with immediate response"
+m086464 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m092524 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m092350 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079589 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "account access will remain limited until... resolved"
+m082115 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m091574 | 0 | ? | 0 | 1 | 1 | 0 | 0 | 0 | "selected to receive a £350 award" for a call, unclear if speaking for "Vodafone"
+m082203 | 1 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "ACCOUNT DE-ACTIVATION NOTICE" + "closed permanently", provider only implied by URL
+m091260 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "awarded 500 of CD vouchers or 125gift guaranteed"
+m091717 | 1 | ? | 0 | 1 | 0 | 0 | 0 | 0 | "800 un-redeemed S.I.M. points" + "Expires", "Account Statement" with no named org
+m088400 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m089459 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "chance to win a £250 cash every wk"
+m081682 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m092528 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Last chance 2 claim ur £150 worth of discount vouchers" + "now"
+m091492 | 1 | ? | 0 | 1 | 0 | 0 | 0 | 0 | "786 unredeemed Bonus Points. To claim call" + "Expires"
+m080781 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Closing of your account is been processed"
+m090701 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "selected to stay... FOR NOTHING! Holiday valued at £350"
+m082435 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "will no longer work 12hours from"
+m079407 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m092341 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "You have won 1,000 cash or a 2,000 prize"
+m085948 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m087912 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "WIN a year supply of CDs" + "enter our £100 Weekly draw"
+m089839 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080602 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Your account has been closed" + "PayPal account"
+m082116 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Incoming mails on pending" may imply a consequence
+m082340 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "The IT department will be performing system maintenance", no request
+m080327 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | "verify your email ID" + "blocked... within 5days" + "1000Megs free"
+m080607 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "you must run an email scan now, else your mailbox will crash"
+m080715 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" + "A money transfer has just been sent"
+m080514 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Cyberoam Anti Virus has found Infected Attachment", notice with no request
+m090309 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Customer service announcement" with no named org
+m088962 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "2 find out free, txt HORO"
+m078957 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081161 | 1 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "may not be able to send or receive" + "Re-Validate", "Administrator" only implied as sender
+m084036 | 1 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "Mails will remain pending till proper action" + "Logon", "trusted source" vague
+m090602 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "1st tone FREE and 6 more when u join"
+m084717 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Rectify Your Password With <URL>"
+m082836 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090099 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Update to latest Orange camera/video phones for FREE"
+m084140 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | payment receipt "Walmart online store" + "Issues with this transaction?"
+m078558 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080883 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "ITS help desk ADMIN TEAM" + "authentication form" + "update immediately"
+m079595 | 1 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "immediately validate" + "update your Outlook Email Account", "our database" vague
+m079984 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "Online Banking account" + "less than 24 hours", reactivate may mean login
+m081461 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Incoming E-Payment Notification"
+m088577 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "500 pounds of genuine HMV vouchers to be won"
+m089850 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "call now"
+m081387 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "LinkedIn" + "Click here to sign in"
+m084532 | 0 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "Confirm & Pay", brand only in footer
+m086558 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m092044 | 1 | 0 | 0 | ? | 0 | 0 | 0 | 0 | "final contact attempt" + "Expires" + "Call NOW", "claims" hints at prize
+m089848 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "won the £1450 prize" + "call b4 310303"
+m080665 | 0 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "click here to complete update" names no account
+m084372 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "!Alert Passsword Expire"
+m090244 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "get yours Now!"
+m086498 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080657 | 1 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "total email shutdown" + "final notification", "Our spider" vague
+m085280 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m077807 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m089034 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "B/Tooth FREE-Nokia FREE Call MobileUpd8"
+m084679 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082913 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "UPS My Choice" + "Click tracking number to verify"
+m090247 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Reply G now"
+m077589 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081131 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "DocuSign" + "click... to verify your email address"
+m083799 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080586 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m091481 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080907 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Bank-to-Bank Transfers: Transfer Initiated" with no named bank
+m083790 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081179 | ? | 1 | ? | 0 | 0 | 0 | 0 | 0 | "phishing website of USAA" + fragments "24hours" and "Sign-On"
+m091810 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Your 2003 Account Statement", message cut off

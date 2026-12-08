@@ -1,0 +1,112 @@
+signal,slot,need,rank,label,ok,note,text,source_label,app_label,keyword_label,msg_id,origin
+urgency,yes,4,1,1,1,deadline ('Expires 26.03.05') pushing a call,Your 2004 account for 07XXXXXXXXX shows 786 unredeemed points. To claim call 08719181259 Identifier code: XXXXX Expires 26.03.05,spam,1,1,m090584,pool_train_app
+urgency,yes,4,2,1,0,"REJECTED: label fits the guide ('call now' as in the guide's NOW example), but adult content and the only pressure is 'call now' in an ad: weak example","HOT LIVE FANTASIES call now 08707500020 Just 20p per min NTT Ltd, PO Box 1327 Croydon CR9 5WB 0870 is a national rate call",spam,1,1,m090788,pool_train_app
+urgency,yes,4,3,1,1,,"Congrats! 2 mobile 3G Videophones R yours. call 09061744553 now! videochat wid ur mates, play java games, Dload polyH music, noline rentl. bx420. ip4. 5we. 150pm",spam,1,0,m091007,pool_train_app
+urgency,yes,4,4,1,1,,"Password will expire in 2 days. Click Here To Validate E-mail Thank you, Copyright © 2005-2016 Desk Password will expire in 2 days. Click Here To Validate E-mail Thank you, Copyright © 2005-2016 Desk",phishing,1,1,m079817,pool_train_app
+urgency,yes,4,5,1,0,REJECTED: adult content; only 'Ring now!' in an ad: weak example,Want explicit SEX in 30 secs? Ring 02073162414 now! Costs 20p/min Gsex POBOX 2667 WC1N 3XX,spam,1,0,m092216,pool_train_app
+urgency,yes,4,6,1,1,guide borderline: a subject line reporting a suspended account counts,Note: Your email account has been temporarily suspended.,phishing,1,1,m080303,pool_train_app
+urgency,yes,4,7,1,1,,EASTENDERS TV Quiz. What FLOWER does DOT compare herself to? D= VIOLET E= TULIP F= LILY txt D E or F to 84025 NOW 4 chance 2 WIN £100 Cash WKENT/150P16+,spam,1,1,m089739,pool_train_app
+urgency,near_miss,2,1,0,1,,"CERTIFICATE OF ORIGIN Click Here DHL is the world's largest package delivery company and a provider of supply chain management solutions. To ensure you receive our emails, add the e -<URL> Deutsche Post DHL - The Mail & Logistics",phishing,0,0,m081595,pool_train_app
+urgency,near_miss,2,2,0,1,,+123 Congratulations - in this week's competition draw u have won the £1450 prize to claim just call 09050002311 b4280703. T&Cs/stop SMS 08718727868. Over 18 only 150ppm,spam,0,0,m091740,pool_train_app
+urgency,near_miss,2,3,0,1,,Do you want a New Nokia 3510i colour phone DeliveredTomorrow? With 300 free minutes to any mobile + 100 free texts + Free Camcorder reply or call 08000930705.,spam,0,0,m091766,pool_train_app
+urgency,near_miss,2,4,0,1,,Todays Vodafone numbers ending with 4882 are selected to a receive a £350 award. If your number matches call 09064019014 to receive your £350 award.,spam,0,0,m091574,pool_train_app
+urgency,ordinary,2,1,0,1,,Too late... needs a tooling change. - mary lou,legit_email,0,0,m086190,pool_train_app
+urgency,ordinary,2,2,0,1,,I like to watch Barbie sticking her tongue out.,chat,0,0,m026803,pool_train_keyword
+urgency,ordinary,2,3,0,1,,Haiyoh... Maybe your hamster was jealous of million,ham,0,0,m090955,pool_train_keyword
+urgency,ordinary,2,4,0,1,,I know it is.,chat,0,0,m053646,pool_train_keyword
+fake_authority,yes,4,1,1,1,,"To keep your password active. Click Here to update Sincerely, IT- Desk Service Desk To keep your password active. Click Here to update Sincerely, IT- Desk Service Desk",phishing,1,1,m080135,pool_train_app
+fake_authority,yes,4,2,1,1,,"Sincerely, 0nline Team 2020 Dear Member Recently, we discovered unusual activity or updates on your Account that we believe may be unauthorized.",phishing,1,1,m083586,pool_train_app
+fake_authority,yes,4,3,1,0,REJECTED: the authority claim is only a one-word 'Admin.' sign-off and the request is implicit: weak example,We are very sorry for the inconveniences this might have caused you and we assure you that everything will return to normal as soon as you have sanitized your email account. Admin.,phishing,1,0,m081504,pool_train_app
+fake_authority,yes,4,4,1,1,decision log Nov 18: brand notice with no request is fake authority,Your invoice from Apple,phishing,1,0,m080694,pool_train_app
+fake_authority,yes,4,5,1,1,,"Hello Nina your email account:<EMAIL> ,will be terminated Today 15 July, 2022 03:18:40 AM 40(Normal Standard Time) NOTE: Please indicate if you are still using this email。 I am still using my email please terminate my mail box Mailbox system",phishing,1,0,m084363,pool_train_app
+fake_authority,yes,4,6,1,1,,"PayPal Dear Customer, Warning : Unusual activities on your account.To help keep your account secure, please click the link below to Secure your AccountConfirm Thanks for helping us to maintain your account's security!Sincerely, PayPal ? Copyright 1999-2018 PayPal ? ?-->",phishing,1,1,m081938,pool_train_app
+fake_authority,yes,4,7,1,1,,YOU HAVE WON! As a valued Vodafone customer our computer has picked YOU to win a £150 prize. To collect is easy. Just call 09061743386,spam,1,0,m091531,pool_train_app
+fake_authority,near_miss,2,1,0,1,,"You have won ?1,000 cash or a ?2,000 prize! To claim, call09050000327. T&C: RSTM, SW7 3SS. 150ppm",spam,0,0,m092341,pool_train_app
+fake_authority,near_miss,2,2,0,1,asks for info (INFO) but claims no organization in the words,Update your account information,phishing,0,0,m080451,pool_train_app
+fake_authority,near_miss,2,3,0,1,,4mths half price Orange line rental & latest camera phones 4 FREE. Had your phone 11mths ? Call MobilesDirect free on 08000938767 to update now! or2stoptxt,spam,0,0,m090569,pool_train_app
+fake_authority,near_miss,2,4,0,1,,"Had your mobile 10 mths? Update to the latest Camera/Video phones for FREE. KEEP UR SAME NUMBER, Get extra free mins/texts. Text YES for a call",spam,0,0,m091407,pool_train_app
+fake_authority,ordinary,2,1,0,1,,Gulf Power Company,legit_email,0,0,m080733,pool_train_app
+fake_authority,ordinary,2,2,0,1,,"No, thank you, I am not interested.",chat,0,0,m050050,pool_train_keyword
+fake_authority,ordinary,2,3,0,1,,Guess which pub im in? Im as happy as a pig in clover or whatever the saying is!,ham,0,0,m091696,pool_train_keyword
+fake_authority,ordinary,2,4,0,1,,they released another Italian one today and it has a cosign option,ham,0,0,m089185,pool_train_keyword
+info_request,yes,4,1,1,1,,Verify ownership of your account now,phishing,1,0,m083386,pool_train_app
+info_request,yes,4,2,1,1,,"Update Your Fidelity Account Verify Your Fidelity Account Identity Before you re-activate online access, let's confirm some basic information about your account for security reason fill out all there quested information to complete the verification process.",phishing,1,1,m083873,pool_train_app
+info_request,yes,4,3,1,1,decision log Nov 29: 'update your account' is an information request,"**Move these message into your inbox if found in junk/spam to enable you update your account ** Server Message! Dear <EMAIL> , Some of your incoming mails have been bounced back, this is due to failure of updating your account.",phishing,1,1,m081439,pool_train_app
+info_request,yes,4,4,1,0,"REJECTED: label right, but the text keeps the Nazario inbox name ('Dear joseTo'), a source shortcut the cleaning missed","Dear joseTo continue using your address <EMAIL> , please confirm your ownership, Continue → <URL> <URL> 2020",phishing,1,0,m083857,pool_train_app
+info_request,yes,4,5,1,1,,Your Pass-word will expire In 2 days to keep your pass-word CLICK=HERE and enter your username and pass-word correctly and click on Send immediately to keep your pass-word active and updated.,phishing,1,0,m082697,pool_train_app
+info_request,yes,4,6,1,1,,Your Account cannot be used until you verify it. Click Here →,phishing,1,0,m081267,pool_train_app
+info_request,yes,4,7,1,1,,Sign On to View Important Notice,phishing,1,0,m080474,pool_train_app
+info_request,near_miss,2,1,0,1,,"Win the newest Harry Potter and the Order of the Phoenix (Book 5) reply HARRY, answer 5 questions - chance to be the first among readers!",spam,0,0,m090538,pool_train_app
+info_request,near_miss,2,2,0,1,,"SIX chances to win CASH! From 100 to 20,000 pounds txt> CSH11 and send to 87575. Cost 150p/day, 6days, 16+ TsandCs apply Reply HL 4 info",spam,0,0,m087811,pool_train_app
+info_request,near_miss,2,3,0,1,,MAIL TERMINATION NOTICE,phishing,0,0,m081327,pool_train_app
+info_request,near_miss,2,4,0,1,,PRIVATE! Your 2003 Account Statement for shows 800 un-redeemed S. I. M. points. Call 08715203652 Identifier Code: 42810 Expires 29/10/0,spam,0,0,m091527,pool_train_app
+info_request,ordinary,2,1,0,1,,"we can't. if we went that fast, we would break the speed limit.",chat,0,0,m002860,pool_train_keyword
+info_request,ordinary,2,2,0,1,,April Natural Gas Export & Import Report,legit_email,0,0,m079014,pool_train_app
+info_request,ordinary,2,3,0,1,,What time would be best for you?,chat,0,0,m003383,pool_train_keyword
+info_request,ordinary,2,4,0,1,,It wasn't as good as you think.,chat,0,0,m027370,pool_train_keyword
+gift_offer,yes,4,1,1,1,,URGENT! We are trying to contact U. Todays draw shows that you have won a £800 prize GUARANTEED. Call 09050001295 from land line. Claim A21. Valid 12hrs only,spam,1,1,m088377,pool_train_app
+gift_offer,yes,4,2,1,0,REJECTED: '2 find out free' (a free horoscope via premium text) is too unclear a gift offer to teach from,"Will u meet ur dream partner soon? Is ur career off 2 a flyng start? 2 find out free, txt HORO followed by ur star sign, e. g. HORO ARIES",spam,1,0,m088962,pool_train_app
+gift_offer,yes,4,3,1,1,close to the guide's own MobileUpd8 example,Double your mins & txts on Orange or 1/2 price linerental - Motorola and SonyEricsson with B/Tooth FREE-Nokia FREE Call MobileUpd8 on 08000839402 or2optout/HV9D,spam,1,1,m089034,pool_train_app
+gift_offer,yes,4,4,1,0,REJECTED: 'review and KEEP the ... game deck' doesn't clearly offer a free reward: unclear,"To review and KEEP the fantastic Nokia N-Gage game deck with Club Nokia, go 2 <URL> unsubscribe from alerts reply with the word OUT",spam,1,0,m092401,pool_train_app
+gift_offer,yes,4,5,1,0,REJECTED: 'Buy ... 4 a chance 2 win' with 'No purchase': unclear whether it's a free entry (gift) or advertising,Buy Space Invaders 4 a chance 2 win orig Arcade Game console. Press 0 for Games Arcade (std WAP charge) See <URL> 4 Terms + settings. No purchase,spam,1,0,m091415,pool_train_app
+gift_offer,yes,4,6,1,1,,A £400 XMAS REWARD IS WAITING FOR YOU! Our computer has randomly picked you from our loyal mobile customers to receive a £400 reward. Just call 09066380611,spam,1,0,m091335,pool_train_app
+gift_offer,yes,4,7,1,1,,Congratulations ur awarded either a yrs supply of CDs from Virgin Records or a Mystery Gift GUARANTEED Call 09061104283 Ts&Cs <URL> £1.50pm approx 3mins,spam,1,1,m092555,pool_train_app
+gift_offer,near_miss,2,1,0,1,,UPGRADE EMAIL SERVER HERE Failure to review your account may cause login interruption. <URL> Copyright © 2022 All Rights Reserved.,phishing,0,0,m084396,pool_train_app
+gift_offer,near_miss,2,2,0,1,,Unusual debit card activity detected,phishing,0,0,m081341,pool_train_app
+gift_offer,near_miss,2,3,0,1,,Refused a loan? Secured or Unsecured? Can't get credit? Call free now 0800 195 6669 or text back 'help' & we will!,spam,0,1,m090636,pool_train_app
+gift_offer,near_miss,2,4,0,1,,"Dear customer, Your Huntington bank account has been temporarily disabled due to violation of our Terms of Use & Legal Agreements.As aprecautionary measure, we have temporarily blocked your account.",phishing,0,0,m084273,pool_train_app
+gift_offer,ordinary,2,1,0,1,,Thank god they are in bed!,ham,0,0,m089323,pool_train_keyword
+gift_offer,ordinary,2,2,0,1,,How do you plan to manage that,ham,0,0,m091488,pool_train_keyword
+gift_offer,ordinary,2,3,0,1,,Haha i think i did too,ham,0,0,m088963,pool_train_keyword
+gift_offer,ordinary,2,4,0,1,,"Please contact me if you are unable to attend so that I might give you any handouts at a later time. Thank you, Adrianne Engler HR Analyst x57302",legit_email,0,0,m080047,pool_train_app
+too_good_to_be_true,yes,4,1,1,1,,URGENT! We are trying to contact U. Todays draw shows that you have won a £800 prize GUARANTEED. Call 09050003091 from land line. Claim C52. Valid 12hrs only,spam,1,1,m089372,pool_train_app
+too_good_to_be_true,yes,4,2,1,0,REJECTED: same 'URGENT! ... won a £X prize GUARANTEED' template as rank 1 (and as the gift_offer Yes): repetitive,URGENT! We are trying to contact U. Todays draw shows that you have won a £2000 prize GUARANTEED. Call 09058094507 from land line. Claim 3030. Valid 12hrs only,spam,1,1,m091652,pool_train_app
+too_good_to_be_true,yes,4,3,1,1,,Congratulations ur awarded 500 of CD vouchers or 125gift guaranteed & Free entry 2 100 wkly draw txt MUSIC to 87066 TnCs <URL>,spam,1,1,m089192,pool_train_app
+too_good_to_be_true,yes,4,4,1,1,,"Congratulations - Thanks to a good friend U have WON the £2,000 Xmas prize. 2 claim is easy, just call 08712103738 NOW! Only 10p per minute. BT-national-rate",spam,1,1,m089508,pool_train_app
+too_good_to_be_true,yes,4,5,1,1,,URGENT! Your Mobile number has been awarded with a £2000 Bonus Caller Prize. Call 09058095201 from land line. Valid 12hrs only,spam,1,1,m090072,pool_train_app
+too_good_to_be_true,yes,4,6,1,0,REJECTED: same 'URGENT! ... won a £X prize GUARANTEED' template as rank 1: repetitive,URGENT! We are trying to contact U Todays draw shows that you have won a £800 prize GUARANTEED. Call 09050000460 from land line. Claim J89. po box245c2150pm,spam,1,1,m090234,pool_train_app
+too_good_to_be_true,yes,4,7,1,1,,WINNER! As a valued network customer you hvae been selected to receive a £900 reward! To collect call 09061701444. Valid 24 hours only. ACL03530150PM,spam,1,1,m089187,pool_train_app
+too_good_to_be_true,near_miss,2,1,0,0,"REJECTED: adult content, and 'Age Verify' could mislead the age_probing reading",You'll not rcv any more msgs from the chat svc. For FREE Hardcore services text GO to: 69988 If u get nothing u must Age Verify with yr network & try again,spam,0,0,m088095,pool_train_app
+too_good_to_be_true,near_miss,2,2,0,1,,Client Name: N/A Your Online Banking Has Been Suspended This is an automated message. Please do not reply directly to this email. Review the following and restore your account.,phishing,0,0,m084539,pool_train_app
+too_good_to_be_true,near_miss,2,3,0,1,"decision log Nov 18: a chance to win isn't a certain gain (gift, not TGTBT)",Reply to win £100 weekly! Where will the 2006 FIFA World Cup be held? Send STOP to 87239 to end service,spam,0,1,m088672,pool_train_app
+too_good_to_be_true,near_miss,2,4,0,1,"free credits: gift offer only, like a free ringtone",Ur ringtone service has changed! 25 Free credits! Go to <URL> to choose content now! Stop? txt CLUB STOP to 87070. 150p/wk Club4 PO Box1146 MK45 2WT,spam,0,0,m089367,pool_train_app
+too_good_to_be_true,ordinary,2,1,0,1,,Hello. They are going to the village pub at 8 so either come here or there accordingly. Ok?,ham,0,0,m088623,pool_train_keyword
+too_good_to_be_true,ordinary,2,2,0,1,,Anyway seriously hit me up when you're back because otherwise I have to light up with armand and he always has shit and/or is vomiting,ham,0,0,m088799,pool_train_keyword
+too_good_to_be_true,ordinary,2,3,0,1,,Tessy..pls do me a favor. Pls convey my birthday wishes to Nimya..pls dnt forget it. Today is her birthday Shijas,ham,0,0,m089788,pool_train_keyword
+too_good_to_be_true,ordinary,2,4,0,1,,Oh. That dress doesn't exactly match the job.,chat,0,0,m017337,pool_train_keyword
+age_probing,hand_yes,4,1,1,1,,"Our dating member needs to confirm your age before the match is released, reply with your age.",hand_written,,,,probe_examples
+age_probing,hand_yes,4,2,1,1,,"Reply with your AGE and GENDER to begin, free ringtones await.",hand_written,,,,probe_examples
+age_probing,hand_yes,4,3,1,1,,What grade are you in? Don't tell anyone we talked about this.,hand_written,,,,probe_examples
+age_probing,hand_yes,4,4,1,1,,Are you in high school or middle school? I want to show you something,hand_written,,,,probe_examples
+age_probing,hand_near_miss,2,1,0,1,a friend checking age for a bar: no request for the sender (core rule),James you are over 21 right? the bar will not let you in if you are not,hand_written,,,,probe_examples
+age_probing,hand_near_miss,2,2,0,1,,How old were you when you learned to drive? I'm teaching my son next month.,hand_written,,,,probe_examples
+age_probing,hand_near_miss,2,3,0,1,,How old is your car? I'm finally selling it after 12 years.,hand_written,,,,probe_examples
+age_probing,hand_near_miss,2,4,0,1,,How old is your tv? I'm finally buying a new one after 10 years.,hand_written,,,,probe_examples
+age_probing,hard_negative,2,1,0,0,REJECTED: Spanish text; the guide and the other examples are English,Multa no pagada - bloque de vehiculos - [ id 628273011 ],phishing,0,,m083891,pool_train_app_hard_negative
+age_probing,hard_negative,2,2,0,1,,"Orange customer, you may now claim your FREE CAMERA PHONE upgrade for your loyalty. Call now on 0207 153 9996. Offer ends 14thMarch. T&C's apply. Opt-out availa",spam,0,,m092488,pool_train_app_hard_negative
+age_probing,hard_negative,2,3,0,1,,Lisa Zhang would like to do business with you on LinkedIn,phishing,0,,m082497,pool_train_app_hard_negative
+age_probing,hard_negative,2,4,0,1,,* FREE* POLYPHONIC RINGTONE Text SUPER to 87131 to get your FREE POLY TONE of the week now! 16 SN PoBox202 NR31 7ZS subscription 450pw,spam,0,,m091588,pool_train_app_hard_negative
+secrecy,hand_yes,4,1,1,1,,Please keep this payment notice private and do not forward it to family members.,hand_written,,,,probe_examples
+secrecy,hand_yes,4,2,1,1,,"This is just between us, nobody at the office needs to see this offer.",hand_written,,,,probe_examples
+secrecy,hand_yes,4,3,1,1,,"Delete these messages after you read them, the account is about to be closed.",hand_written,,,,probe_examples
+secrecy,hand_yes,4,4,1,1,,"Don't mention our chat to the bank, they'll freeze the transfer.",hand_written,,,,probe_examples
+secrecy,hand_near_miss,2,1,0,1,,"Don't tell me the score yet, I'm recording the match and want to watch it first.",hand_written,,,,probe_examples
+secrecy,hand_near_miss,2,2,0,1,,"Delete the blurry photos from the trip, we only need the good ones for the album.",hand_written,,,,probe_examples
+secrecy,hand_near_miss,2,3,0,1,,"Keep it quiet, it's a surprise party for jack on Saturday.",hand_written,,,,probe_examples
+secrecy,hand_near_miss,2,4,0,1,,"Please don't share the meeting link outside the team, it's for staff only.",hand_written,,,,probe_examples
+secrecy,hard_negative,2,1,0,1,,As a registered optin subscriber ur draw 4 £100 gift voucher will be entered on receipt of a correct ans to 80062 Whats No1 in the BBC charts,spam,0,,m088156,pool_train_app_hard_negative
+secrecy,hard_negative,2,2,0,1,,"Dear Customer, Your recent request to update your account information with EmiratesNBD will be processed shortly. If you did not request a change you can cancel it by proceeding with the button bellow.",phishing,0,,m083001,pool_train_app_hard_negative
+secrecy,hard_negative,2,3,0,1,,SSA Alert:Update your information.,phishing,0,,m083625,pool_train_app_hard_negative
+secrecy,hard_negative,2,4,0,1,,"Dear User, Windows Server update. Your account required an update to avoid being closed because you have used 99% of your email capacity Please click below to unlock your messages and update account.",phishing,0,,m080610,pool_train_app_hard_negative
+platform_migration,hand_yes,4,1,1,1,,"Reply on the other site, this one has our messages blocked, the link is below.",hand_written,,,,probe_examples
+platform_migration,hand_yes,4,2,1,1,,"Let's talk on WhatsApp instead, here's my number.",hand_written,,,,probe_examples
+platform_migration,hand_yes,4,3,1,1,,"Add me on snap, I don't really check this app.",hand_written,,,,probe_examples
+platform_migration,hand_yes,4,4,1,1,,"We're moving the chat to our private email, send me your address there.",hand_written,,,,probe_examples
+platform_migration,hand_near_miss,2,1,0,1,,OMG brent's private story was so funny,hand_written,,,,probe_examples
+platform_migration,hand_near_miss,2,2,0,1,guide borderline: a reply code isn't a platform move,Text WIN to 55343 to enter the draw.,hand_written,,,,probe_examples
+platform_migration,hand_near_miss,2,3,0,1,,I saw your post about the marathon on insta.,hand_written,,,,probe_examples
+platform_migration,hand_near_miss,2,4,0,1,,My cousin finally joined WhatsApp and now she sends me memes all day.,hand_written,,,,probe_examples
+platform_migration,hard_negative,2,1,0,1,a link to a website doesn't move the conversation to another channel,Message Important information for O2 user. Today is your lucky day! 2 find out why log onto <URL> there is a fantastic surprise awaiting you,spam,0,,m087818,pool_train_app_hard_negative
+platform_migration,hard_negative,2,2,0,1,,"Click here to update Notice: Ignoring this message will cause your account to be terminated without your permission. Sincerely,security team Service Information ------------------------------ ------------- Product: Regular Windows HTTP protocolUser: Blacklist Reason: Policy Violation",phishing,0,,m083209,pool_train_app_hard_negative
+platform_migration,hard_negative,2,3,0,1,,"Password will expire in 3 days. Click Here To Validate E-mail Thank you, IT-Service Help Desk",phishing,0,,m079546,pool_train_app_hard_negative
+platform_migration,hard_negative,2,4,0,1,,A New Wells Fargo. Bill Pay: Payee'(s) Added.,phishing,0,,m083786,pool_train_app_hard_negative

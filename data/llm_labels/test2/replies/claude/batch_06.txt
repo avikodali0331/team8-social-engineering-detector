@@ -1,0 +1,25 @@
+m081575 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084701 | ? | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Email Service - Action Alert" impersonates a service; "Action Alert" gives no deadline or consequence
+m081004 | 1 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "will be Blocked" + "shall be locked out" + "verify your account"; no organization named
+m090226 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081588 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Your DHL parcel" brand used for a delivery notice and download request
+m015820 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084625 | 0 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "ACCOUNT VERIFICATION" subject implies verifying but makes no explicit request
+m080864 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Urgent Document" with no deadline or consequence
+m079839 | 1 | ? | ? | 0 | 0 | 0 | 0 | 0 | "SECURITY NOW!!"; URL may name a brand; "upgrade security" unclear as account update
+m090041 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m051965 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084668 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Confirm Password"
+m090003 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m085147 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m085950 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084325 | ? | 1 | ? | 0 | 0 | 0 | 0 | 0 | "Your mail server encountered an error" + "emails stuck"; "fix the error" doesn't name login
+m083085 | 1 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "restricted within 48 hours" + "Confirm account now"; no organization named
+m080048 | 0 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "Security Update Required" may or may not mean updating account details
+m084371 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m047011 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m091359 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082143 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "ICT HELP DESK" names an IT role but gives no warning or request
+m056165 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084102 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "will Expire" + "messages lost" + "<URL> provider" + "verify immediately"
+m081633 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

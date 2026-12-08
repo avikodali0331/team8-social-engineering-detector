@@ -1,0 +1,100 @@
+m088628 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Free 1st week entry" offers a chance to win prizes.\
+m082204 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "LAST WARNING" and mailbox closure imply an administrative threat.\
+m081607 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Standard Bank And U Count Rewards" endorses continued card use.\
+m088789 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "Account Statement," "unredeemed Bonus Points," "To claim call" and "Expires."\
+m082917 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080259 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" claims account locking until the reader updates their information.\
+m092306 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083013 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "UPS My Choice" presents an official package delivery notification.\
+m081385 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Business Enquiry From LinkedIn" presents a branded notification.\
+m091314 | 0 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | "Voda numbers" are supposedly selected for a £350 reward requiring only a call.\
+m083903 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084101 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080882 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "To All Employees" presents an internal webmail systems announcement.\
+m082935 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083209 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "security team" threatens account termination unless the reader clicks to update.\
+m090461 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090259 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088692 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Free entry" offers a chance to win FA Cup tickets.\
+m083266 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m077749 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079663 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "USAA Security Dept." demands that missing account information be updated.\
+m091225 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088761 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT," "ASAP" and a £2,000 prize supposedly collectible by calling.\
+m079817 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Desk" threatens password expiration in two days and requests email validation.\
+m082883 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092458 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Urgent," "NOW," "closingdate" and a guaranteed £500 award for calling.\
+m084660 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Webmail" and "Team" demand account retrieval within 24 hours to avoid suspension.\
+m079936 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "via Dropbox" supports the request to verify the reader's email address.\
+m081213 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "mail delivery software" reports undelivered messages and a "permanent error."\
+m089213 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE entry" into a £250 competition requires texting "NOW."\
+m089043 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "CALL ... immediately" pressures the reader with an alleged urgent message.\
+m080843 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088174 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090478 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090313 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082825 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Final Warning" pressures the reader into "Email Account Verification."\
+m092145 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT" and "CALL NOW" offer £1000 cash or a holiday for calling.\
+m079826 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Apple Online" demands an ID update "as soon as possible" to maintain access.\
+m085673 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089503 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "INTERFLORA" solicits orders "before Midnight tomorrow."\
+m085316 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080493 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "PayPal account" and "our fraud specialists" support the request to complete required details.\
+m080744 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "De-activation in progress" threatens loss of email access.\
+m089055 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Tone Club" claims an expired subscription and solicits renewal.\
+m091616 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Text now" urges immediate engagement with the advertised chat service.\
+m083883 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m078557 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081908 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "iCloud" requests account information updates and threatens deletion within two days.\
+m087969 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091912 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "Account Statement" offers unredeemed points with a claim deadline.\
+m092143 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE selection" worth £33.50 is available only with Saturday's newspaper.\
+m084605 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079586 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "mailbox size notification" threatens lost email functionality and requests account validation.\
+m090564 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080406 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088860 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Call now" offers potential cash rewards as large as 10K.\
+m089828 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091766 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "300 free minutes," "100 free texts" and "Free Camcorder" encourage replying or calling.\
+m082346 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Admin Access Portal" requires login through a URL to prevent malware spreading.\
+m082490 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "DocuSign Electronic Signature Service" lends authority to the document review request.\
+m081183 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Chase. Bank. Bill Pay service" reports a newly added payee.\
+m082536 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "FedEx" claims a returned package and requests a tracking number and payment.\
+m079709 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "PayPal" accompanies required fields for CVV, personal code and SecureCode.\
+m081835 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Chase Bank" threatens pending transactions and requests an account update.\
+m080349 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "USAA Customer Advisory" requests logging on through a link to select security settings.\
+m080804 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091440 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT," "Valid 12hrs only" and a guaranteed £2000 prize for calling.\
+m083909 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089414 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Urgent" offers a complimentary luxury holiday or £1000 cash for calling.\
+m088679 | 1 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | "Urgent" and "ABTA" promote a complimentary holiday or 5000 cash for calling.\
+m081989 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Warning" and "Upgrade Your Email Quota!!!" pressure the reader to act.\
+m084996 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083224 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Email Quarantine" warns messages will be removed after seven days unless released.\
+m083336 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083932 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "failed login activities" and "security system protocol" pressure readers to complete an attached verification form.\
+m081885 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084764 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080132 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Apple Support" claims the reader cannot use their Apple ID until verification.\
+m080863 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079265 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "4 DVDs Free +s&p Join Now" offers free items for joining.\
+m092369 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083830 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "PayPal Team" requests identity confirmation through a link within 48 hours.\
+m089573 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Motorola, SonyEricsson & Nokia & Bluetooth FREE" encourages calling MobileUpd8.\
+m081702 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089115 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Win over £1000 in our quiz" encourages texting "now."\
+m091007 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "2 mobile 3G Videophones R yours" promises valuable rewards for calling "now."\
+m083689 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Amazon Payments, Inc." presents an official invoice payment notification.\
+m087775 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Reply DATE to start now" solicits immediate participation.\
+m078819 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079018 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079904 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081327 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "MAIL TERMINATION NOTICE" threatens loss of email service.\
+m082156 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080762 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Update your email" requests an update to personal contact information.\
+m085688 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081398 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Server Message" threatens permanent file deletion unless the reader verifies their account.\
+m085163 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082304 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Online Services Team" claims limited account access until identity verification.\
+m082537 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "72 hours" to pay handling costs before the package is returned.\
+m080318 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Security Alert" and "Our server" demand an immediate password change to prevent account hijacking.

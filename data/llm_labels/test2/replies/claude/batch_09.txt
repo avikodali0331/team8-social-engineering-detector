@@ -1,0 +1,22 @@
+m082552 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "=D H L=" + "Click Below to confirm your delivery address"
+m080635 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082522 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079921 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "fix this problem immediately" + "Managing Director of Digital Retail Banking" + "click on the Log on"
+m083868 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "A caller in your directory just left you a message" is a system-style notice with no named sender
+m082208 | ? | 1 | ? | 0 | 0 | 0 | 0 | 0 | "Informatics Service" + "the Trust" claim; vague "requires some input from you"; virus threat but no deadline
+m085407 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m010622 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082904 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m085585 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081648 | ? | 1 | ? | 0 | 0 | 0 | 0 | 0 | "URGENT" with no deadline + "SunTrust" alert + unclear "Confirmation" request
+m080232 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083636 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "sent you files Via WeFile Shraing" brand file notice, like the WeTransfer ruling
+m084281 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "will resultto a permanent account closure" + "our new terms" + "Upgrade Now"
+m091383 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083308 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Transaction Refunds" offers money as bait with no amount
+m084429 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "will expire on 8/12/2022" + "Web Administrator" + "Re-confirm Password"
+m080311 | 1 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "has been blacklisted" with consequence; notice style but no named organization
+m079848 | 1 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "your account will be deactivated" + "Re-activate now"; "security notifications" but no named organization
+m079671 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Chief Security Officer" + "Update My Account"
+m080283 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "within 24 hours" + "IT Service Desk Support" + "CLICK HERE TO UPDATE"
+m089076 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

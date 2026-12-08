@@ -1,0 +1,100 @@
+m079603 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "proceed with your Email update" asks the reader to update the account
+m037434 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084584 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "validate your account" + "© Coinbase" used to back the request
+m084802 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m091864 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081881 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081144 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "Account will expire shortly" + "Cpanel Team"; unclear whether "Click here To Re-activate" means logging in
+m083061 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "You will be deactivated" + "Domain Admin provider"; "UPDATE SETUP NOW" doesn't clearly ask for account details
+m085506 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m090584 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "786 unredeemed points. To claim call" + "Expires 26.03.05"
+m085869 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m092142 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080599 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m089279 | 1 | 0 | 0 | 0 | ? | 0 | 0 | 0 | "Txt ENTRY to 69888 now!"; unclear whether "sex 2nite" for just signing up is implausible gain
+m082873 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | DocuSign footer notice; unclear whether it counts as a brand notice or plain footer
+m080475 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" + "Log on to view your documents"
+m083484 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "onze klanten" organization voice + "contactgegevens aan ons door te geven"
+m080120 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081991 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Security Alert" + "online banking" + "complete this verification before you can continue"
+m088530 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Text PICS to 89555 now!"
+m081755 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "RE-VALIDATE YOUR EMAIL ADDRESS TO AVOID DE-ACTIVATION"
+m080992 | ? | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Email Team" + "email verification" required; dormant threat only implied
+m082396 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "will not be able to access your wallet" + "Administrator"; wallet software update, not clearly details
+m082327 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "update your information as soon as possible. Login Here" + "Support - AppleID"
+m088329 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "500 free text msgs. Just text ok"
+m089272 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "3 FREE TAROT TEXTS" + "Find out about your love life now!"
+m084539 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "Online Banking Has Been Suspended"; unclear whether "restore your account" means logging in
+m081280 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "close account within 24hrs" + "Technical Support"; unclear whether "re-new" means entering details
+m082437 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Server Message" about pending emails presented as from the mail system
+m081700 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m092447 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "important customer service announcement from PREMIER" brand notice
+m080746 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Account Locked" + "USAA" + "Verification Required"
+m089357 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "offer of a new nokia fone and camcorder hit reply or call"
+m085494 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m088639 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080193 | ? | ? | ? | 0 | 0 | 0 | 0 | 0 | "Account has been flagged" + "Security Update Notice" + "Review your account"; all vague
+m081757 | 1 | 0 | ? | 1 | ? | 0 | 0 | 0 | "unlimited space for your inbox for free" + "will not be able to receive incoming mails"
+m086408 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m083682 | 0 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "Upgrade Your Mailbox Quota" doesn't clearly ask for account details
+m078785 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m079027 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081846 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m088912 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "WON a guaranteed £1000 cash or a £2000 prize. To claim yr prize call"
+m080714 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Account Locked - Urgent Action Required"
+m081439 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Server Message" + "mails have been bounced" + "update your account"
+m082487 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "will no longer work 12hours from"
+m080994 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Your account status change" names no clear consequence
+m087758 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080603 | 0 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "need a little more information about your account"; "Case ID PP-" suggests an organization but doesn't name it
+m080356 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m091653 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m085624 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084702 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "problems with your current billing information, Update Information Now!"
+m080106 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Mail Notification Team" + "follow the above link and Sign Back"
+m082189 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "PayPal may be limited until you update the information in the card"
+m083976 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082114 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Enter your PIN Enter your user number"
+m084511 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m085872 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m087933 | 0 | 0 | 1 | 1 | 1 | 0 | 0 | 0 | "Reply with your name and address" for "a weeks completely free accommodation"
+m054516 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m085102 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082057 | 0 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "new outlook web app for Staff" + "Migrate"; unclear whether migrating means logging in
+m080302 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "verify and upgrade your account within 24hrs. to avoid De-activation"
+m083547 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "[Highly Important]" + "(Emergency)" without request or deadline
+m088202 | 0 | 0 | 0 | ? | 0 | 0 | 0 | 0 | "To use your credit, click the WAP link"; unclear whether credit is a gift
+m089473 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Awarded £50 to Play 4 Instant Cash. Call To Claim"
+m079014 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m091262 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Urgent! call" + "complimentary 4* Ibiza Holiday or 10,000 cash"
+m084652 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m087853 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "won a £1000 prize GUARANTEED" + "Valid 12hrs only"
+m080072 | ? | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Apple account" alert; "unusual sign-in activity" threat is implied, not stated
+m080129 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "temporarily suspended" + "Capital One" + "Log on ... update your account"
+m084155 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "link will only work 72 hours" + "Mail Client Support Team"; "Go to link" alone
+m085172 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082924 | 1 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "loss of email data or permanent account shutdown"; upgrading storage not clearly details
+m083586 | ? | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "0nline Team" + "unusual activity ... unauthorized" with no request in chunk
+m083633 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084297 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m090100 | 0 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "leave msg 2day wiv ur area"; unclear whether area counts as personal details
+m084582 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Account Verification Request"
+m088300 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "draw 4 a £100 gift voucher" entry by text
+m083042 | 0 | 0 | ? | ? | 0 | 0 | 0 | 0 | "Notice of Payment: $87 500.00" + "Proceed Message Portal"; bait and login unclear
+m086214 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081502 | 1 | ? | ? | 0 | 0 | 0 | 0 | 0 | "permanently deactivated" + "urgently required"; "Global e-mail Server" and "sanitize" unclear
+m084200 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "confirm your Account within 12 hours to avoid being deactivated" + "account team"
+m082430 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081205 | 0 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "update your account information" offered "anytime", like a standard footer
+m091156 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m083604 | ? | 1 | 0 | 0 | 0 | 0 | 0 | 0 | WeTransfer brand notice; unclear whether "Expires on 7 June" is pressure
+m081624 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m085181 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080589 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Tech Team" + "CLICK HERE to login"
+m080146 | 1 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "If don't upgrade your mail box, you will not receive more emails"
+m081978 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "(action required)" + "Apple ID" + "verify your account information"
+m085911 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m086219 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081714 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082146 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "New Payment Transfer" money as bait per GIFT ruling
+m079344 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

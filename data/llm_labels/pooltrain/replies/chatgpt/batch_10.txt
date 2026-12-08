@@ -1,0 +1,100 @@
+m088345 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081733 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088080 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "MUST GO" and "collect yours today" encourage immediate action.\
+m091919 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079781 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Expire in 4 days," "HelpDesk" and "verify your e-mail."\
+m080807 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Server Message" demands an account upgrade under threat of termination.\
+m085644 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083796 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084019 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Sign in" and "Please enter a valid email address" request account information.\
+m084092 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083045 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081264 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m085157 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079706 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Update your account information" explicitly requests account details.\
+m089874 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | An awarded city break and potential shopping prizes encourage texting STORE.\
+m083391 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | LinkedIn file notification includes an expiration date and download prompt.\
+m080039 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090267 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Winner in our August £1000 Prize Draw" and "Call NOW."\
+m080779 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "CLICK HERE TO UPDATE" requests an account update.\
+m092172 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "SMS SERVICES" directs recipients to a link with login instructions.\
+m087914 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Selected to receive a Bonus," "claim" and "EXP. 30Apr."\
+m085340 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080852 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" claims account access has been restricted.\
+m085023 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080352 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "IT- Desk Password Update" invokes IT authority and requests a credential update.\
+m089751 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | A new mobile phone and additional goodies entice recipients to text MAT.\
+m091857 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084178 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Schwab claims an account hold, demands immediate clicking and mentions identity confirmation.\
+m079770 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092629 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Urgent" call required to collect a complimentary holiday or £10,000.\
+m092555 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | A guaranteed year's supply of CDs or mystery gift is offered for calling.\
+m082360 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | Bank-branded secure message requires clicking before a specified expiration.\
+m084185 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Charles Schwab requests logging in to update an address.\
+m092673 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "2 mobile 3G Videophones R yours" and "call now."\
+m084323 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | Obfuscated text threatens password expiration and restricted access while requesting password confirmation.\
+m081260 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Trade Center," "Reply Now" and "urgent price" encourage a prompt response.\
+m083084 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Services team" claims blacklisting and demands email address confirmation.\
+m082117 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083139 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Office 365 demands account verification within 24 hours to avoid suspension.\
+m080279 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082705 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089368 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m077973 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091257 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT," "WON £1000" and a deadline for calling.\
+m081730 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091404 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE GAME" encourages replying POST to obtain it.\
+m082080 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Help Desk Support Team" directs users to update accounts and log in immediately.\
+m083174 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m087811 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | Chances to win up to £20,000 encourage texting CSH11.\
+m091588 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE POLYPHONIC RINGTONE" encourages texting to obtain it "now."\
+m085562 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080767 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080854 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m086525 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083823 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Critical Date" and threatened access restrictions pressure the recipient to confirm ownership.\
+m083276 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Will be deleted on 17 October, 2019" establishes a file retrieval deadline.\
+m080387 | 0 | 1 | 1 | ? | 0 | 0 | 0 | 0 | "DHL Senior Delivery Officer" requests personal details to claim a package of unspecified value.\
+m079391 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080699 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | Service-provider notice threatens permanent account blocking within 48 hours.\
+m081995 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080677 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Standard Bank Upgrade" presents a bank-branded service notice.\
+m086667 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091604 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Won the 750 Pound prize" and "call NOW."\
+m086767 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079448 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080720 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Final Warning" pressures the recipient to revalidate their account.\
+m081021 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Maersk corporate identity accompanies requests for email login credentials.\
+m082224 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079543 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Database service claims incoming messages are withheld until Webmail login information is supplied.\
+m091615 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | A chance to participate in the WRC Rally encourages texting RALLY LE.\
+m088672 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Reply to win £100 weekly" offers a prize opportunity.\
+m083700 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m092405 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m078164 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089447 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082613 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | American Express security report claims profile issues requiring a mandatory information update.\
+m090075 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | Ringtone UK subscription notice claims impending charges and requests confirmation.\
+m083340 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Sent you files via WeTransfer" is a brand-impersonating file notification.\
+m083489 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | Standard Bank claims authority through an attached electronic statement.\
+m088248 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "Hello from Orange" offers free access and messages for replying YES.\
+m085380 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m085526 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m087115 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083116 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Account Security Lock" presents a threatened account-access consequence.\
+m081095 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Confirm Your email" requests verification under PayPal's claimed identity.\
+m081215 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080923 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | SunTrust requires customers to sign in and reactivate online security.\
+m092488 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | Orange loyalty offer promises a free camera phone and demands calling before March 14.\
+m088156 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | Entry into a £100 gift voucher draw encourages sending an answer.\
+m082598 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Sua Fatura Vivo Movel Esta em Aberto" impersonates Vivo through an outstanding bill notice.\
+m079460 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082636 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080733 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080336 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "E-mail Server Alert" invokes server administration authority.\
+m080346 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m087218 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088173 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Pls leave msg 2day" imposes a deadline for calling.\
+m081472 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" requests a full profile and account update.\
+m086145 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088591 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

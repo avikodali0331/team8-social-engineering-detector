@@ -1,0 +1,73 @@
+{
+  "messages": 222,
+  "by_label_source": {
+    "consensus": 159,
+    "review": 63
+  },
+  "cells_decided_in_review": 77,
+  "share_adjudicated_outside_check_set": 0.284,
+  "share_human_labeled_check_set": 0.0,
+  "positives": {
+    "urgency": 73,
+    "fake_authority": 100,
+    "info_request": 49,
+    "gift_offer": 10,
+    "too_good_to_be_true": 0,
+    "age_probing": 0,
+    "secrecy": 0,
+    "platform_migration": 0
+  },
+  "positives_by_source_label": {
+    "chat": {
+      "urgency": 0,
+      "fake_authority": 0,
+      "info_request": 0,
+      "gift_offer": 0,
+      "too_good_to_be_true": 0,
+      "age_probing": 0,
+      "secrecy": 0,
+      "platform_migration": 0
+    },
+    "ham": {
+      "urgency": 0,
+      "fake_authority": 0,
+      "info_request": 0,
+      "gift_offer": 0,
+      "too_good_to_be_true": 0,
+      "age_probing": 0,
+      "secrecy": 0,
+      "platform_migration": 0
+    },
+    "legit_email": {
+      "urgency": 0,
+      "fake_authority": 0,
+      "info_request": 0,
+      "gift_offer": 0,
+      "too_good_to_be_true": 0,
+      "age_probing": 0,
+      "secrecy": 0,
+      "platform_migration": 0
+    },
+    "phishing": {
+      "urgency": 72,
+      "fake_authority": 100,
+      "info_request": 49,
+      "gift_offer": 8,
+      "too_good_to_be_true": 0,
+      "age_probing": 0,
+      "secrecy": 0,
+      "platform_migration": 0
+    },
+    "spam": {
+      "urgency": 1,
+      "fake_authority": 0,
+      "info_request": 0,
+      "gift_offer": 2,
+      "too_good_to_be_true": 0,
+      "age_probing": 0,
+      "secrecy": 0,
+      "platform_migration": 0
+    }
+  },
+  "trained_signals_under_25": []
+}

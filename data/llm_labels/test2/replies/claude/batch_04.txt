@@ -1,0 +1,25 @@
+m085744 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080929 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" + "temporarily prevented access to your account"
+m080830 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Server Message" + "cancel the request now" or "deactivation will be effected"
+m090827 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084151 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "New mail from <URL> sever" is a server notice with no brand named and no request
+m084028 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Emails are on hold" + "Acct Team" + "validate your account" and "Log In"
+m003934 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m087603 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m084658 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "password expires 11/16/2022" + "Mail Team" + "follow the link below to continue with the same password"
+m080082 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082277 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "American Express Customer Care" with "Kindly Proceed to review details"
+m082709 | 0 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "The Email Team" + "Continue Account Maintenance", which may or may not mean updating account details
+m089689 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m030816 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082301 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "expire in the next One Day{24} Hours" + "Webmail account team" + "Validate your Email and Password"
+m082947 | ? | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Payment Was Declined" reports a state, but no sender is named and no consequence is stated
+m081886 | 1 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "within the next 48hrs" + "our system", with no organization named + "click the button below to verify"
+m080686 | ? | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "PayPaI" + "Log In and confirm your PayPaI account" + "activate it again" implies the account is disabled
+m081336 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m083966 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m082322 | 0 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "filling out the Form" + "Information Form" + "Card Membership", which implies a card issuer without naming one
+m070518 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081352 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Will be deleted on 9 april" + WeTransfer brand notice
+m086927 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080088 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "JPMorgan Chase" + "need to confirm" + "fully restored once the verification process is completed"

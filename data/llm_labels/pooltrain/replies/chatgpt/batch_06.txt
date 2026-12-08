@@ -1,0 +1,100 @@
+m091231 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083625 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "SSA Alert" claims authority and "Update your information" requests personal details.\
+m081451 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "termination of your card services" threatens consequences and "American Express Team" claims authority.\
+m085452 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083826 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "DHL Messaging System" presents an official shipment notice directing readers to click.\
+m080459 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "closure of your Email" threatens account loss and "Email Admin Services" claims authority.\
+m089187 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Valid 24 hours only" pressures collection of a "£900 reward" through a call.\
+m081543 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Server Message" claims authority and threatens email data being "lost permanently."\
+m090174 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080399 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "We detected" unusual sign-in activity claims account security authority.\
+m091469 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Urgent" pressures calling to collect a complimentary holiday or "£10,000 cash."\
+m079418 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090352 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081490 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Request For Deactivation" suggests a possible consequence without identifying what will be deactivated.\
+m087299 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082411 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079555 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082920 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m078113 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083785 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091875 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "ree entry" offers a chance to win an iPod for texting.\
+m079851 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "soon exceed your limit" pressures action and "Administrator" claims authority.\
+m078192 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m087702 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084713 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "PayPal You sent a payment" presents an official transaction notification.\
+m088613 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083272 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083731 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079827 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090394 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "TXTstar" presents an official order and billing notification with customer service instructions.\
+m080187 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "EXPIRATION" sets a deadline, "Chase Online" claims authority, and "Enter your user details" requests information.\
+m079890 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "USAA safeguards your account" claims authority and "access may be restored" implies restricted access.\
+m081149 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Help desk Administrator Service" claims authority to require activation.\
+m082644 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Track Your Shipment" uses FedEx's authority to encourage action.\
+m081945 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Apple ID" claims authority, "locked" threatens consequences, and "Verity your account informations" requests details.\
+m082787 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "last 72 hours" imposes a deadline for Bitcoin payment under threat of exposure.\
+m083862 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "package has been returned" pressures payment through an apparent FedEx notification.\
+m091789 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "all 4 FREE" offers digital content for clicking a link.\
+m092272 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "won £5000" promises a substantial cash reward for calling.\
+m080643 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Best regards,PayPal" claims organizational authority while directing registration.\
+m091355 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083366 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "further disabling" threatens consequences, "Chase" claims authority, and "restore your account" directs online account recovery.\
+m081875 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Human resources" claims authority and "update your information's" requests personal details.\
+m082886 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Your Outlook Exceeded" presents a branded account-limit warning.\
+m080891 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090651 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080434 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Confirm your informations" requests personal information.\
+m090234 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT" pressures calling to claim a guaranteed "£800 prize."\
+m083400 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "quarantined block messages" claims administrative authority, while "Incoming Transfer" provides payment bait for releasing messages.\
+m092520 | 0 | 0 | 0 | ? | 0 | 0 | 0 | 0 | "claim this weeks offer" addresses voucher holders but does not specify whether the reward is free.\
+m083650 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082841 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Activate now" pressures action, "mail service 2019" claims authority, and "confirming this email address" requests information.\
+m081418 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083946 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" claims authority and "will be closed" threatens account loss.\
+m091375 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT" and "2nd attempt" pressure calling to collect a "£2,000 Bonus Caller Prize."\
+m090831 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "free of charge" offers a handset upgrade and "Offer ends today" establishes urgency.\
+m091335 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "randomly picked you" promises a "£400 reward" for simply calling.\
+m087137 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082526 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "DHL NOTIFICATION" presents an official package arrival notice.\
+m089508 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "call ... NOW" pressures immediate collection of a "£2,000 Xmas prize."\
+m081218 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Human Resources/Payroll Department" claims official authority to direct readers to the ADP portal.\
+m091216 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089739 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "NOW" pressures texting quiz answers for a "chance 2 WIN £100 Cash."\
+m080993 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Email Team" claims authority and "Verify and upgrade" requests account verification.\
+m079792 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m089554 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "24Hrs free" offers free initial content to encourage texting.\
+m090236 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m078891 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082702 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "undelivered clustered mails" pressures remedial action and "Admin Support" claims authority.\
+m083760 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m087917 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT" and "final try" pressure calling to collect a "£2000 Bonus Caller Prize."\
+m082942 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082415 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Microsoft Alert" claims authority, "deactivated" threatens consequences, and "sign in" requests authentication.\
+m088340 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083452 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Delivery Exception" and "Incorrect Delivery Address" signal a threatened delivery failure.\
+m082382 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083228 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | "skype or whatsapp for faster communication" requests moving communication to another platform.\
+m084445 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Click here by 2022-08-23 07:12" imposes a deadline and "Proofpoint Encryption" claims authority.\
+m079743 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "protect your account from deletion" threatens account loss to encourage clicking.\
+m087904 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE sexy pic" offers free content in exchange for texting.\
+m086596 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081487 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "removed from our server" threatens consequences, "EmailAlert" claims authority, and "verify your e-mail account" requests verification.\
+m091720 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091740 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "won the £1450 prize" promises substantial money for simply calling.\
+m080071 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080956 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" claims authority and "E-Credit Payment transfer pending" offers incoming money as bait.\
+m090429 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Bloomberg -Message center" claims organizational authority to encourage applying.\
+m083660 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Confirm Your Password Now" requests credentials and pressures immediate action.\
+m082656 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "RESTRICTED PERMANENTLY" threatens consequences, "ABSA SECURITY" claims authority, and "UPDATE your records" requests information.\
+m083664 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091063 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE minutes" and "FREE camcorder" offer incentives for replying or calling.\
+m088033 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Ur balance is now £500" uses an apparent monetary reward to encourage another quiz response.\
+m080369 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081308 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "account will be blocked" threatens consequences, "IT-Service Help Desk" claims authority, and "update your account" requests information.\
+m089039 | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | "REPLY with NAME & AGE" explicitly requests personal information and age.\
+m082786 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084455 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Pay fees R99.13" uses an apparent official RAM delivery invoice to request payment.\
+m086378 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080330 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090882 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "call now" pressures claiming a "free nokia mobile + free camcorder" for immediate delivery.

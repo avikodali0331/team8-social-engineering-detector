@@ -1,0 +1,25 @@
+m081778 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "USAA" claims authority and "Log on to view your documents" requests authentication.\
+m080437 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "USAA Rewards Contact Centre" offers cashback redemption through an attachment.\
+m080701 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Bank of America" claims authority while "Temporarily locked" creates pressure.\
+m080893 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "PayPal" and "Support" offer pending funds through a link that will "expire soon."\
+m081528 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | "Email Storage Alert" threatens restrictions, requests an account upgrade and offers "15GB free."\
+m082054 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Account administration claims, deletion "within the next 48hrs" and "verify and cancel" create pressure.\
+m091976 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091762 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "WIN a £200 Shopping spree" offers a chance to win for texting STORE.\
+m083135 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m078619 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m064478 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m078653 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088559 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082388 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "Outlook" threatens mail restrictions and requests "fill and SUBMIT" without identifying the requested information.\
+m080401 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Our local post-office" and "DHL-AWB" lend authority to the download request.\
+m089735 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084671 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "OneDrive Storage" lends authority to the contract review and document link.\
+m079677 | 1 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "Urgent" creates pressure, but "Account Information Update" ambiguously implies a request for details.\
+m090819 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m027393 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082778 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082211 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "The Trust needs" invokes institutional authority, while "Click HERE ASAP" pressures immediate action.\
+m084723 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081001 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Account Service" threatens account lockout unless the reader verifies their email account.\
+m080293 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Blacklist Monitoring service" claims authority and warns of the "risk of being blocked."

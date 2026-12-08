@@ -17,7 +17,8 @@ see the same examples.
 
 Subcommands
   score     write one score file per set: <out>/scores_<set>.csv (msg_id + 8 score columns).
-            Sets: val, test (pool splits), normal_val, normal_test, test250, probes.
+            Sets: val, test (pool splits), normal_val, normal_test, test250, probes; round 2 adds trainval
+            (pool train + val), test2 and normal_test2.
   tune      thresholds from validation only (pool val + normal_val), the same policy as the LR:
               trained signals: best F1 with precision >= 0.80 on pool val (keyword labels, or the
               app labels given with --val-labels; a blank cell leaves that message out for that signal);
@@ -176,6 +177,9 @@ def load_set(name: str, splits: Path, probes: Path) -> pd.DataFrame:
     if name in ("train", "val", "test"):
         pool = pd.read_csv(splits / "pool.csv")
         return pool[pool.split == name].reset_index(drop=True)
+    if name == "trainval":  # round 2: pool train + val, tuned by cross-fitting
+        pool = pd.read_csv(splits / "pool.csv")
+        return pool[pool.split.isin(["train", "val"])].reset_index(drop=True)
     if name == "probes":
         if not probes.exists():
             raise SystemExit(f"{probes} not found (the 50 probes).")
@@ -186,7 +190,7 @@ def load_set(name: str, splits: Path, probes: Path) -> pd.DataFrame:
     return pd.read_csv(path)
 
 
-TEST_SETS = ("test", "normal_test", "test250", "probes")
+TEST_SETS = ("test", "normal_test", "test250", "probes", "test2", "normal_test2")
 
 
 def current_device() -> str:

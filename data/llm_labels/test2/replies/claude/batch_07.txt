@@ -1,0 +1,25 @@
+m083380 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Wellsfargo Account and Card are Temporarily Locked" brand alert reporting a locked state
+m083081 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "upgrade on our website" + "We require you verify below"
+m081520 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "FINAL-WARNING" signals a threatened consequence
+m090280 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081523 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "Email will be blocked... permanently loose your data" + "Email Administrator"; "upgrade test" unclear as login
+m079578 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Your email is almost full" implies but doesn't state a consequence
+m083291 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | OneDrive/Microsoft brand notice "An official document has been shared with you"
+m081636 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m085138 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m081023 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "within 48Hours... suspend your account" + "The Mail Team" + "account information needs to be updated"
+m078665 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m090435 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m083939 | 1 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Bloqueo del Vehiculo - Multa no pagada" threatens block; issuing authority implied, not named
+m081255 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Temporary Block on your card" + "serve all customers" + "Not updating your profile"
+m083353 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | WeTransfer brand notice "please download files here"
+m080065 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | PayPal brand used to push "Download the PayPal App... Click here"
+m080906 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "request to deactivate email... processed shortly" + "Email Administrator"
+m081194 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+m080469 | ? | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Urgent technical notification" without deadline + "IT Service Notice" + "reconfirm login"
+m082423 | 0 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "FedEx" brand + "track and pay" may imply payment details
+m082258 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "blocked... if not upgraded within 48hrs" + "E-mail Support"; "upgrade" unclear as account update
+m081297 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Alibaba Inquiry Notification" brand notice
+m081028 | 1 | 1 | 1 | ? | 0 | 0 | 0 | 0 | "Failure to verify... reversal of the payment" + "USAA" + "verify your information"; payment as bait unclear
+m081981 | ? | ? | 0 | 0 | 0 | 0 | 0 | 0 | "unidentified informations on your account ID" implies a problem, no named sender or consequence
+m082560 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "Delete & Close Your Account Within 48 hours" + "Security"; "confirm if you made this request" unclear

@@ -1,0 +1,25 @@
+m088549 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE NOKIA Or Motorola" offered to get reader to "Call Mobileupd8"
+m092411 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "WON a guaranteed £1000 cash or a £2000 prize" for a phone call
+m090624 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "ringtone TOTALLY FREE" + "reply GO to this message right now!"
+m080984 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "SunTrust" + "update your account information" + "remove the limitations" "today"
+m091550 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080139 | 0 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "our bank" "Customer services" + implied "update online" but no direct request to update
+m081358 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Email Security Alert" + "verify your account now" + "else you account will be blocked"
+m077960 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080692 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081171 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Bank of America" alert + "fill out all the requested information" + "prevent your account from being suspended"
+m086365 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079723 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" security notice with "new security safeguard" link
+m080115 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m088698 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "hot downloads ... for FREE! Just click & open the next link"
+m084436 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "IT Supports" quarantine notice + "before they are deleted" + review link may imply login
+m083520 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090481 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT!" "won a £900 prize GUARANTEED" "Call" "Valid 12hours only"
+m077818 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082861 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090879 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE Bluetooth" offered to get reader to "Call MobileUpd8"
+m084067 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Server Admin" notice of "six messages still pending"
+m091527 | 1 | ? | 0 | 1 | 0 | 0 | 0 | 0 | "800 un-redeemed" points to claim by call + "Expires" + unnamed "Account Statement" issuer
+m080062 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Your USAA Checking/Savings Account Urgent Alert"
+m080270 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "IT Services" asks to "contact the ITS Helpdesk" about "Change Password", possibly genuine
+m082147 | 1 | ? | 1 | 1 | 0 | 0 | 0 | 0 | "verify your account profile immediately" + "accept the e-payment transfer" + unnamed bank notice

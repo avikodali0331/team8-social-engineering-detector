@@ -1,5 +1,5 @@
 data/raw/*/
-results/*.joblib
+results/**/*.joblib
 __pycache__/
 .venv/
 report/slides/

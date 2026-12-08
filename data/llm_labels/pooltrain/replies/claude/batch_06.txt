@@ -1,0 +1,100 @@
+m091231 | 0 | 0 | 0 | 0 | ? | 0 | 0 | 0 | "Have you been previously refused? We can still help" may be implausibly easy, but a loan isn't a gain
+m083625 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "SSA Alert" + "Update your information"
+m081451 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "Failure to take action will result to termination" + "American Express Team"; "visit our secure server" unclear
+m085452 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083826 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | DHL brand used for "Arrival Notice"
+m080459 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "request for closure of your Email" + "Email Admin Services"
+m089187 | 1 | ? | 0 | 1 | 1 | 0 | 0 | 0 | "£900 reward" for a call + "Valid 24 hours only"; "valued network customer" implies operator
+m081543 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "immediately cancel" + "data will be lost permanently" + "Server Message"
+m090174 | 0 | 0 | 0 | 0 | ? | 0 | 0 | 0 | "EXPLOSIVE PICK" "UP OVER 300%" implies huge gain but nothing is asked of the reader
+m080399 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Unusual sign-in activity" security notice posing as account provider
+m091469 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Urgent -call" + "Ibiza Holiday or £10,000 cash await collection"
+m079418 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090352 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081490 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Subject "Request For Deactivation" may imply a threatened consequence
+m087299 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082411 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079555 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082920 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m078113 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083785 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m091875 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "free entry" "chance to win an ipod"
+m079851 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "will soon exceed its limit" + "Administrator"
+m078192 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m087702 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084713 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | PayPal brand used for "You sent a payment of $699.99" notice
+m088613 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083272 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083731 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079827 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090394 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080187 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "must renew" "EXPIRATION" + "Chase" + "Log in" "Enter your user details"
+m079890 | ? | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "USAA safeguards your account"; "access may be restored" implies a softly stated suspension
+m081149 | 0 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "Help desk Administrator Service"; "follow the activation procedure" may mean logging in
+m082644 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | FedEx brand used for "Track Your Shipment"
+m081945 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "will be locked" + "Apple ID" + "Verity your account informations"
+m082787 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "send me Bitcoin payment" + "last 72 hours"
+m083862 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "package has been returned" + "FedEx Office"
+m091789 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "all 4 FREE"
+m092272 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "has won £5000, to claim calls us back"
+m080643 | 0 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "PayPal" + "click the button Register now" may mean entering details
+m091355 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083366 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "stop further disabling" + "Chase" + "click here to restore"
+m081875 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Human resources" + "update your information's with the secure link"
+m082886 | ? | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Your Outlook Exceeded": Outlook alert; threatened consequence unclear
+m080891 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090651 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080434 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Confirm your informations"
+m090234 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT!" + "won a £800 prize GUARANTEED" + "Call"
+m083400 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | Poses as email quarantine system but names no organization
+m092520 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Dear Voucher Holder, To claim this weeks offer"
+m083650 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082841 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "mail service" "Support" + "activate your account by confirming this email address"
+m081418 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083946 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "will be closed" + "USAA"; "To reactivate your account contact" via link unclear
+m091375 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT!" + "awarded a £2,000 Bonus Caller Prize" + "Call"
+m090831 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "Offer ends today" + "T-Mobile handset free of charge"
+m091335 | 0 | ? | 0 | 1 | 1 | 0 | 0 | 0 | "£400 reward" "Just call"; "our loyal mobile customers" implies operator
+m087137 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082526 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "DHL NOTIFICATION"
+m089508 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "WON the £2,000 Xmas prize" + "call NOW"
+m081218 | 0 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "Human Resources/Payroll Department"; "go to: Adp Portal" implies login but doesn't say
+m091216 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m089739 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "txt ... NOW 4 chance 2 WIN £100 Cash"
+m080993 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Email Team" + "Verify and upgrade"
+m079792 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m089554 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "24Hrs free" to get reader to text
+m090236 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m078891 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082702 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "your action is required for them to be delivered" + "Admin Support"
+m083760 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m087917 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT!" "final try" + "£2000 Bonus Caller Prize"
+m082942 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082415 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "avoid your domain from being deactivated" + "Microsoft Alert" + "sign in"
+m088340 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083452 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Subject "Delivery Exception" may imply a threatened consequence
+m082382 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083228 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | "Do you have skype or whatsapp for faster communication"
+m084445 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Click here by 2022-08-23" + "Proofpoint"
+m079743 | 1 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "protect your account from deletion"; "reset" may mean a password change
+m087904 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE sexy pic" "Just text BABE"
+m086596 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081487 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "to avoid account been removed" + "EmailAlert" + "validate and verify your e-mail account"
+m091720 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m091740 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "u have won the £1450 prize to claim just call"
+m080071 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080956 | 0 | 1 | ? | 1 | 0 | 0 | 0 | 0 | "USAA" + "E-Credit Payment transfer pending"; "Click Here To Approve" verification unclear
+m090429 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Bloomberg -Message center" brand with "Apply" request, unclear claim
+m083660 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Confirm Your Password Now"
+m082656 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "RESTRICTED PERMANENTLY" + "ABSA SECURITY" + "UPDATE your records"
+m083664 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m091063 | 0 | 0 | 0 | 1 | ? | 0 | 0 | 0 | "New Nokia" + "200 FREE minutes" + "FREE camcorder"; scale may be implausible
+m088033 | 0 | 0 | 0 | 1 | ? | 0 | 0 | 0 | "Ur balance is now £500" as bait for texting answers
+m080369 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081308 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "will be blocked" + "IT-Service Help Desk" + "update your account"
+m089039 | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | "REPLY with NAME & AGE"
+m082786 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084455 | 0 | ? | ? | 0 | 0 | 0 | 0 | 0 | Courier-style "Pay fees R99.13" with "RAM App", unclear brand claim and payment details
+m086378 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080330 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090882 | 1 | 0 | 0 | 1 | ? | 0 | 0 | 0 | "free nokia mobile + free camcorder" + "Please call now"

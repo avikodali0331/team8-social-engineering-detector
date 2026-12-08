@@ -1,0 +1,100 @@
+m089956 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082400 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Please Confirm Your Account"
+m088717 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "WIN £100 of Music Gift Vouchers" via weekly draw, a chance not a certain gain
+m080811 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "USAA Security Preferences Message" brand notice
+m092505 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080444 | 0 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "Chase OnlineSM Account Verification" heading, no explicit request to verify
+m088943 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Thanks for your ringtone order" + "call customer services" billing claim
+m081417 | 0 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | "Click Here To Receive Payment" + "account confirmation" + "Navy Federal Credit Union"
+m084552 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "verify your account information" + "to continue using your Apple ID" + "The Billing Team"
+m084930 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084844 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081488 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082546 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Parabéns" + "Cupom promocional" frames coupon as something won
+m079205 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m088592 | ? | 0 | 0 | ? | 0 | 0 | 0 | 0 | "hurry up" with no deadline + "reply WILD" to get "my pics"
+m081229 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "LAST WARNING YOUR EMAIL ADDRESS WILL BE BLOCKED"
+m081938 | ? | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "PayPal" + "click the link below to Secure your Account" + "Unusual activities" warning
+m089299 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "enter r weekly draw 4 a £250 gift voucher"
+m089041 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083857 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "To continue using your address" + "please confirm your ownership"
+m092570 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m086230 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082880 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083608 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "lock up your account" + "UPGRADE NOW" + "security team"; upgrade not settled as update
+m079178 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079905 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080141 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Click Here to sign in with your email to view the document"
+m091053 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081217 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Action Required" without deadline or consequence
+m083171 | 1 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "your card has been blocked" + "Please log in below"; issuer implied, not named
+m089318 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "WON a £2,000 Bonus Caller Prize" + "Call ASAP"
+m086477 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083891 | 1 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Multa no pagada - bloque de vehiculos" implies official body, none named
+m089591 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m077558 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m087175 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083150 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "terminate your email account" + "Email Admin"
+m089406 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090573 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Your £900 prize" + "CALL NOW"
+m085136 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m089355 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Txt PARK to 69696 now!"
+m086297 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090452 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Claim a 200 shopping spree, just call now"
+m090540 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Free Msg: Ringtone!"
+m080556 | 1 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "If don't upgrade your mail box, you will not receive more emails"
+m091687 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083401 | ? | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "devem verificar e efetuar logon" + staff migration notice; "agora" refers to migration
+m079222 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m091261 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Latest Motorola, Nokia etc. all FREE"
+m084274 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Failure to login" + "permanent account closure" + "Account Department"
+m083579 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "blacklisted, because your have failed to verify your account"
+m083845 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "close or suspend your account" + "Customer Support"
+m086094 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081948 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "PayPal" + "temporarily limited what you can do with your account"
+m083913 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081566 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "Email Security Alert" + "password has expired" + "locked out"; sign-in only implied
+m080639 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "PAYPAL" charge notice + "Resolve It Now"
+m078358 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090585 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081968 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081010 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Click here to Logging and Verify your Account"
+m090155 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "call 08000776320 now"
+m091287 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "claim your reward of 3 hours talk time"
+m092205 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "800 un-redeemed S.I.M. points" + "Expires 26/11/04"
+m084145 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081626 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "The Dropbox Team" + "Sign in with your e-mail to view document"
+m089392 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Reply DATE now!"
+m077859 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083029 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "enter your email address and then your password" + "Registered phone number"
+m083866 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090930 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090161 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m092558 | 1 | 0 | 1 | ? | 0 | 1 | 0 | 0 | "I need your address and dob asap"; product trial may or may not be a gift
+m086424 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081039 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083119 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Failure to activate your account in 24 hours" + "Navy Federal Credit Union"
+m083447 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082496 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "blocked" + "if not re-validated within 48hrs" + "click on your email"
+m088378 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m089372 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "won a £800 prize GUARANTEED" + "Valid 12hrs only"
+m089984 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m092425 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081483 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m092178 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "800 un-redeemed S. I. M. points" + "Expires 06/11/04"
+m083516 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m085591 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079809 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083786 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Wells Fargo. Bill Pay: Payee'(s) Added" brand notice
+m080054 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "verify your Account" + "Permanent closure of Account" + "Technical support team"
+m082003 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Urgent Attention Luno User" + "submit all details required"
+m086685 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m089901 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "won a £2000 prize GUARANTEED" + "Valid 12hrs only"
+m079546 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Password will expire in 3 days" + "Validate E-mail" + "IT-Service Help Desk"
+m080288 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "update your full information" + "result in temporary suspension"
+m083302 | 0 | 1 | 1 | 0 | 0 | 0 | 1 | 0 | "Verify my account" + "Head of Customer Communications" + "deleted this latter after you verify"
+m078695 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079805 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084167 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m087835 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080778 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "RE-VALIDATE YOUR MAILBOX"

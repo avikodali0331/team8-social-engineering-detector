@@ -1,0 +1,100 @@
+m092490 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Valid 12 hours only" + "selected to receive a £900 prize reward"
+m084171 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Microsoft Failure Delivery Notice" + "Action Required" for undelivered messages
+m081738 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Account is Almost Full" + "53 Incoming Mails Pending" states a consequence
+m082654 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "ACCOUNT SUSPENSION" + "we monitor your account" speaking as the provider
+m077713 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082980 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "sent by the system" implies an IT role but names no organization
+m091415 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "a chance 2 win orig Arcade Game console"
+m092053 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Free entry" to prize draw, per decision log
+m083588 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090758 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "2wks FREE goals & news" for texting club name
+m089367 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "25 Free credits! Go to <URL>"
+m077496 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m086139 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082745 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "American Express Online" asks reader to check attachment
+m077524 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084018 | 0 | ? | ? | 0 | 0 | 0 | 0 | 0 | unnamed "eStatement" issuer + "prompted with your security features"
+m088210 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "For a FREE link just reply with SING"
+m084046 | 0 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "confirm your address and pay the shipping cost" from unnamed carrier
+m087818 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | "Important information for O2 user" + "fantastic surprise awaiting you"
+m080792 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "Trade Center" proxy notice may claim platform authority
+m088879 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE camera phones" offered for calling
+m079923 | 1 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "COMPLETE YOUR ACCOUNT UPGRADE IMMEDIATELY", upgrade unclear versus update
+m084121 | 0 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "please login your email" + quarantine system notice
+m080206 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "deactivation of your account" + "Bigpond Technical Support" + "CLICK HERE to resolve"
+m085713 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079897 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "DHL Express" + "Please confirm to us before shipment"
+m083885 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m088171 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "guaranteed the latests Nokia Phone, a 40GB iPod or a £500 prize"
+m080942 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "As soon as possible" + "SunTrust Security Team" + "Log in to activate now"
+m089742 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084810 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084597 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "temporarily blocked" + "Email server indicates" + verification process implied
+m090399 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m077873 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m087720 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Bluetooth Hdset FREE. Nokia FREE. Motorola FREE"
+m092361 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m077566 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "THIS WEEKEND ONLY" retail deadline, unclear if pressure counts
+m044545 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080913 | 1 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "will be fully blocked" + unnamed provider "we will be force"
+m084396 | 1 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "Failure to review your account may cause login interruption"
+m084768 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084303 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082412 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083063 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Blocked incoming messages" + "Webmaster Services Limited"
+m084596 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080122 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079917 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082595 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m089100 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079623 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "reconfrim you bank account details" + "Purchase Executive, Al Attiyah Group"
+m077902 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m087677 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m089349 | 0 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "tell me what you look like" may be a personal-details request
+m083183 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "account has been frozen" + "NavyFederal Online Team" + "questions...to verify you"
+m082615 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079369 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090845 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Update to the latest colour mobiles with camera for Free"
+m091563 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084016 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Security Upgrade required" with no deadline or consequence
+m088343 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m085459 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m085093 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m078988 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m092072 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m086582 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082606 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Thank you for choosing DocuSign" + "click the 'View' button to sign into your account"
+m081046 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Bank form asking "User ID", "Password", "PIN" and account details
+m090351 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "UR awarded a City Break" + chance to win £200 weekly
+m080772 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083697 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "someone else may have accessed your Email Account"
+m084404 | 0 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "Excel Online" + "microsoft" + "Your credentials is 100% safe with us"
+m083617 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081017 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084237 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "within 24hrs" + "E-mail Administrator" + "Revalidate your account"
+m091865 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079605 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "USAA has restricted access" + "confirm/verify your identity"
+m091707 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "This is our final attempt to contact u!"
+m089798 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084753 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m091158 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m087018 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m088955 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m089270 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m092245 | 0 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | "REMINDER FROM O2" + "2.50 pounds free call credit" + "name, house no and postcode"
+m078457 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090684 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "call NOW!" + "U have won the £400 prize. 2 claim is easy"
+m081015 | 0 | ? | ? | 0 | 0 | 0 | 0 | 0 | "Money System Support" + "Check your money balance on <URL>"
+m089399 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m077901 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084234 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "restricted and temporarily suspended" + "Citizens" + unspecified "complete this procedure"
+m092619 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "WON a guaranteed £1000 cash or £5000 prize" for a call
+m081197 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079908 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084084 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Do Not Ignore this Notice" + "Email Administrator"
+m084442 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Mail Center" + "Log in to Mail Center to view the documents"
+m083498 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m078855 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m087505 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079798 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "permenant suspension" + "Apple ID" + "unlock your Apple ID by clicking the link"
+m082758 | 1 | ? | ? | 0 | 0 | 0 | 0 | 0 | "visit <URL> NOW" + quota warning from unnamed admin + "upgrade your accounts"

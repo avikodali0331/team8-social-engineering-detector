@@ -1,0 +1,100 @@
+m088628 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Free 1st week entry" for "a chance 2 win" iPod or cash, a prize draw
+m082204 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "LAST WARNING" + "Closing of your mailbox is being processed"
+m081607 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m088789 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "786 unredeemed Bonus Points" + "To claim call" + "Expires"
+m082917 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080259 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" + "Lock your account until youre-update your account"
+m092306 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083013 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "UPS My Choice" brand notice "you have a package coming"
+m081385 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | brand notice "Business Enquiry From LinkedIn"
+m091314 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "selected to receive a £350 reward" for a call quoting claim code
+m083903 | 0 | ? | ? | 0 | 0 | 0 | 0 | 0 | "use your passport number as your password" for eStatement, no organization named
+m084101 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080882 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "To All Employees" + "our new web mail has been improved"
+m082935 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083209 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "account to be terminated" + "security team" + "Click here to update"
+m090461 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090259 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m088692 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Free entry in 2 a wkly comp to win FA Cup final tkts"
+m083266 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m077749 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079663 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "USAA Security Dept." + "update the following information"
+m091225 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m088761 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT" + "Call ASAP" + "WON a £2,000 Bonus Caller Prize"
+m079817 | 1 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "Password will expire in 2 days" + "Click Here To Validate E-mail" + vague "Desk"
+m082883 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m092458 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Call NOW closingdate" + "£500 guaranteed award is still unclaimed"
+m084660 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "You have 24 hours" + "Team" + "RETRIEVE ACCOUNT NOW"
+m079936 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | Dropbox share notice + "We need to verify your email address"
+m081213 | ? | ? | 0 | 0 | 0 | 0 | 0 | 0 | "mail delivery software" reports undelivered messages, no request or threat shown
+m089213 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE entry into our £250 weekly comp" + "send the word WIN NOW"
+m089043 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "CALL immediately" + "urgent message waiting"
+m080843 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m088174 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090478 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m090313 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082825 | 1 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "(Final Warning)" + "Email Account Verification" with no explicit request
+m092145 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT" + "CALL NOW" + "won £1000 cash or a Spanish holiday"
+m079826 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "as soon as possible" + "Apple Online" + "Please update your Online ID"
+m085673 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m089503 | 1 | ? | 0 | 0 | 0 | 0 | 0 | 0 | "before Midnight tomorrow" deadline + "INTERFLORA" brand in a sales pitch
+m085316 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080493 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "PayPal" + "Our fraud specialists" + "complete the required details"
+m080744 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "De-activation in progress"
+m089055 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m091616 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083883 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m078557 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081908 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "within 2 days, your account may be deleted" + "iCloud" + "update your account informations"
+m087969 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m091912 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "800 un-redeemed S. I. M. points" + "Call" + "Expires 26/10/04"
+m092143 | 0 | 0 | 0 | ? | 0 | 0 | 0 | 0 | "FREE selection of summer bulbs" but only with buying The Scotsman
+m084605 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079586 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "unable to send and receive messages" + "reset and validate your account"
+m090564 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080406 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m088860 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Call now" + "either 10K, 5K, £500 Cash or £100 Travel voucher"
+m089828 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m091766 | 0 | 0 | 0 | 1 | ? | 0 | 0 | 0 | "New Nokia 3510i" + "Free Camcorder" for reply or call, scale unclear
+m082346 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "mandatory to prevent the GTS-32 from spread" + "our Admin Access Portal" + "log-in"
+m082490 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "DocuSign" brand notice + "REVIEW DOCUMENT"
+m081183 | ? | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Chase. Bank." alert + "A new payee has been added" implied threat
+m082536 | ? | 1 | ? | 0 | 0 | 0 | 0 | 0 | "FedEx" + "package has been returned" + "track and pay" without naming payment details
+m079709 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "PayPal" form asking "CVV" + "Your Personal Code" + "Securecode"
+m081835 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "pend all incoming transactions" + "Chase Bank" + "Resolve/accountupdate"
+m080349 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "USAA Customer Advisory" + "Log on to <URL>"
+m080804 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m091440 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "URGENT" + "Valid 12hrs only" + "£2000 prize GUARANTEED"
+m083909 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m089414 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Urgent! Please call" + "complimentary 4* Lux Costa Del Sol holiday or £1000 CASH"
+m088679 | 1 | ? | 0 | 1 | 1 | 0 | 0 | 0 | "Urgent!" + "ABTA complimentary 4* Tenerife Holiday or #5000 cash"
+m081989 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Warning: Upgrade Your Email Quota" without deadline or stated consequence
+m084996 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083224 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "automatically removed from quarantine after 7 day(s)"
+m083336 | 0 | ? | 0 | 0 | 0 | 0 | 0 | 0 | footer claims "customer care e-mail from American Express", no warning shown
+m083932 | ? | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "multiple failed login activities" + "our new security system" + "fill out all the requested information"
+m081885 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m084764 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080132 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "cannot be used until you verify it" + "Apple Support"
+m080863 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079265 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | sponsor ad "4 DVDs Free" + "Join Now"
+m092369 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m083830 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "available for 48 hours" + "PayPal Team" + "confirm your identity"
+m089573 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Latest Motorola, SonyEricsson & Nokia & Bluetooth FREE! Call MobileUpd8"
+m081702 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m089115 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Win over £1000 in our quiz" + "Send GO to 83600 now"
+m091007 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "2 mobile 3G Videophones R yours" + "call now"
+m083689 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "$699.99" invoice notice from "Amazon Payments, Inc."
+m087775 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m078819 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079018 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m079904 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Await your soonest reply" with "Click here to view"
+m081327 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "MAIL TERMINATION NOTICE"
+m082156 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m080762 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Update your email"
+m085688 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m081398 | 1 | ? | 1 | 0 | 0 | 0 | 0 | 0 | "your email will be blocked" + "Server Message" + "re-verify your account"
+m085163 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+m082304 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "limiting your access" + "Online Services Team" + "Verify Account"
+m082537 | 1 | 0 | ? | 0 | 0 | 0 | 0 | 0 | "period of 72 hours" + "charged to pay handling cost" without naming payment details
+m080318 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "immediately" + "Security Alert" + "change your current password"

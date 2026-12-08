@@ -1,0 +1,166 @@
+{
+  "messages": 1799,
+  "seed": 8,
+  "folds": 5,
+  "keyword": {
+    "urgency": {
+      "labeled": 1799,
+      "positives": 199
+    },
+    "fake_authority": {
+      "labeled": 1799,
+      "positives": 263
+    },
+    "info_request": {
+      "labeled": 1799,
+      "positives": 166
+    },
+    "gift_offer": {
+      "labeled": 1799,
+      "positives": 130
+    },
+    "too_good_to_be_true": {
+      "labeled": 1799,
+      "positives": 100
+    },
+    "age_probing": {
+      "labeled": 0,
+      "positives": 0
+    },
+    "secrecy": {
+      "labeled": 0,
+      "positives": 0
+    },
+    "platform_migration": {
+      "labeled": 0,
+      "positives": 0
+    }
+  },
+  "app": {
+    "urgency": {
+      "labeled": 1691,
+      "positives": 377
+    },
+    "fake_authority": {
+      "labeled": 1649,
+      "positives": 321
+    },
+    "info_request": {
+      "labeled": 1692,
+      "positives": 242
+    },
+    "gift_offer": {
+      "labeled": 1762,
+      "positives": 221
+    },
+    "too_good_to_be_true": {
+      "labeled": 1773,
+      "positives": 78
+    },
+    "age_probing": {
+      "labeled": 1399,
+      "positives": 4
+    },
+    "secrecy": {
+      "labeled": 1397,
+      "positives": 1
+    },
+    "platform_migration": {
+      "labeled": 1400,
+      "positives": 2
+    }
+  },
+  "app_label_source": {
+    "app_pooltrain": 1200,
+    "keyword": 399,
+    "app_poolval": 200
+  },
+  "cells_where_app_and_keyword_differ": {
+    "urgency": 207,
+    "fake_authority": 160,
+    "info_request": 102,
+    "gift_offer": 120,
+    "too_good_to_be_true": 37
+  },
+  "fold_sizes": {
+    "0": 360,
+    "1": 360,
+    "2": 360,
+    "3": 359,
+    "4": 360
+  },
+  "fold_by_source": {
+    "0": {
+      "chat": 45,
+      "ham": 45,
+      "legit_email": 44,
+      "phishing": 145,
+      "spam": 81
+    },
+    "1": {
+      "chat": 45,
+      "ham": 45,
+      "legit_email": 45,
+      "phishing": 144,
+      "spam": 81
+    },
+    "2": {
+      "chat": 45,
+      "ham": 45,
+      "legit_email": 45,
+      "phishing": 145,
+      "spam": 80
+    },
+    "3": {
+      "chat": 45,
+      "ham": 45,
+      "legit_email": 45,
+      "phishing": 144,
+      "spam": 80
+    },
+    "4": {
+      "chat": 45,
+      "ham": 45,
+      "legit_email": 45,
+      "phishing": 144,
+      "spam": 81
+    }
+  },
+  "fold_app_positives": {
+    "0": {
+      "urgency": 72,
+      "fake_authority": 58,
+      "info_request": 50,
+      "gift_offer": 47,
+      "too_good_to_be_true": 13
+    },
+    "1": {
+      "urgency": 74,
+      "fake_authority": 64,
+      "info_request": 53,
+      "gift_offer": 45,
+      "too_good_to_be_true": 23
+    },
+    "2": {
+      "urgency": 70,
+      "fake_authority": 67,
+      "info_request": 47,
+      "gift_offer": 44,
+      "too_good_to_be_true": 22
+    },
+    "3": {
+      "urgency": 83,
+      "fake_authority": 72,
+      "info_request": 48,
+      "gift_offer": 40,
+      "too_good_to_be_true": 10
+    },
+    "4": {
+      "urgency": 78,
+      "fake_authority": 60,
+      "info_request": 44,
+      "gift_offer": 45,
+      "too_good_to_be_true": 10
+    }
+  }
+}

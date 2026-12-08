@@ -1,0 +1,25 @@
+m088549 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE NOKIA Or Motorola" encourages the reader to call.\
+m092411 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "Guaranteed £1000 cash or a £2000 prize" for calling promises an implausibly large reward.\
+m090624 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "TOTALLY FREE" ringtone and "right now" encourage an immediate reply.\
+m080984 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "SunTrust" invokes bank authority, while "update your account information" and "today" demand immediate action.\
+m091550 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080139 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Our bank" and "Customer services" invoke banking authority regarding security procedures.\
+m081358 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Email Security Alert" demands account verification "now" to avoid being "blocked without further notice."\
+m077960 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m080692 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081171 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Bank of America" requests "all the requested information" to prevent account suspension.\
+m086365 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079723 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "USAA SECURITY ZONE" invokes bank authority through a security safeguard notice.\
+m080115 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m088698 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | Downloads "for FREE" encourage opening the next link.\
+m084436 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "IT Supports" requests message review "before they are deleted from the server."\
+m083520 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m090481 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | "£900 prize GUARANTEED" for calling and "Valid 12hours only" combine reward bait with urgency.\
+m077818 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082861 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "CANCEL REMOVAL" suggests a possible threatened consequence, but what is being removed is unspecified.\
+m090879 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "FREE Bluetooth" offers a benefit to encourage calling.\
+m084067 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Server Admin" invokes administrative authority through a pending-message notification.\
+m091527 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "800 un-redeemed S. I. M. points" provide reward bait, and "Expires" establishes a deadline.\
+m080062 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "USAA Checking/Savings Account Urgent Alert" invokes bank authority and urgency.\
+m080270 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082147 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | The bank transaction notice demands account verification "immediately" to accept an "e-payment transfer."

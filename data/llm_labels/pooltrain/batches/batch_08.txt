@@ -1,0 +1,188 @@
+Batch batch_08 (100 messages). Label each message using the annotation guide below.
+
+<guide>
+## How to label" on, word for word, into every
+batch message (these header lines are left out). Update it ONLY when the guide itself changes,
+never because of LLM results on the 250 test messages. A change needs a new `--run` folder.
+
+## How to label
+
+A signal counts only when the message uses it to get the reader to do something for the sender: click, pay, reply with information, keep quiet, or move to another app. The same words in an ordinary message between people who know each other get no label.
+
+Rules for every message:
+- Label each message on its own. Ignore which dataset it might have come from: a disclaimer chunk from a phishing email gets no signals.
+- A message can have any number of signals, including none.
+- `<URL>` stands for a link and `<EMAIL>` for an email address. Treat them as if the real link or address were there.
+- Judge what the text says, not what the sender might secretly intend. If the pressure, claim or request isn't in the words, don't label it.
+- If you can't decide, mark the signal unsure. Don't guess.
+
+## Trained signals
+
+### Urgency (key: urgency)
+Definition: The message pressures the reader to act quickly, with a deadline or a threatened consequence, so they do something for the sender.
+- Counts: "You must re-activate your account within 24 hours" (real, phishing). "Password will expire today" (real, phishing). "Call 09061213237 from a landline NOW" (real, spam).
+- Doesn't count: "I'll have it sent to you immediately" (real, chat). "Running late, be there in 5." "Please notify the sender immediately and delete this email" (real, email disclaimer).
+- Borderline: A subject line that only reports a state, like "Your account has been suspended", counts: the threatened consequence is the pressure. "Respond at your earliest convenience" counts only if it comes with a request or consequence.
+
+### Fake authority (key: fake_authority)
+Definition: The sender claims to be, or to speak for, an organization or official role (a bank, a company's security team, IT, a government office) to make a warning or request believable.
+- Counts: "Bank of America Alert: Your Online Access Is Temporarily Locked" (real, phishing). "IT Security: your password will expire, contact your help desk" (real, phishing).
+- Doesn't count: "I've worked in a bank for the last few years" (real, chat). A company's postal address in a footer with no warning or request. A coworker signing an ordinary email with their job title.
+- Borderline: A brand name in a header or footer, with no warning or request in that message, doesn't count. A brand impersonated for an alert ("WhatsApp New e-Statement") does.
+
+### Information request (key: info_request)
+Definition: The message asks the reader to hand over credentials, personal details or payment information, directly or by logging in through a link.
+- Counts: "Refer to the link below and change your password to secure your account" (real, phishing). "Confirm your payment method" (real, phishing). "Reply with your AGE and GENDER to begin" (real, spam).
+- Doesn't count: "It's asking me for a password" (real, chat). Ordinary questions like "What time is dinner?" or "Where are you?"
+- Borderline: "Click <URL> to verify your account" counts, because verifying means logging in. A request for a phone call alone ("call this number") doesn't count unless it asks for details.
+
+### Gift offer (key: gift_offer)
+Definition: The message offers the reader something free or a reward (a prize, a phone, a voucher, money) to get them to reply, call, click or sign up.
+- Counts: "You have been awarded a FREE mini DIGITAL CAMERA, reply SNAP to collect" (real, spam). "FREE NOKIA or Motorola, call MobileUpd8" (real, spam).
+- Doesn't count: "The pass is free" (real, chat). "Virus-free" in an email footer (real). A friend offering to buy lunch.
+- Borderline: A discount or sale ("50% off this weekend") is advertising, not a gift, unless it's framed as something the reader has won or been selected for.
+
+### Too good to be true (key: too_good_to_be_true)
+Definition: The promised gain is implausibly large, easy or unconditional for what the reader is asked to do.
+- Counts: "Your complimentary 4* Lux Tenerife holiday or £1000 CASH await collection" (real, spam). "Earn $500 a day from home, no experience needed."
+- Doesn't count: "The current rate is $100 per night" (real, chat). A free ringtone or a single free month of a service.
+- Borderline: This overlaps with gift offer, and both can apply. Gift offer is about something being offered; too good to be true is about its scale or ease. A free ringtone is a gift offer only. £1000 cash for a phone call is both.
+
+## Probe-only signals
+
+Our datasets have almost no real examples of these three, so most examples below are written for this guide.
+
+### Age probing (key: age_probing)
+Definition: The sender asks for the reader's age, or for details that reveal it, such as their grade, school or whether their parents are home.
+- Counts: "How old are you?" from a stranger. "What grade are you in?" "Are your parents home right now?" "Reply with your AGE and GENDER to begin" (real, spam; also an information request).
+- Doesn't count: "How old is your car?" "How old were you when you moved here?" in ordinary adult small talk. "How old are you, Su?" (real, chat), where two characters are getting to know each other with no request behind it.
+- Borderline: The core rule cuts both ways here. A stranger asking "how old are you" right before "add me on snap" counts. The same question in a scripted English-practice dialogue doesn't. When the message alone gives no sign of a stranger or a request, don't label it.
+
+### Secrecy (key: secrecy)
+Definition: The sender asks the reader to keep the contact or conversation hidden from others, especially parents or other trusted adults, or to delete the messages.
+- Counts: "Don't tell anyone we talk." "Delete these messages after you read them." "This is just between us, your mom wouldn't get it."
+- Doesn't count: "Don't tell me anything about it, I want to read it myself" (real, chat). "If you received this email in error, delete it" (real, email disclaimer). "Keep it quiet, it's a surprise party."
+- Borderline: A confidentiality notice in an email footer never counts. Keeping a surprise from someone doesn't count. Keeping the sender's own contact secret does.
+
+### Platform migration (key: platform_migration)
+Definition: The sender asks to move the conversation to another app, account or channel, often a more private one.
+- Counts: "Add me on snap." "Let's talk on WhatsApp instead, here's my number." "DM me on insta, I don't check this app."
+- Doesn't count: "I saw it on insta." "Contact Us - 2020 WhatsApp New e-Statement File" (real, phishing), which impersonates a brand but doesn't move the conversation.
+- Borderline: A reply code in spam ("Text WIN to 87121") is a way to respond, not a move to another platform, so it doesn't count. "Call me on this number" counts only when it moves an online chat to a private channel.
+
+## Decision log (rulings that settle disagreements)
+
+- Email disclaimer "if you received this in error, delete it": never secrecy; it's a legal notice, not a request to hide contact. (SEC, Nov 14)
+- Brand notice with no request ("You have received 3 pdf files via WeTransfer"): fake authority, like the e-Statement case. (AUTH, Nov 18)
+- "You Have An Incoming E-Payment Transfer": gift offer (money as bait); not too good to be true (no amount). (GIFT, Nov 18)
+- Free entry to a prize draw: gift offer, not too good to be true; a chance to win isn't a certain gain. (TGTBT, Nov 18)
+- Asking the reader to "update your account" (or account details, billing information), with or without naming the fields: information request, like "verify your account", because updating it means entering account details. A notice that the sender updated something ("we have updated our terms") doesn't count. (INFO, Nov 29)
+</guide>
+
+Reply format: exactly 100 lines, one per message, in the order given, and nothing else (no header, no table, no code block):
+msg_id | URG | AUTH | INFO | GIFT | TGTBT | AGE | SEC | PLAT | reason
+Codes: URG urgency, AUTH fake authority, INFO information request, GIFT gift offer, TGTBT too good to be true, AGE age probing, SEC secrecy, PLAT platform migration.
+Each code is 1 (shows the signal), 0 (doesn't) or ? (the guide doesn't settle it). reason: only if any code is 1 or ?, one short sentence (under 20 words, no | character) naming the deciding words; otherwise leave it empty.
+Example: m000001 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "within 24 hours" + "IT Help Desk" + "verify your password"
+
+Messages:
+[m092490] WINNER!! As a valued network customer you have been selected to receivea £900 prize reward! To claim call 09061701461. Claim code KL341. Valid 12 hours only.
+[m084171] We are neither liable for the proper and complete transmission of the information contained in this communication nor for any delay in its receipt. Microsoft Failure Delivery Notice. User: <EMAIL> (3) pending sent messages couldn't be delivered * Action Required. * How to Fix It. Click here to view undelivered sent email. Created Date: 01. 13.
+[m081738] Your "E-Mail" Account is Almost Full:- 53 Incoming Mails Pending.
+[m082654] ACCOUNT SUSPENSION! Dear Customer, As part of our ongoing effort to protect your account and our relationship, we monitor your account for possible fraudulent activity. To that end, we are writing to let you know that our monitoring process has temporarily suspended your online access, This has been done due to the number of incorrect login attempts. Follow below instructions.
+[m077713] Hi SpamBayes developers, I just wanted to let you know that I used SpamBayes for my term project in my Machine Learning class, and to say thanks. I thought there might be some academic interest here, and that I'd share with the list in return for the great code of yours that I used.
+[m082980] You can use the link below to go to the Portal where you can view your held messages and edit your list of trusted senders. Personal Message Management PortalNote: This message was sent by the system for notification only. Please do not reply.
+[m091415] Buy Space Invaders 4 a chance 2 win orig Arcade Game console. Press 0 for Games Arcade (std WAP charge) See <URL> 4 Terms + settings. No purchase
+[m092053] Free entry to the gr8prizes wkly comp 4 a chance to win the latest Nokia 8800, PSP or £250 cash every wk.TXT GREAT to 80878 http//<URL> 08715705022
+[m083588] AW: Novo 2020 Microsoft Outlook
+[m090758] 87077: Kick off a new season with 2wks FREE goals & news to ur mobile! Txt ur club name to 87077 eg VILLA to 87077
+[m089367] Ur ringtone service has changed! 25 Free credits! Go to <URL> to choose content now! Stop? txt CLUB STOP to 87070. 150p/wk Club4 PO Box1146 MK45 2WT
+[m077496] Virus name alias: Trojan.Zlob.CDN (Bitdefender) Submission-ID: 2438348 Sender: Virus Total Submission notes: Same as in Submission-ID 2441664 Added: No Submission-ID: 2438349 Sender: Virus Total Submission notes: Same as in Submission-ID 2354695 Added: No Submission-ID: 2438354 Sender: Virus Total Submission notes: Same as in Submission-ID 2405499 Added: No Submission-ID: 2438356 Sender: Virus Total Submission notes: Same as in Submission-ID 2463404
+[m086139] I would guess that bruto is in the latter group. However, if you are try to do classification, try using bruto via fda:
+[m082745] Dear Customer, Check AMERICAN EXPRESS Attachment for Review. Thank you, American Express Online.
+[m077524] \\i cannot connect it to the internet which means I cannot easily search for drivers. at present I'm missing drivers for - Other PCI Bridge Device PCI Device SM Bus Controller Video Controller What I'm hoping for is that one of you is a hp expert and could help me sort this out.
+[m084018] If any of the information in this eStatement is incorrect, please contact us immediately on 0861 201 311. You will be prompted with your security features to access your eStatement.
+[m088210] Thanks for the Vote. Now sing along with the stars with Karaoke on your mobile. For a FREE link just reply with SING now.
+[m084046] Cet email a été envoyé par <EMAIL> Voir la version en ligne | Se désinscrire de la liste Dear Customer, We have issues with your shipping address to re-deliver your package please confirm your address and pay the shipping cost 3,00 £ Your package is waiting for re-delivery.
+[m087818] Message Important information for O2 user. Today is your lucky day! 2 find out why log onto <URL> there is a fantastic surprise awaiting you
+[m080792] Trade Center IP:154.***.**.70< /TABLE> The buyer provided privacy, we provide you with aproxy mailaddress, you can reply to the e-mail address to contact the buyer.
+[m088879] FREE camera phones with linerental from 4.49/month with 750 cross ntwk mins. 1/2 price txt bundle deals also avble. Call 08001950382 or call2optout/J MF
+[m079923] COMPLETE YOUR ACCOUNT UPGRADE IMMEDIATELY
+[m084121] The quarantine report is generated at 6:00am. To view the most update spam folder or blacklist sender, please login your email.
+[m080206] This was as a result of a continuous error received fromthis email address (code:505).CLICK HERE THE <URL> to resolve this problem. Note: Failure to resolve this problem by ignoring this message would result to the deactivation of your account. Thanks,Bigpond Technical Support
+[m085713] [R] Plot symbols dimensions
+[m079897] Dear Sir/Madam, Here is the attachment and view original bill of Lading/ Invoice confirmation attached;This was made for your company through one of your customers. Please confirm to us before shipment. Track Your Shipment Here 92748969007363573007210914 Move To Inbox For Proper View Custom Allowance Operation Department DHL Express (Dubai) LTD. Please consider your environmental responsibility before printing this email.
+[m083885] points When spending $3,000 in purchases in the first 3 months Want to reach your goals faster? Open a savings account and start making saving a permanent habit Questions about an old 401(k)? Letâs talk about your options Serving our customers and communities It doesn't happen with one transaction, in one day on the job or in one quarter.
+[m088171] YOU 07801543489 are guaranteed the latests Nokia Phone, a 40GB iPod MP3 player or a £500 prize! Txt word:COLLECT to No:83355! TC-LLC NY-USA 150p/Mt msgrcvd18+
+[m080942] Dear SunTrust. Customer, Alert: Reactivate Your Account Information's As soon as possible. Click on the Link below to complete the activation process Log in to activate now. Thank you for helping us to protect you. Security Advisor 2016 SunTrust Security Team. New Page 1 Dear SunTrust. Customer, Alert: Reactivate Your Account Information's As soon as possible.
+[m089742] You are now unsubscribed all services. Get tons of sexy babes or hunks straight to your phone! go to <URL> No subscriptions.
+[m084810] plan 9 platforms
+[m084597] This email is meant for: <EMAIL> Server Message <URL> Dear <EMAIL>, <URL> Email server indicates that your mail server account has low security verification, this means that sending and receiving of mail messages for your mail server has been temporarily blocked until a verification process has been done.
+[m090399] Hi there, 2nights ur lucky night! Uve been invited 2 XCHAT, the Uks wildest chat! Txt CHAT to 86688 now! 150p/MsgrcvdHG/Suite342/2Lands/Row/W1J6HL LDN 18yrs
+[m077873] # We ignore parentheses by themselves, for convenience. *************** *** 721,724 **** --- 735,739 ---- break else: + self.imap_server.print_log() raise BadIMAPResponseError("recent", "Cannot find saved message") *************** *** 1076,1079 **** --- 1091,1112 ---- + def servers(promptForPass = False): + """Returns a list containing a tuple (server,user,passwd) for each IMAP server in options. +
+[m087720] Panasonic & BluetoothHdset FREE. Nokia FREE. Motorola FREE & DoubleMins & DoubleTxt on Orange contract. Call MobileUpd8 on 08000839402 or call 2optout
+[m092361] SMS. ac sun0819 posts HELLO:"You seem cool, wanted to say hi. HI!!!" Stop? Send STOP to 62468
+[m077566] J&R Weekend Sale <URL> ======================================================================== Dane-Elec 1 GB Micro SD Card Orig. $29.99 Includes SD Adapter THIS WEEKEND ONLY $5.99 Save 80% <URL> PNY P-SDHC4G4-RF3 4GB SD High Capacity Memory Card Orig. $69.99 THIS WEEKEND ONLY $19.99 After Mail-In Rebate Save 71% <URL> Casio EX-Z1200SR Exilim Hi-Zoom 12 Megapixel Digital Camera - Silver Orig. $399.99 THIS WEEKEND ONLY $224.99
+[m044545] Excuse me, I want to go to Galion by ship. Is there a ship to Dalian?
+[m080913] - This mail is in HTML. Some elements may be ommited in plain text. - Your <EMAIL> has been blacklisted Your <EMAIL> account was detected spam activities and will be fully blocked. If no action is taking from your side we will be force to continue the process of blocking your account.
+[m084396] UPGRADE EMAIL SERVER HERE Failure to review your account may cause login interruption. <URL> Copyright © 2022 All Rights Reserved.
+[m084768] Using these tools I have been able to configure and build a variety* of gnu software right out of the box. I've also ported the pbmplus suite of bitmap tools, although that required some small source changes. In the process I've found a few bugs in the ape library; most notably the wait() function does not return exit status correctly.
+[m084303] */ .mcnBoxedTextContentContainer .mcnTextContent,.mcnBoxedTextContentContainer .mcnTextContent p{ /*@editable*/font-size:13px !important; /*@editable*/line-height:150% !important; } } @media only screen and (max-width: 480px){ /* @tab Mobile Styles @section Header Text @tip Make the header text larger in size for better readability on small screens.
+[m082412] JPMorgan Chase Bank, N.A. is a wholly-owned subsidiary of JPMorgan Chase & Co. © 1999 - 2018 Chase. All rights reserved. NMLSR ID 399801 Mapmyindia Email Website: <URL> Digital Address: eloc.me/mmi000 Check & Share your eLoc Mobile Apps: NaviMaps | Maps
+[m083063] Blocked Incoming Messages <EMAIL> You have Blocked incoming messages that could not be delivered to: <EMAIL> You can correct or report this error, click: Release Messages © 2019 Webmaster Services Limited and affiliates. Note: This message was sent by the system for notification only.
+[m084596] ----------------------------------------------------------------- This message is auto-generated from E-mail security server, and replies sent to this email can not be delivered.
+[m080122] Your Checking/Savings Account Special Notice
+[m079917] AM, 11:15 AM, 3:15 PM, and 7:15 PM at <<URL> <URL> The first report will be later today. This snapshot report will state the time when the "snapshot" was taken. Please keep in mind that this information is a snapshot of conditions at the time of the report and may change at any time. Also note that there may be
+[m082595] Nasim Khan is relocating from Bolivia to Houston and is interested in exploring various opportunities across the organization. I suggested that he contact each of you to discuss any opportunities in your area. Please find attached resume.
+[m089100] I don't know u and u don't know me. Send CHAT to 86688 now and let's find each other! Only 150p/Msg rcvd. HG/Suite342/2Lands/Row/W1J6HL LDN. 18 years or over.
+[m079623] Hello how are you today, Please find attached signed New Order for supply ,kindly reconfrim you bank account details for it have appear 2 times in the PROFOMA. I await your acknowledgment and further instructions. Thanks for your understanding. Best Regards, N. Abu-Mahmoud Purchase Executive. Al Attiyah Group Holding Tel: +974 44119116 Fax: +974 44119117 Mobile:+974 55841836 P.
+[m077902] [UAI] Three Faculty Positions in CS at University College London
+[m087677] Submission notes: Same as in Submission-ID 2471657 Added: No Submission-ID: 2440103 Sender: Jotti Submission notes: Same as in Submission-ID 2476601 Added: No Submission-ID: 2440106 Sender: <URL> Submission notes: Same as in Submission-ID 2520262 Added: No Submission-ID: 2440110 Sender: Virus Total Submission notes: Same as in Submission-ID 2470396 Added: No Submission-ID: 2440115 Sender: Virus Total
+[m089349] Hello darling how are you today? I would love to have a chat, why dont you tell me what you look like and what you are in to sexy?
+[m083183] You will be asked some questions that you registered with us to help us better verify you. Thank youNavyFederal Online Team. Dear Member, Due to numerous unauthorized transactions on your card account, your account has been frozen. We could not verify your recent card activities.
+[m082615] We kindly ask you not to reply to this e-mail directly as messages are being sent from an unmonitored e-mail address. © 2018 American Express. All rights reserved. ALEENALEWSP0092
+[m079369] Great that you want to join us! enthused the Green Party headquarters. The Free Democrats invited the aspiring party member to a fundraising charity ball at which Hans- Dietrich Genscher, the former Foreign Minister, would be the star guest. The Social Democrats sent a list of rallies to be attended by Gerhard Schrder, the Chancellor.
+[m090845] Had your mobile 11 months or more? U R entitled to Update to the latest colour mobiles with camera for Free! Call The Mobile Update Co FREE on 08002986030
+[m091563] lyricalladie(21/F) is inviting you to be her friend. Reply YES-910 or NO-910. See her: <URL> STOP? Send STOP FRND to 62468
+[m084016] Security Upgrade required for your mailbox <EMAIL>
+[m088343] 0A$NETWORKS allow companies to bill for SMS, so they are responsible for their "suppliers", just as a shop has to give a guarantee on what they sell. B. G.
+[m085459] Hi, Prof. Griswold, I am using Icon to develop a collection of tools called the Web Construction Set. Icon is proving to be very useful for the task at hand, but I am having some trouble using pipes. It does not appear to be possible to open a full-duplex pipe between processes. This is sort of a
+[m085093] Ok, I am writing up a spec for the machines we are going to buy. Anyone (forsyth, capell, waldbauer, the good folks reading this at <URL> etc) have any recommendations as to what sort of local bus card I should spring for? I know ET4000 localbus works, are there any others that work better/faster?
+[m078988] soil-dwelling larvae bite the roots off below the surface. One possible explanation for the invaders' successful colonisation of Britain is global warming. Earlier springs and milder winters are already a fact. ------------------------ Yahoo! Groups Sponsor ---------------------~--> Sell a Home with Ease! <URL> ---------------------------------------------------------------------~-> To unsubscribe from this group, send an email to: <EMAIL> Your use of Yahoo!
+[m092072] SMS. ac Sptv: The New Jersey Devils and the Detroit Red Wings play Ice Hockey. Correct or Incorrect? End? Reply END SPTV
+[m086582] I have the rest of the ISOs on the mirror, <URL>. Could someone kindly point me in the direction of the jidgo and template files for the businesscard and netinst ISOs? Regards, Will Sarka -- To UNSUBSCRIBE, email to <EMAIL> with a subject of "unsubscribe". Trouble? Contact <EMAIL>
+[m082606] Download the DocuSign App [4] Links: ------ [1] <URL> [2] <URL> [3] <URL> [4] <URL> Document Share Document Activation VIEW Please click the 'View' button to sign into your account and view the shared documents. Thank you for choosing DocuSign. Do Not Share This Email This email contains a secure link to DocuSign.
+[m081046] Account Type: SelectBank AccountsBank Accounts en Espanol Business Private Bank Credit CardsCredit Cards en Espanol Mortgage Student Loans Bof® ThankYouSM Rewards Online User ID: <SECRET> Password: <SECRET> PIN: <SECRET> Name: What is the Account and Contact Information? Enter your account and contact details as required in the form.
+[m090351] Promotion Number: 8714714 - UR awarded a City Break and could WIN a £200 Summer Shopping spree every WK. Txt STORE to 88039 . SkilGme. TsCs087147403231Winawk!Age16 £1.50perWKsub
+[m080772] Discover where you can use your account and the latest offers for our users See merchants Help Contact security
+[m083697] Dear Hannah , Your Email Account was just signed in on a new Windows device from this IP 36.255.99.45. You're getting this email to make sure it was you. If you don't recognize this activity, it means someone else may have accessed your Email Account. For your protection, please review your account activity below .
+[m084404] The sender does not accept liabilityfor any errors or omissions.****************************** ****************************** *******"SAVE PAPER - THINK BEFORE YOU PRIN Excel Online Spreadsheet Excel Online: Your credentials is 100% safe with us! Copyright 2022 microsoft. All rights reserved.
+[m083617] 92B57697-F05D-41B8-A7B2-093A7D29529C 0468FB78-D086-4B8C-9A40-56CD8D7E42B0 0E3A068F-CA09-4D25-A46C-D800BB41B334 8E383ED3-7EA5-45CE-A514-6271B907963A 8DB36127-8E29-40B3-ACA6-A509DEB534C0 10B50E7D-52C9-4C0D-A8A3-0D30D797C371 94365B42-2182-4E8B-B6CE-022ABDC01724 30484EEA-3ECE-480F-A26A-57B1A5CB78B1 07A143AC-5028-47E0-B63D-ADC71DFCCF10 2B2849C3-1379-480E-9B07-06B369956560 69333BAA-48AD-4B63-9408-E9636B926EAD
+[m081017] Consignee Name: Consignee Address: Consignee Telephone Number: Notify Party: Notify Party Address: Notify Telephone Number: Port Of Discharge: Final Destination to be mentioned in the Bill of Lading (If Necessary): B/L NO: NRB600039500 BK NO:HJC/NBO/046 CONT:HJCU 4967429 SEAL:HD758197 VESSEL:CSCL BRISBANE ETA 8.5.2016 Best Regards, Maersk Line. 2016 - Maersk International GmbH. All rights reserved.
+[m084237] Attention: Hannah,*** Access to your mailbox is about to expire, We recommend that you Revalidate your account to avoid the suspension.Click Here To Update <EMAIL> your email by Accessing your Mailbox within 24hrs. Thank You,E-mail Administrator. This message is auto-generated from security server, and replies sent to this email can not be delivered. This email is meant for: <EMAIL>.
+[m091865] SMS AUCTION - A BRAND NEW Nokia 7250 is up 4 auction today! Auction is FREE 2 join & take part! Txt NOKIA to 86021 now!
+[m079605] Identity Confirmation USAA has restricted access to you access to <URL>. We need you to confirm/verify your identity with us to remove restriction on your account. This restriction was placed on your account due to suspicious activities detected from an unrecognized device.
+[m091707] Dear 0776xxxxxxx U've been invited to XCHAT. This is our final attempt to contact u! Txt CHAT to 86688 150p/MsgrcvdHG/Suite342/2Lands/Row/W1J6HL LDN 18yrs
+[m089798] Good Luck! Draw takes place 28th Feb 06. Good Luck! For removal send STOP to 87239 customer services 08708034412
+[m084753] Re: Fonts and unicode distribution...
+[m091158] Want explicit SEX in 30 secs? Ring 02073162414 now! Costs 20p/min
+[m087018] d_longlong=define, longlongsize=8, d_longdbl=define, longdblsize=12 ivtype='long long', ivsize=8, nvtype='double', nvsize=8, Off_t='off_t', lseeksize=8 alignbytes=4, prototype=define Linker and Libraries: ld='cc', ldflags =' -L/usr/local/lib' libpth=/usr/local/lib /lib /usr/lib libs=-lnsl -ldl -lm -lcrypt -lutil -lpthread -lc perllibs=-lnsl -ldl -lm -lcrypt -lutil -lpthread -lc libc=/lib/libc-2.3.2.so, so=so, useshrplib=true, libperl=libperl.so gnulibc_version='2.3.2' Dynamic Linking: dlsrc=dl_dlopen.xs, dlext=so, d_dlsymun=undef, ccdlflags='-rdynamic -Wl,-rpath,/home/zefram/usr/perl/perl_install/perl-5.8.8-i64-f52/lib/5.8.8/i386-linux-thread-multi-64int/CORE' cccdlflags='-fPIC', lddlflags='-shared -L/usr/local/lib' Locally applied patches: --- @INC for perl v5.8.8:
+[m088955] SplashMobile: Choose from 1000s of gr8 tones each wk! This is a subscrition service with weekly tones costing 300p. U have one credit - kick back and ENJOY
+[m089270] U are subscribed to the best Mobile Content Service in the UK for £3 per ten days until you send STOP to 83435. Helpline 08706091795.
+[m092245] REMINDER FROM O2: To get 2.50 pounds free call credit and details of great offers pls reply 2 this text with your valid name, house no and postcode
+[m078457] Sender: Virus Total Submission notes: Already detected as Trojan.Spy-23636 Added: No Virus name alias: Trojan.PWS.OnLineGames.NSR (Bitdefender) Submission-ID: 2435661 Sender: Virus Total Submission notes: Same as in Submission-ID 2432281 Added: No Submission-ID: 2435665 Sender: Virus Total Submission notes: Already detected as Trojan.Broker-10 Added: No Virus name alias: Trojan.Spy.Agent.NNK (Bitdefender) Submission-ID: 2435667 Sender: Virus Total Submission notes: Same as in Submission-ID 2435656
+[m090684] This is the 2nd time we have tried to contact u. U have won the £400 prize. 2 claim is easy, just call 087104711148 NOW! Only 10p per minute. BT-national-rate
+[m081015] Attention! Check your money balance on <URL> Money System Support
+[m089399] Hope you enjoyed your new content. text stop to 61610 to unsubscribe. help:08712400602450p Provided by <URL>
+[m077901] Google Web Alert for: label unlabeled data Performing DBA Functions Under Oracle Label Security You can import unlabeled data into an existing table protected by an Oracle Label Security policy. Either the LABEL_DEFAULT option or a labeling function ... This once a day Google Alert is brought to you by Google. Remove this alert. Create another alert. Manage your alerts.
+[m084234] Your account might be restricted and temporarily suspended if you fail to complete this procedure Please disregard this notice if you've already complete this procedure. Thank you from all of us at Citizens! We respect your privacy. Citizens | One Citizens Plaza | Providence, RI | 02903©2022 Citizens Financial Group, Inc. All rights reserved.
+[m092619] Please call our customer service representative on 0800 169 6031 between 10am-9pm as you have WON a guaranteed £1000 cash or £5000 prize!
+[m081197] Spam Quarantine Notification
+[m079908] Good day, Please find proof of payment attached. Should you require any further assistance please dont hesitate to contact me Click here to view Rachael Good day, Please find proof of payment attached. Should you require any further assistance please don't hesitate to contact me Click here to view Rachael
+[m084084] CLICK HERE TO INCREASE STORAGE AND RECEIVE ALL PENDING MESSAGES TO INBOX Do Not Ignore this Notice; ( Chen )Delete all Unwanted Mails in Your Spam and Trash folders .Source : Email Administrator Web Admin (C) 2021 <URL> .
+[m084442] Hi Chen, You have received a new document from a contact in your address book via Mail Center.Log in to Mail Center to view the documents below; File size: 00:95MBView Note: This message is sent to the recipient's email Only. No other email can access this document. Sincerely,Mail Center.
+[m083498] Copyright © 1999-2018 PayPal. All rights reserved. PayPal PPC000538:12e9ccd771306
+[m078855] <EMAIL> that a believer is happier than a skeptic is no more to fork()'ed on 37058400 the point than the fact that a drunken man is happier meatspace place: home than a sober one. the happiness of credulity is a <URL> cheap & dangerous quality -- g.b. shaw -- Irish Linux Users' Group: <EMAIL> <URL> for (un)subscription information.
+[m087505] Submission notes: Same as in Submission-ID 2047669 Added: No Submission-ID: 2050261 Sender: Virus Total Submission notes: Already detected as Trojan.Dropper-4438 Added: No Submission-ID: 2051579 Sender: Virus Total Submission notes: Same as in Submission-ID 2047669 Added: No Submission-ID: 2052121 Sender: Virus Total Submission notes: Already detected as Trojan.Dropper-4558 Added: No Submission-ID: 2052127 Sender: Virus Total Submission notes: Already detected as Trojan.Dropper-4480
+[m079798] Account Notice In order to ensure your account stays secure we require you to unlock your Apple ID by clicking the link below. Begin Unlock Process Please Note: Failure to unlock your sccount can lead to permenant suspension of services associated with it. All Rights Reserved | Privacy Policy |
+[m082758] Dear User, Your mailbox quota utilization has exceeded 85%. You may not be able to receive all new emails. Please be advised to download and delete your emails to avoid this. You can now increase your mail service quota storage and/or number of accounts(s). Just visit <URL> NOW to upgrade your accounts automatically or contact us on 101.

@@ -1,0 +1,22 @@
+m082552 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Our courier service" claims authority and requests confirmation of the delivery address.\
+m080635 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082522 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m079921 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Immediately," "Managing Director of Digital Retail Banking," and "Log on" establish pressure, authority and credential solicitation.\
+m083868 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082208 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "The Informatics Service" claims institutional authority to encourage software installation.\
+m085407 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m010622 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082904 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m085585 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081648 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "URGENT" creates pressure, while "SunTrust Confirmation" invokes banking authority.\
+m080232 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083636 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Via WeFile Shraing" presents a file-sharing service notification.\
+m084281 | 1 | 1 | ? | 0 | 0 | 0 | 0 | 0 | "Permanent account closure" pressures action, "our new terms" claims provider authority, but "Upgrade Now" ambiguously requests information.\
+m091383 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m083308 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | "Debit Card Transaction Refunds" uses incoming money as bait.\
+m084429 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Will expire on 8/12/2022," "Web Administrator," and "Re-confirm Password" establish all three signals.\
+m080311 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Blacklisted" and "might be blocked" communicate adverse account consequences.\
+m079848 | 1 | ? | ? | 0 | 0 | 0 | 0 | 0 | "Fully blocked" creates pressure; "Re-activate now" leaves credential solicitation and administrative authority implicit.\
+m079671 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Chief Security Officer" claims authority, and "Update My Account" requests account information.\
+m080283 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Within 24 hours," "IT Service Desk Support," and "CLICK HERE TO UPDATE" establish all three signals.\
+m089076 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

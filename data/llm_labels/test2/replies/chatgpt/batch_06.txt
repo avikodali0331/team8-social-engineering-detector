@@ -1,0 +1,25 @@
+m081575 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084701 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Email Service - Action Alert" presents an official service notification.\
+m081004 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Verify your account now" threatens an "account lock out."\
+m090226 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m081588 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Your DHL parcel" and "our courier" establish claimed authority for the download request.\
+m015820 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084625 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "ACCOUNT VERIFICATION FOR YOUR MAILBOX" implies verifying account credentials.\
+m080864 | ? | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "Urgent Document" suggests urgency without explicitly demanding immediate action.\
+m079839 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | "UPGRADE YOUR SECURITY NOW!!" demands immediate action.\
+m090041 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m051965 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084668 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Confirm Password" requests credentials.\
+m090003 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m085147 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m085950 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084325 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | "Important (16) emails" are inaccessible, and the server error notification presents official service authority.\
+m083085 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | "Confirm account now" and "restricted within 48" working hours demand account verification under deadline.\
+m080048 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084371 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m047011 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m091359 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m082143 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m056165 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\
+m084102 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | "Verify immediately," "all messages and files will be lost," and "provider" combine verification, pressure and claimed authority.\
+m081633 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
