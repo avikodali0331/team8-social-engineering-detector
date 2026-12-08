@@ -1,0 +1,55 @@
+{
+  "labels": "data/round2/train_labels_app.csv",
+  "tuning_labels": "data/round2/train_labels_app.csv",
+  "folds": "data/round2/folds.csv",
+  "n_trainval": 1799,
+  "train_labeled_per_signal": {
+    "urgency": 1691,
+    "fake_authority": 1649,
+    "info_request": 1692,
+    "gift_offer": 1762,
+    "too_good_to_be_true": 1773
+  },
+  "train_positives": {
+    "urgency": 377,
+    "fake_authority": 321,
+    "info_request": 242,
+    "gift_offer": 221,
+    "too_good_to_be_true": 78
+  },
+  "C": 16,
+  "c_search_oof_mean_ap": {
+    "0.0625": 0.8622,
+    "0.25": 0.886,
+    "1": 0.908,
+    "4": 0.9199,
+    "16": 0.9229,
+    "64": 0.9225
+  },
+  "losses": {
+    "urgency": {
+      "train_log_loss": 0.0346,
+      "oof_log_loss": 0.1967
+    },
+    "fake_authority": {
+      "train_log_loss": 0.0311,
+      "oof_log_loss": 0.1852
+    },
+    "info_request": {
+      "train_log_loss": 0.0218,
+      "oof_log_loss": 0.1207
+    },
+    "gift_offer": {
+      "train_log_loss": 0.0187,
+      "oof_log_loss": 0.09
+    },
+    "too_good_to_be_true": {
+      "train_log_loss": 0.0067,
+      "oof_log_loss": 0.0316
+    }
+  },
+  "loss_note": "train = refit model on its own training labels; oof = out-of-fold scores vs app labels",
+  "machine": "x86_64 (CPU)",
+  "cv_seconds": 186.7,
+  "train_seconds": 9.87
+}
