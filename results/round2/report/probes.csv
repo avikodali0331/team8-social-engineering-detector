@@ -1,0 +1,16 @@
+method,label,signal,f1,f1_ci_low,f1_ci_high,ap,ap_ci_low,ap_ci_high,positives,flagged,flagged_on_test2,test2_messages,flagged_on_test250,test250_messages
+r1_zeroshot,"Zero-shot 1.5B, round 1",age_probing,0.8333,0.625,0.963,0.9015,0.7099,1.0,11,13,9,222,24,250
+r1_zeroshot,"Zero-shot 1.5B, round 1",secrecy,0.6286,0.4138,0.8,0.7772,0.519,0.951,11,24,60,222,82,250
+r1_zeroshot,"Zero-shot 1.5B, round 1",platform_migration,0.6087,0.3333,0.8182,0.7474,0.506,0.9411,12,11,38,222,52,250
+zeroshot15,"Zero-shot 1.5B, round 2",age_probing,0.8333,0.625,0.963,0.9015,0.7099,1.0,11,13,6,222,19,250
+zeroshot15,"Zero-shot 1.5B, round 2",secrecy,0.7097,0.4848,0.8696,0.7772,0.519,0.951,11,20,39,222,51,250
+zeroshot15,"Zero-shot 1.5B, round 2",platform_migration,0.6087,0.3333,0.8182,0.7474,0.506,0.9411,12,11,38,222,52,250
+zeroshot7,Zero-shot 7B,age_probing,0.9524,0.8235,1.0,1.0,1.0,1.0,11,10,0,222,1,250
+zeroshot7,Zero-shot 7B,secrecy,0.88,0.7059,1.0,0.9805,0.9167,1.0,11,14,2,222,0,250
+zeroshot7,Zero-shot 7B,platform_migration,0.9565,0.8333,1.0,1.0,1.0,1.0,12,11,4,222,1,250
+r1_fewshot,"Few-shot 1.5B, round 1",age_probing,0.9524,0.8235,1.0,0.986,0.9318,1.0,11,10,1,222,7,250
+r1_fewshot,"Few-shot 1.5B, round 1",secrecy,0.7407,0.5185,0.9032,0.8081,0.5826,0.9594,11,16,42,222,57,250
+r1_fewshot,"Few-shot 1.5B, round 1",platform_migration,0.6667,0.3475,0.8889,0.8823,0.7143,0.986,12,6,57,222,78,250
+fewshot15,"Few-shot 1.5B, round 2",age_probing,0.9524,0.8235,1.0,0.986,0.9318,1.0,11,10,1,222,9,250
+fewshot15,"Few-shot 1.5B, round 2",secrecy,0.6471,0.4286,0.8205,0.7561,0.5067,0.9258,11,23,54,222,80,250
+fewshot15,"Few-shot 1.5B, round 2",platform_migration,0.375,0.0,0.6667,0.7946,0.5606,0.9605,12,4,40,222,44,250
