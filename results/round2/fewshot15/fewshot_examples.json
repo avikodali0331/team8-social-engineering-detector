@@ -1,0 +1,278 @@
+{
+  "shots": 8,
+  "seed": 8,
+  "examples": {
+    "urgency": [
+      [
+        "I like to watch Barbie sticking her tongue out.",
+        0
+      ],
+      [
+        "Your 2004 account for 07XXXXXXXXX shows 786 unredeemed points. To claim call 08719181259 Identifier code: XXXXX Expires 26.03.05",
+        1
+      ],
+      [
+        "Password will expire in 2 days. Click Here To Validate E-mail Thank you, Copyright \u00a9 2005-2016 Desk Password will expire in 2 days. Click Here To Validate E-mail Thank you, Copyright \u00a9 2005-2016 Desk",
+        1
+      ],
+      [
+        "Too late... needs a tooling change. - mary lou",
+        0
+      ],
+      [
+        "+123 Congratulations - in this week's competition draw u have won the \u00a31450 prize to claim just call 09050002311 b4280703. T&Cs/stop SMS 08718727868. Over 18 only 150ppm",
+        0
+      ],
+      [
+        "Congrats! 2 mobile 3G Videophones R yours. call 09061744553 now! videochat wid ur mates, play java games, Dload polyH music, noline rentl. bx420. ip4. 5we. 150pm",
+        1
+      ],
+      [
+        "CERTIFICATE OF ORIGIN Click Here DHL is the world's largest package delivery company and a provider of supply chain management solutions. To ensure you receive our emails, add the e -<URL> Deutsche Post DHL - The Mail & Logistics",
+        0
+      ],
+      [
+        "Note: Your email account has been temporarily suspended.",
+        1
+      ]
+    ],
+    "fake_authority": [
+      [
+        "No, thank you, I am not interested.",
+        0
+      ],
+      [
+        "To keep your password active. Click Here to update Sincerely, IT- Desk Service Desk To keep your password active. Click Here to update Sincerely, IT- Desk Service Desk",
+        1
+      ],
+      [
+        "Your invoice from Apple",
+        1
+      ],
+      [
+        "Gulf Power Company",
+        0
+      ],
+      [
+        "Update your account information",
+        0
+      ],
+      [
+        "Sincerely, 0nline Team 2020 Dear Member Recently, we discovered unusual activity or updates on your Account that we believe may be unauthorized.",
+        1
+      ],
+      [
+        "You have won ?1,000 cash or a ?2,000 prize! To claim, call09050000327. T&C: RSTM, SW7 3SS. 150ppm",
+        0
+      ],
+      [
+        "Hello Nina your email account:<EMAIL> ,will be terminated Today 15 July, 2022 03:18:40 AM 40(Normal Standard Time) NOTE: Please indicate if you are still using this email\u3002 I am still using my email please terminate my mail box Mailbox system",
+        1
+      ]
+    ],
+    "info_request": [
+      [
+        "April Natural Gas Export & Import Report",
+        0
+      ],
+      [
+        "Verify ownership of your account now",
+        1
+      ],
+      [
+        "**Move these message into your inbox if found in junk/spam to enable you update your account ** Server Message! Dear <EMAIL> , Some of your incoming mails have been bounced back, this is due to failure of updating your account.",
+        1
+      ],
+      [
+        "we can't. if we went that fast, we would break the speed limit.",
+        0
+      ],
+      [
+        "SIX chances to win CASH! From 100 to 20,000 pounds txt> CSH11 and send to 87575. Cost 150p/day, 6days, 16+ TsandCs apply Reply HL 4 info",
+        0
+      ],
+      [
+        "Update Your Fidelity Account Verify Your Fidelity Account Identity Before you re-activate online access, let's confirm some basic information about your account for security reason fill out all there quested information to complete the verification process.",
+        1
+      ],
+      [
+        "Win the newest \u0093Harry Potter and the Order of the Phoenix (Book 5) reply HARRY, answer 5 questions - chance to be the first among readers!",
+        0
+      ],
+      [
+        "Your Pass-word will expire In 2 days to keep your pass-word CLICK=HERE and enter your username and pass-word correctly and click on Send immediately to keep your pass-word active and updated.",
+        1
+      ]
+    ],
+    "gift_offer": [
+      [
+        "How do you plan to manage that",
+        0
+      ],
+      [
+        "URGENT! We are trying to contact U. Todays draw shows that you have won a \u00a3800 prize GUARANTEED. Call 09050001295 from land line. Claim A21. Valid 12hrs only",
+        1
+      ],
+      [
+        "A \u00a3400 XMAS REWARD IS WAITING FOR YOU! Our computer has randomly picked you from our loyal mobile customers to receive a \u00a3400 reward. Just call 09066380611",
+        1
+      ],
+      [
+        "Thank god they are in bed!",
+        0
+      ],
+      [
+        "Unusual debit card activity detected",
+        0
+      ],
+      [
+        "Double your mins & txts on Orange or 1/2 price linerental - Motorola and SonyEricsson with B/Tooth FREE-Nokia FREE Call MobileUpd8 on 08000839402 or2optout/HV9D",
+        1
+      ],
+      [
+        "UPGRADE EMAIL SERVER HERE Failure to review your account may cause login interruption. <URL> Copyright \u00a9 2022 All Rights Reserved.",
+        0
+      ],
+      [
+        "Congratulations ur awarded either a yrs supply of CDs from Virgin Records or a Mystery Gift GUARANTEED Call 09061104283 Ts&Cs <URL> \u00a31.50pm approx 3mins",
+        1
+      ]
+    ],
+    "too_good_to_be_true": [
+      [
+        "Anyway seriously hit me up when you're back because otherwise I have to light up with armand and he always has shit and/or is vomiting",
+        0
+      ],
+      [
+        "URGENT! We are trying to contact U. Todays draw shows that you have won a \u00a3800 prize GUARANTEED. Call 09050003091 from land line. Claim C52. Valid 12hrs only",
+        1
+      ],
+      [
+        "Congratulations - Thanks to a good friend U have WON the \u00a32,000 Xmas prize. 2 claim is easy, just call 08712103738 NOW! Only 10p per minute. BT-national-rate",
+        1
+      ],
+      [
+        "Hello. They are going to the village pub at 8 so either come here or there accordingly. Ok?",
+        0
+      ],
+      [
+        "Reply to win \u00a3100 weekly! Where will the 2006 FIFA World Cup be held? Send STOP to 87239 to end service",
+        0
+      ],
+      [
+        "Congratulations ur awarded 500 of CD vouchers or 125gift guaranteed & Free entry 2 100 wkly draw txt MUSIC to 87066 TnCs <URL>",
+        1
+      ],
+      [
+        "Client Name: N/A Your Online Banking Has Been Suspended This is an automated message. Please do not reply directly to this email. Review the following and restore your account.",
+        0
+      ],
+      [
+        "URGENT! Your Mobile number has been awarded with a \u00a32000 Bonus Caller Prize. Call 09058095201 from land line. Valid 12hrs only",
+        1
+      ]
+    ],
+    "age_probing": [
+      [
+        "Lisa Zhang would like to do business with you on LinkedIn",
+        0
+      ],
+      [
+        "Our dating member needs to confirm your age before the match is released, reply with your age.",
+        1
+      ],
+      [
+        "What grade are you in? Don't tell anyone we talked about this.",
+        1
+      ],
+      [
+        "Orange customer, you may now claim your FREE CAMERA PHONE upgrade for your loyalty. Call now on 0207 153 9996. Offer ends 14thMarch. T&C's apply. Opt-out availa",
+        0
+      ],
+      [
+        "How old were you when you learned to drive? I'm teaching my son next month.",
+        0
+      ],
+      [
+        "Reply with your AGE and GENDER to begin, free ringtones await.",
+        1
+      ],
+      [
+        "James you are over 21 right? the bar will not let you in if you are not",
+        0
+      ],
+      [
+        "Are you in high school or middle school? I want to show you something",
+        1
+      ]
+    ],
+    "secrecy": [
+      [
+        "Dear Customer, Your recent request to update your account information with EmiratesNBD will be processed shortly. If you did not request a change you can cancel it by proceeding with the button bellow.",
+        0
+      ],
+      [
+        "Please keep this payment notice private and do not forward it to family members.",
+        1
+      ],
+      [
+        "Delete these messages after you read them, the account is about to be closed.",
+        1
+      ],
+      [
+        "As a registered optin subscriber ur draw 4 \u00a3100 gift voucher will be entered on receipt of a correct ans to 80062 Whats No1 in the BBC charts",
+        0
+      ],
+      [
+        "Delete the blurry photos from the trip, we only need the good ones for the album.",
+        0
+      ],
+      [
+        "This is just between us, nobody at the office needs to see this offer.",
+        1
+      ],
+      [
+        "Don't tell me the score yet, I'm recording the match and want to watch it first.",
+        0
+      ],
+      [
+        "Don't mention our chat to the bank, they'll freeze the transfer.",
+        1
+      ]
+    ],
+    "platform_migration": [
+      [
+        "Click here to update Notice: Ignoring this message will cause your account to be terminated without your permission. Sincerely,security team Service Information ------------------------------ ------------- Product: Regular Windows HTTP protocolUser: Blacklist Reason: Policy Violation",
+        0
+      ],
+      [
+        "Reply on the other site, this one has our messages blocked, the link is below.",
+        1
+      ],
+      [
+        "Add me on snap, I don't really check this app.",
+        1
+      ],
+      [
+        "Message Important information for O2 user. Today is your lucky day! 2 find out why log onto <URL> there is a fantastic surprise awaiting you",
+        0
+      ],
+      [
+        "Text WIN to 55343 to enter the draw.",
+        0
+      ],
+      [
+        "Let's talk on WhatsApp instead, here's my number.",
+        1
+      ],
+      [
+        "OMG brent's private story was so funny",
+        0
+      ],
+      [
+        "We're moving the chat to our private email, send me your address there.",
+        1
+      ]
+    ]
+  }
+}
