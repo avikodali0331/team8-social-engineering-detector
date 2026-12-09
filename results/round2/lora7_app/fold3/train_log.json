@@ -1,0 +1,95 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "device": "NVIDIA L4",
+  "autocast": "torch.bfloat16",
+  "seed": 8,
+  "r": 16,
+  "alpha": 32,
+  "dropout": 0.05,
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+  ],
+  "lr": 0.0002,
+  "batch_size": 8,
+  "max_len": 256,
+  "epochs": 3,
+  "n_train": 1440,
+  "n_val": 359,
+  "trainable_params": 10110464,
+  "val_labels": "data/round2/train_labels_app.csv",
+  "val_labeled_per_signal": {
+    "urgency": 334,
+    "fake_authority": 336,
+    "info_request": 338,
+    "gift_offer": 350,
+    "too_good_to_be_true": 355
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5554,
+      "val_loss": 0.156,
+      "val_macro_ap": 0.9246,
+      "val_ap": {
+        "urgency": 0.9122,
+        "fake_authority": 0.8774,
+        "info_request": 0.9241,
+        "gift_offer": 0.9095,
+        "too_good_to_be_true": 1.0
+      },
+      "train_seconds": 238.5,
+      "val_seconds": 11.6
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.0834,
+      "val_loss": 0.1485,
+      "val_macro_ap": 0.9447,
+      "val_ap": {
+        "urgency": 0.9552,
+        "fake_authority": 0.8876,
+        "info_request": 0.9149,
+        "gift_offer": 0.9656,
+        "too_good_to_be_true": 1.0
+      },
+      "train_seconds": 236.2,
+      "val_seconds": 11.6
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0102,
+      "val_loss": 0.1329,
+      "val_macro_ap": 0.9566,
+      "val_ap": {
+        "urgency": 0.9656,
+        "fake_authority": 0.9008,
+        "info_request": 0.9413,
+        "gift_offer": 0.9754,
+        "too_good_to_be_true": 1.0
+      },
+      "train_seconds": 240.7,
+      "val_seconds": 11.6
+    }
+  ],
+  "train_labels": "data/round2/train_labels_app.csv",
+  "train_labeled_per_signal": {
+    "urgency": 1357,
+    "fake_authority": 1313,
+    "info_request": 1354,
+    "gift_offer": 1412,
+    "too_good_to_be_true": 1418
+  },
+  "train_set": "train",
+  "fold": 3,
+  "folds": "data/round2/folds.csv",
+  "stop_after": null,
+  "load_4bit": true,
+  "grad_checkpointing": true,
+  "best_epoch": 3,
+  "train_seconds_total": 715.4,
+  "train_seconds_to_best_epoch": 715.4,
+  "wall_seconds_total": 750.4
+}
