@@ -142,6 +142,8 @@ def cmd_train(args):
         raise SystemExit("--fold needs --folds")
     if args.stop_after and (args.fold is not None or args.train_set != "trainval"):
         raise SystemExit("--stop-after is for the refit (--train-set trainval, no --fold)")
+    if args.stop_after is not None and not 1 <= args.stop_after <= args.epochs:
+        raise SystemExit(f"--stop-after must be between 1 and --epochs ({args.epochs})")
     torch, tok, model, device, amp, gpu = setup(args.model, args.load_4bit)
     if args.load_4bit:
         from peft import prepare_model_for_kbit_training

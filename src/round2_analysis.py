@@ -67,7 +67,7 @@ def cmd_errors(args):
                                 "share": round(agree_kw / len(sub), 3) if sub else None,
                                 "app_labeled_cells": int(m.sum()), "app_positives": int((y == 1).sum())})
         pd.DataFrame(rows).to_csv(OUT / f"errors_{key}.csv", index=False)
-        print(f"{key}: {len(rows)} missed cells -> {OUT / f'errors_{key}.csv'}")
+        print(f"{key}: {len(rows)} errors (misses + false alarms) -> {OUT / f'errors_{key}.csv'}")
     s = pd.DataFrame(summary)
     s.to_csv(OUT / "errors_summary.csv", index=False)
     if not s.empty:

@@ -384,7 +384,9 @@ Labeling runs built Dec 8 (same guide sha 2b28ab6ab6a4, project_instructions.md 
   process with the same guide and models).
   Labeled Dec 8 (same models; ChatGPT replied to some batches as markdown tables, which parse the same): all 18
   replies clean, Claude vs ChatGPT kappa URG 0.99, AUTH 0.98, INFO 1.00, GIFT 1.00; 63 of 222 messages had an open
-  cell (77 cells, 74 of them Claude unsure), all decided in review.csv. Final positives (consensus + review): URG 73,
+  cell (77 cells, 74 of them Claude unsure), all decided in review.csv. Who decided (`review_decisions.csv`, reasons per
+  cell): Claude Code (Claude Opus 5.5) 55 cells, Avi 22 (checking Claude Code's proposal), not a person alone as the
+  labeling plan says; the report must say so. Final positives (consensus + review): URG 73,
   AUTH 100, INFO 49, GIFT 10, TGTBT 0, probe-only 0.
 - `data/llm_labels/pooltrain` (`src/pooltrain_labels.py input`): the 1,200 phishing/spam/legit messages of pool train
   (642/358/200; chat and ham keep keyword labels) + the 25 messages of poolval batch_01, shuffled seed 8, in 13
@@ -475,6 +477,52 @@ The scale is kept in prompt_meta.json (`score_scale`), later runs in the folder 
 probe-only thresholds start at 0 instead of 0.5. Tuning on log-odds equals tuning on probabilities (checked on
 zeroshot15). Notebook 04 cell A3 removes the old zeroshot7 files and rescores (~26 min); the probability run stays in
 git history (e7ca77d).
+Rescored on Colab Dec 9 (9f92392): no ties left (≤ 3 equal scores per signal), score range −28.5 to 24.0; CV macro F1
+0.75 → 0.76 (floor none), trainval macro AP 0.76 → 0.84.
+
+Notebook 04 Part B run Dec 9 (7001530, f02642a): every test set of round 2 is now used; no more tuning or rescoring.
+Checked locally: Part B changed no thresholds, train/val scores or adapters (round-1 folders only gained test2 score
+files, timing entries and `score_scale: probability` in prompt_meta.json); `round2_report.py` rerun gives identical
+CSVs (figures differ only in rendering, local matplotlib); test2 F1/AP/false alarms recomputed independently for 5
+methods match; round-1 zero-shot and zeroshot15 test2 scores are identical (same model and prompt).
+test2 (unseen; macro over URG/AUTH/INFO), macro F1 [95% CI] / AP: rules 0.64 / –; LR r1 0.75 / 0.87; LR keyword 0.75 /
+0.86; LR app 0.82 [0.77, 0.86] / 0.90; zero-shot 1.5B r1 0.18 / 0.80; zero-shot 1.5B r2 0.61 / 0.80; zero-shot 7B 0.77
+/ 0.89; few-shot r1 0.51 / 0.83; few-shot r2 0.76 / 0.83; LoRA r1 0.59 / 0.83; LoRA 1.5B keyword 0.75 / 0.86; LoRA 1.5B
+app 0.85 [0.81, 0.89] / 0.94; QLoRA 7B keyword 0.72 / 0.85; QLoRA 7B app 0.86 [0.81, 0.89] / 0.94; LR + LoRA average
+0.84 / 0.93. Paired differences (macro F1): app − keyword labels LR +0.07 [0.03, 0.11], LoRA 1.5B +0.10 [0.05, 0.16],
+7B +0.14 [0.09, 0.19]; 7B − 1.5B with app labels +0.005 [−0.03, 0.04] (a tie); zero-shot 7B − 1.5B +0.17 [0.11, 0.24];
+LoRA 1.5B app − round-1 LoRA +0.26 [0.20, 0.33]; LR app − LoRA 1.5B app −0.03 [−0.07, 0.00]. Round-2 zero-/few-shot
+gain over round 1 is thresholds only for zero-shot (same scores, AP equal) and mostly thresholds for few-shot (AP
++0.004). GIFT on test2 has 10 positives (per-signal only, very wide intervals).
+normal_test2 false alarms: LoRA 1.5B app 0.2%, average 0.2%, 7B app 0.3%, LR app 1.3%, zero-shot 7B 2.2% [1.3, 3.2] and
+few-shot r2 2.1% [1.3, 3.0] (over the cap; ~60% / 53% of resamples above 2%), round-1 LoRA 0.0%.
+test250 (seen) macro F1 over 5 signals: LR app 0.80, LoRA 1.5B app 0.83, 7B app 0.83, average 0.84 (round 1: LR 0.71,
+LoRA 0.62); same pattern as test2.
+Probes F1 AGE / SEC / PLAT: zero-shot 7B 0.95 / 0.88 / 0.96 (AP 1.00 / 0.98 / 1.00) and it fires on almost no real
+scams (test2: 0 / 2 / 4 of 222; test250: 1 / 0 / 1 of 250), unlike the 1.5B prompts (SEC 39–60, PLAT 38–57 on test2).
+Few-shot r2 PLAT fell to 0.38 (flags 4 of 12; the scam hard negatives made it cautious). 50 synthetic probes: wide CIs.
+Cost (L4, ms per message on normal_test2): LoRA 1.5B 4.7, QLoRA 7B 13.7, zero-shot 1.5B 118, zero-shot 7B 497, few-shot
+1,203; LR 0.1 (CPU). Cross-fitting training: LoRA 1.5B ~806 s per arm, 7B ~3,574 s per arm.
+
+Final check (Dec 9, before the talk; no result changed). (1) End-to-end rerun of every CPU step in a fresh clone (data,
+splits, test250, test2, LR, label parse/merge/assembly, few-shot files, round-2 labels and folds, baselines, round-1
+retune, bootstrap, round-2 LR fit + scoring, every round-2 tune, pick-epoch, average, reports): all data, labels, scores
+and thresholds reproduce. Differences only in timing files, figure rendering, the `score_scale` key (added to
+thresholds.json after most round-2 tunes ran), r1_lr thresholds in the 15th digit (round-1 LR retrained on Colab), and a
+backslash path in data/fewshot/fewshot_meta.json (now a forward slash). (2) Code review of 3c41c7d..HEAD; fixed:
+`round2_tune.py average` refuses log-odds inputs, `train_lora.py --stop-after` must be 1..--epochs, the clipboard helper
+checks its memory handle, a misnamed matrix in round2_lr.py and a log line in round2_analysis.py. Left as known: LoRA
+scores are stored with 5 decimals, so many tie at 0 and 1 (test2 macro AP moves at most 0.0015 across tie orders; F1
+unchanged), and bootstrap AP is implemented twice (bootstrap_ci.py, round2_report.py; equal to 3e-16). (3) Independent
+recomputation: every test2 macro F1 / AP and normal_test2 false-alarm rate of the 15 methods (sklearn), thresholds of 3
+round-2 methods by a plain loop, test2 / normal_test2 groups disjoint from every other set, and a separate paired group
+bootstrap (intervals within ±0.003).
+
+Final-talk deck (Dec 9; local only, report/slides/ is gitignored): `report/slides/Team8_final.pptx`, 6 slides for 10
+minutes, built by `report/slides/build_final_deck.js` (same theme as the cohort deck) from
+`report/slides/make_final_figs.py` (figF_labels_test2, figF_probes, from results/round2/report) and round 1's
+figR3_test250_macro. Script in the speaker notes and `report/slides/Team8_final_script.md`; Avi 1, 2, 5 and half of 6,
+Vatsal 3, 4 and half of 6.
 
 Known limitations for the report: phishing emails date 2015–2022 but legit emails 1992–2008 (era
 vocabulary confound); keyword labels encode the rules' bias; small test sets; DailyDialog is scripted.

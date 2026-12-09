@@ -236,6 +236,7 @@ class Clipboard:
         self.kernel32.GlobalLock.argtypes = [wintypes.HGLOBAL]
         self.kernel32.GlobalLock.restype = wintypes.LPVOID
         self.kernel32.GlobalUnlock.argtypes = [wintypes.HGLOBAL]
+        self.kernel32.GlobalFree.argtypes = [wintypes.HGLOBAL]
 
     def _open(self):
         for _ in range(20):  # another app may hold the clipboard for a moment
@@ -261,6 +262,8 @@ class Clipboard:
     def set(self, text: str):
         data = self.ctypes.create_unicode_buffer(text)
         handle = self.kernel32.GlobalAlloc(self.GMEM_MOVEABLE, self.ctypes.sizeof(data))
+        if not handle:
+            raise OSError("could not allocate clipboard memory")
         ptr = self.kernel32.GlobalLock(handle)
         self.ctypes.memmove(ptr, data, self.ctypes.sizeof(data))
         self.kernel32.GlobalUnlock(handle)
@@ -268,6 +271,7 @@ class Clipboard:
         try:
             self.user32.EmptyClipboard()
             if not self.user32.SetClipboardData(self.CF_UNICODETEXT, handle):
+                self.kernel32.GlobalFree(handle)  # still ours: the clipboard owns it only on success
                 raise OSError("could not set the clipboard")
         finally:
             self.user32.CloseClipboard()

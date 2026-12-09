@@ -235,6 +235,9 @@ def cmd_average(args):
     tests = [s for s in args.sets if s in TEST_SETS]
     if tests and not (args.out / "thresholds.json").exists():
         sys.exit(f"tune {args.out} before averaging test sets {tests}")
+    log_odds = [d.as_posix() for d in args.inputs if score_scale(d) == "log_odds"]
+    if log_odds:
+        sys.exit(f"{log_odds} hold log-odds scores; the average needs probabilities from every input")
     args.out.mkdir(parents=True, exist_ok=True)
     for name in args.sets:
         path = args.out / f"scores_{name}.csv"

@@ -22,7 +22,7 @@
     "urgency|1": 4
   },
   "trained_source": "pool.csv split=train, keyword labels",
-  "probe_source": "data\\fewshot\\probe_examples.csv",
+  "probe_source": "data/fewshot/probe_examples.csv",
   "sha256": "efdf4d3716f82fd3b36f5d0c01a55491681629efc147087b20863ed5c36308d3",
   "probe_examples_sha256": "d3ac17ab321b99bfad182074620bfcb647aaa47ef71f35361243b02071e056f3",
   "overlap_checks": {

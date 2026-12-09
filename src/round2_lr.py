@@ -104,9 +104,9 @@ def cmd_fit(args):
     for k in sorted(set(fold)):
         tr, te = fold != k, fold == k
         feats = Features().fit(texts[tr])
-        Xtr, Xte = feats.transform(texts), feats.transform(texts[te])
+        X, Xte = feats.transform(texts), feats.transform(texts[te])  # fit_all picks the training rows (tr)
         for C in C_GRID:
-            sc = proba(fit_all(Xtr, Y, tr, C), Xte)
+            sc = proba(fit_all(X, Y, tr, C), Xte)
             oof[C].loc[te, TRAINED] = sc.values
     for C in C_GRID:  # the tuning step reads rounded scores; choose C on the same
         oof[C] = oof[C].round(DIGITS)
