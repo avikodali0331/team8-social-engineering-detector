@@ -33,5 +33,19 @@
     "seconds": 2.2,
     "ms_per_message": 9.0,
     "device": "NVIDIA L4"
+  },
+  "test2": {
+    "messages": 222,
+    "prompts": 222,
+    "seconds": 2.0,
+    "ms_per_message": 9.1,
+    "device": "NVIDIA L4"
+  },
+  "normal_test2": {
+    "messages": 1000,
+    "prompts": 1000,
+    "seconds": 4.8,
+    "ms_per_message": 4.8,
+    "device": "NVIDIA L4"
   }
 }

@@ -12,5 +12,33 @@
     "seconds": 115.4,
     "ms_per_message": 115.4,
     "device": "NVIDIA L4"
+  },
+  "test2": {
+    "messages": 222,
+    "prompts": 1776,
+    "seconds": 32.0,
+    "ms_per_message": 144.2,
+    "device": "NVIDIA L4"
+  },
+  "normal_test2": {
+    "messages": 1000,
+    "prompts": 8000,
+    "seconds": 118.5,
+    "ms_per_message": 118.5,
+    "device": "NVIDIA L4"
+  },
+  "test250": {
+    "messages": 250,
+    "prompts": 2000,
+    "seconds": 36.1,
+    "ms_per_message": 144.4,
+    "device": "NVIDIA L4"
+  },
+  "probes": {
+    "messages": 50,
+    "prompts": 400,
+    "seconds": 6.1,
+    "ms_per_message": 122.0,
+    "device": "NVIDIA L4"
   }
 }
