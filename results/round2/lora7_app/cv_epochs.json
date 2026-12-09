@@ -1,0 +1,39 @@
+{
+  "best_epoch": 3,
+  "by_epoch": {
+    "1": {
+      "macro_ap": 0.8748,
+      "ap": {
+        "urgency": 0.8418,
+        "fake_authority": 0.8817,
+        "info_request": 0.8448,
+        "gift_offer": 0.877,
+        "too_good_to_be_true": 0.9287
+      }
+    },
+    "2": {
+      "macro_ap": 0.9273,
+      "ap": {
+        "urgency": 0.9297,
+        "fake_authority": 0.9018,
+        "info_request": 0.9119,
+        "gift_offer": 0.948,
+        "too_good_to_be_true": 0.945
+      }
+    },
+    "3": {
+      "macro_ap": 0.9382,
+      "ap": {
+        "urgency": 0.9523,
+        "fake_authority": 0.91,
+        "info_request": 0.941,
+        "gift_offer": 0.9473,
+        "too_good_to_be_true": 0.9403
+      }
+    }
+  },
+  "folds": 5,
+  "messages": 1799,
+  "labels": "data/round2/train_labels_app.csv",
+  "fold_train_seconds": 3574.8
+}
