@@ -1,0 +1,289 @@
+{
+  "thresholds": {
+    "urgency": 0.476839,
+    "fake_authority": 0.598842,
+    "info_request": 0.517874,
+    "gift_offer": 0.446722,
+    "too_good_to_be_true": 0.274249
+  },
+  "policy": {
+    "precision_floor": 0.8,
+    "chosen_by": "5-fold grouped cross-fitting, pooled macro F1"
+  },
+  "cv_by_floor": {
+    "0.8": {
+      "macro_f1": 0.8925,
+      "macro_precision": 0.9127,
+      "macro_recall": 0.8737,
+      "per_signal_f1": {
+        "urgency": 0.8984,
+        "fake_authority": 0.8341,
+        "info_request": 0.9004,
+        "gift_offer": 0.9192,
+        "too_good_to_be_true": 0.9103
+      },
+      "folds": [
+        {
+          "fold": 0,
+          "false_alarm_rate_normal_val": 0.002,
+          "thresholds": {
+            "urgency": 0.476839,
+            "fake_authority": 0.602329,
+            "info_request": 0.517874,
+            "gift_offer": 0.446722,
+            "too_good_to_be_true": 0.34581
+          }
+        },
+        {
+          "fold": 1,
+          "false_alarm_rate_normal_val": 0.002,
+          "thresholds": {
+            "urgency": 0.476839,
+            "fake_authority": 0.598842,
+            "info_request": 0.517874,
+            "gift_offer": 0.472804,
+            "too_good_to_be_true": 0.274249
+          }
+        },
+        {
+          "fold": 2,
+          "false_alarm_rate_normal_val": 0.003,
+          "thresholds": {
+            "urgency": 0.48018,
+            "fake_authority": 0.401941,
+            "info_request": 0.524156,
+            "gift_offer": 0.446722,
+            "too_good_to_be_true": 0.274249
+          }
+        },
+        {
+          "fold": 3,
+          "false_alarm_rate_normal_val": 0.002,
+          "thresholds": {
+            "urgency": 0.476839,
+            "fake_authority": 0.598842,
+            "info_request": 0.517874,
+            "gift_offer": 0.446722,
+            "too_good_to_be_true": 0.203472
+          }
+        },
+        {
+          "fold": 4,
+          "false_alarm_rate_normal_val": 0.002,
+          "thresholds": {
+            "urgency": 0.476839,
+            "fake_authority": 0.598842,
+            "info_request": 0.517874,
+            "gift_offer": 0.446722,
+            "too_good_to_be_true": 0.274249
+          }
+        }
+      ]
+    },
+    "0.7": {
+      "macro_f1": 0.8925,
+      "macro_precision": 0.9127,
+      "macro_recall": 0.8737,
+      "per_signal_f1": {
+        "urgency": 0.8984,
+        "fake_authority": 0.8341,
+        "info_request": 0.9004,
+        "gift_offer": 0.9192,
+        "too_good_to_be_true": 0.9103
+      },
+      "folds": [
+        {
+          "fold": 0,
+          "false_alarm_rate_normal_val": 0.002,
+          "thresholds": {
+            "urgency": 0.476839,
+            "fake_authority": 0.602329,
+            "info_request": 0.517874,
+            "gift_offer": 0.446722,
+            "too_good_to_be_true": 0.34581
+          }
+        },
+        {
+          "fold": 1,
+          "false_alarm_rate_normal_val": 0.002,
+          "thresholds": {
+            "urgency": 0.476839,
+            "fake_authority": 0.598842,
+            "info_request": 0.517874,
+            "gift_offer": 0.472804,
+            "too_good_to_be_true": 0.274249
+          }
+        },
+        {
+          "fold": 2,
+          "false_alarm_rate_normal_val": 0.003,
+          "thresholds": {
+            "urgency": 0.48018,
+            "fake_authority": 0.401941,
+            "info_request": 0.524156,
+            "gift_offer": 0.446722,
+            "too_good_to_be_true": 0.274249
+          }
+        },
+        {
+          "fold": 3,
+          "false_alarm_rate_normal_val": 0.002,
+          "thresholds": {
+            "urgency": 0.476839,
+            "fake_authority": 0.598842,
+            "info_request": 0.517874,
+            "gift_offer": 0.446722,
+            "too_good_to_be_true": 0.203472
+          }
+        },
+        {
+          "fold": 4,
+          "false_alarm_rate_normal_val": 0.002,
+          "thresholds": {
+            "urgency": 0.476839,
+            "fake_authority": 0.598842,
+            "info_request": 0.517874,
+            "gift_offer": 0.446722,
+            "too_good_to_be_true": 0.274249
+          }
+        }
+      ]
+    },
+    "None": {
+      "macro_f1": 0.8925,
+      "macro_precision": 0.9127,
+      "macro_recall": 0.8737,
+      "per_signal_f1": {
+        "urgency": 0.8984,
+        "fake_authority": 0.8341,
+        "info_request": 0.9004,
+        "gift_offer": 0.9192,
+        "too_good_to_be_true": 0.9103
+      },
+      "folds": [
+        {
+          "fold": 0,
+          "false_alarm_rate_normal_val": 0.002,
+          "thresholds": {
+            "urgency": 0.476839,
+            "fake_authority": 0.602329,
+            "info_request": 0.517874,
+            "gift_offer": 0.446722,
+            "too_good_to_be_true": 0.34581
+          }
+        },
+        {
+          "fold": 1,
+          "false_alarm_rate_normal_val": 0.002,
+          "thresholds": {
+            "urgency": 0.476839,
+            "fake_authority": 0.598842,
+            "info_request": 0.517874,
+            "gift_offer": 0.472804,
+            "too_good_to_be_true": 0.274249
+          }
+        },
+        {
+          "fold": 2,
+          "false_alarm_rate_normal_val": 0.003,
+          "thresholds": {
+            "urgency": 0.48018,
+            "fake_authority": 0.401941,
+            "info_request": 0.524156,
+            "gift_offer": 0.446722,
+            "too_good_to_be_true": 0.274249
+          }
+        },
+        {
+          "fold": 3,
+          "false_alarm_rate_normal_val": 0.002,
+          "thresholds": {
+            "urgency": 0.476839,
+            "fake_authority": 0.598842,
+            "info_request": 0.517874,
+            "gift_offer": 0.446722,
+            "too_good_to_be_true": 0.203472
+          }
+        },
+        {
+          "fold": 4,
+          "false_alarm_rate_normal_val": 0.002,
+          "thresholds": {
+            "urgency": 0.476839,
+            "fake_authority": 0.598842,
+            "info_request": 0.517874,
+            "gift_offer": 0.446722,
+            "too_good_to_be_true": 0.274249
+          }
+        }
+      ]
+    }
+  },
+  "precision_rule_met": {
+    "urgency": true,
+    "fake_authority": true,
+    "info_request": true,
+    "gift_offer": true,
+    "too_good_to_be_true": true
+  },
+  "false_alarm_rate_normal_val": 0.002,
+  "tuning_set": "trainval (scores_trainval.csv)",
+  "tuning_labels": "data/round2/train_labels_app.csv",
+  "labeled_per_signal": {
+    "urgency": 1691,
+    "fake_authority": 1649,
+    "info_request": 1692,
+    "gift_offer": 1762,
+    "too_good_to_be_true": 1773
+  },
+  "excluded_fewshot_examples": null,
+  "trainval_at_thresholds": {
+    "urgency": {
+      "precision": 0.9059,
+      "recall": 0.8939,
+      "f1": 0.8999,
+      "positives": 377,
+      "flagged": 372,
+      "ap": 0.9562
+    },
+    "fake_authority": {
+      "precision": 0.8993,
+      "recall": 0.8069,
+      "f1": 0.8506,
+      "positives": 321,
+      "flagged": 288,
+      "ap": 0.9184
+    },
+    "info_request": {
+      "precision": 0.9457,
+      "recall": 0.8636,
+      "f1": 0.9028,
+      "positives": 242,
+      "flagged": 221,
+      "ap": 0.9543
+    },
+    "gift_offer": {
+      "precision": 0.939,
+      "recall": 0.905,
+      "f1": 0.9217,
+      "positives": 221,
+      "flagged": 213,
+      "ap": 0.9635
+    },
+    "too_good_to_be_true": {
+      "precision": 0.9241,
+      "recall": 0.9359,
+      "f1": 0.9299,
+      "positives": 78,
+      "flagged": 79,
+      "ap": 0.9477
+    },
+    "macro": {
+      "precision": 0.9228,
+      "recall": 0.8811,
+      "f1": 0.901,
+      "ap": 0.948
+    }
+  },
+  "note": "trainval metrics use the scores the thresholds were set on (in-sample for the thresholds); cv_by_floor holds the held-out estimate"
+}
