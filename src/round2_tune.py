@@ -17,8 +17,9 @@ Subcommands
               evaluate and src/round2_report.py):
                 1. policy: precision floor 0.80 (round 1), 0.70, or none. For each, thresholds are set on 4
                    folds' scores (best F1 with precision >= floor, else best F1; probe-only signals start at
-                   0.5), raised until <= 2% of normal_val is flagged, and applied to the 5th fold; the floor
-                   with the best macro F1 over the pooled held-out predictions wins (ties: the higher floor).
+                   0.5, or 0 for log-odds scores), raised until <= 2% of normal_val is flagged, and applied
+                   to the 5th fold; the floor with the best macro F1 over the pooled held-out predictions wins
+                   (ties: the higher floor).
                 2. thresholds: the same steps on all 1,799 messages with that floor.
               normal_val is scored by the method's final model (trained methods: refit on all 1,799).
               Refuses once a test set is scored in <out>.
@@ -43,13 +44,12 @@ import pandas as pd
 from sklearn.metrics import average_precision_score
 
 from keyword_rules import SIGNALS as TRAINED
-from qwen_prompt import ALL_SIGNALS, TEST_SETS, scored_test_sets
+from qwen_prompt import ALL_SIGNALS, TEST_SETS, probe_start, score_scale, scored_test_sets
 from train_lr import apply_false_alarm_cap
 
 LABELS = Path("data/round2/train_labels_app.csv")
 FOLDS = Path("data/round2/folds.csv")
 FLOORS = [0.80, 0.70, None]  # in order of preference on ties
-PROBE_START = 0.5
 
 
 # ---------------------------------------------------------------- thresholds
@@ -74,7 +74,7 @@ def best_threshold(y, p, floor):
     return float(u[np.argmax(f1)]), False
 
 
-def set_thresholds(sc, lab, rows, signals, floor, normal):
+def set_thresholds(sc, lab, rows, signals, floor, normal, start=0.5):
     """Thresholds from the messages in `rows` (boolean mask), then the 2% cap on normal_val."""
     th, met = {}, {}
     for s in signals:
@@ -82,7 +82,7 @@ def set_thresholds(sc, lab, rows, signals, floor, normal):
             m = rows & lab[s].notna().values
             th[s], met[s] = best_threshold(lab[s].values[m].astype(int), sc[s].values[m], floor)
         else:
-            th[s], met[s] = PROBE_START, None
+            th[s], met[s] = start, None  # probe-only: Yes as likely as No (0 for log-odds scores)
     th, fa = apply_false_alarm_cap(th, normal, signals)
     return th, met, fa
 
@@ -145,13 +145,14 @@ def cmd_tune(args):
     signals = [s for s in ALL_SIGNALS if s in sc.columns]
     trained = [s for s in TRAINED if s in signals]
     k_all = sorted(set(fold))
+    start = probe_start(args.out)
 
     cv = {}
     for floor in FLOORS:
         pred = {s: np.zeros(len(sc), bool) for s in signals}
         per_fold = []
         for k in k_all:
-            th, _, fa = set_thresholds(sc, lab, fold != k, signals, floor, normal)
+            th, _, fa = set_thresholds(sc, lab, fold != k, signals, floor, normal, start)
             for s in signals:
                 pred[s][fold == k] = sc[s].values[fold == k] >= th[s]
             per_fold.append({"fold": int(k), "false_alarm_rate_normal_val": round(fa, 4),
@@ -162,12 +163,13 @@ def cmd_tune(args):
                           "folds": per_fold}
     floor = max(FLOORS, key=lambda f: (cv[str(f)]["macro_f1"], -FLOORS.index(f)))
 
-    th, met, fa = set_thresholds(sc, lab, np.ones(len(sc), bool), signals, floor, normal)
+    th, met, fa = set_thresholds(sc, lab, np.ones(len(sc), bool), signals, floor, normal, start)
     pred = {s: sc[s].values >= th[s] for s in signals}
     result = {
         "thresholds": {s: float(v) for s, v in th.items()},  # unrounded (see qwen_prompt.py tune)
         "policy": {"precision_floor": floor, "chosen_by": "5-fold grouped cross-fitting, pooled macro F1"},
         "cv_by_floor": cv,
+        "score_scale": score_scale(args.out) or "probability",
         "precision_rule_met": met,
         "false_alarm_rate_normal_val": round(fa, 4),
         "tuning_set": "trainval (scores_trainval.csv)", "tuning_labels": args.labels.as_posix(),

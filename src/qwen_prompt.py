@@ -4,7 +4,10 @@ Methods 3-4: Qwen2.5-1.5B-Instruct prompted per signal (zero-shot, and few-shot 
 For every message and every one of the 8 signals, the model gets one yes/no question built
 from the frozen annotation guide (annotation/llm_guide.md): the core rule plus that signal's
 definition, and none of the guide's examples (examples are what few-shot adds).
-Score = P("Yes") / (P("Yes") + P("No")) for the first answer token.
+Score = P("Yes") / (P("Yes") + P("No")) for the first answer token. With --log-odds (round 2, the 7B model) the score
+is log P("Yes") - log P("No") instead: the same ranking, but a very confident model no longer ties at 0 and 1 once
+scores are rounded. The scale is recorded in <out>/prompt_meta.json and later runs in that folder reuse it; probe-only
+thresholds then start at 0 (= 0.5 as a probability).
 
 Few-shot (--shots K, method 4): the same question, preceded by K earlier questions with their
 answers. The examples come from one frozen file, data/fewshot/fewshot_examples.csv (signal, text,
@@ -153,8 +156,9 @@ class YesNoScorer:
             raise SystemExit(f"None of {words} is a single token for this tokenizer.")
         return ids
 
-    def score(self, chats: list) -> np.ndarray:
-        """P(Yes) / (P(Yes) + P(No)) for each chat, using only the first answer token."""
+    def score(self, chats: list, log_odds: bool = False) -> np.ndarray:
+        """P(Yes) / (P(Yes) + P(No)) for each chat, using only the first answer token (log_odds: the log of
+        P(Yes) / P(No), which keeps confident answers apart)."""
         torch = self.torch
         prompts = [self.tok.apply_chat_template(c, tokenize=False, add_generation_prompt=True) for c in chats]
         order = np.argsort([len(p) for p in prompts])  # similar lengths together: less padding
@@ -164,10 +168,17 @@ class YesNoScorer:
             enc = self.tok([prompts[i] for i in idx], return_tensors="pt", padding=True).to(self.device)
             with torch.inference_mode():
                 hidden = self.model.model(**enc).last_hidden_state[:, -1, :]  # last position only
-                logits = self.model.lm_head(hidden).float()
-            yes = torch.logsumexp(logits[:, self.yes], dim=-1)
-            no = torch.logsumexp(logits[:, self.no], dim=-1)
-            out[idx] = torch.sigmoid(yes - no).cpu().numpy()
+                if log_odds:  # only the Yes/No rows of the output layer, in fp32: fp16 logits step by ~0.02
+                    w = self.model.lm_head.weight[self.yes + self.no].float()
+                    logits = hidden.float() @ w.T
+                    yes = torch.logsumexp(logits[:, :len(self.yes)], dim=-1)
+                    no = torch.logsumexp(logits[:, len(self.yes):], dim=-1)
+                else:  # round 1 (probabilities): unchanged
+                    logits = self.model.lm_head(hidden).float()
+                    yes = torch.logsumexp(logits[:, self.yes], dim=-1)
+                    no = torch.logsumexp(logits[:, self.no], dim=-1)
+            d = yes - no
+            out[idx] = (d if log_odds else torch.sigmoid(d)).cpu().numpy()
         return out
 
 
@@ -215,6 +226,19 @@ def check_same_device(meta_path: Path, allow: bool):
                          f"or pass --allow-other-gpu and say so in the report.")
 
 
+def score_scale(out: Path):
+    """"probability" or "log_odds" for the scores in this folder (None before the first score run)."""
+    meta = out / "prompt_meta.json"
+    if not meta.exists():
+        return None
+    return json.loads(meta.read_text()).get("score_scale", "probability")  # older runs: probabilities
+
+
+def probe_start(out: Path) -> float:
+    """Probe-only signals have no labeled validation data: start where Yes is as likely as No."""
+    return 0.0 if score_scale(out) == "log_odds" else 0.5
+
+
 def record_timing(out: Path, name: str, n_messages: int, n_prompts: int, seconds: float, device: str):
     """Adds one set's scoring time to <out>/timing.json (for comparing the methods' cost)."""
     path = out / "timing.json"
@@ -231,6 +255,12 @@ def cmd_score(args):
     if tests and not (args.out / "thresholds.json").exists():
         raise SystemExit(f"Run tune on validation before scoring test sets {tests}.")
     check_same_device(args.out / "prompt_meta.json", args.allow_other_gpu)
+    before = score_scale(args.out)
+    scale = "log_odds" if args.log_odds else (before or "probability")
+    if before and before != scale and list(args.out.glob("scores_*.csv")):
+        raise SystemExit(f"{args.out} holds {before} scores; --log-odds can't mix scales in one folder "
+                         f"(use a new folder, or remove its scores and thresholds first).")
+    log_odds = scale == "log_odds"
     examples = (load_or_choose_examples(args.out, args.shots, args.examples)
                 if args.shots else {s: [] for s in ALL_SIGNALS})
     scorer = None
@@ -247,7 +277,7 @@ def cmd_score(args):
         t0 = time.time()
         for sig in args.signals:
             res[sig] = scorer.score([build_messages(t, sig, rule, defs, examples[sig])
-                                     for t in df.text]).round(5)
+                                     for t in df.text], log_odds).round(4 if log_odds else 5)
         res.to_csv(path, index=False)
         secs = time.time() - t0
         record_timing(args.out, name, len(df), len(df) * len(args.signals), secs, scorer.device_name)
@@ -257,6 +287,7 @@ def cmd_score(args):
     meta = {"model": args.model, "guide": args.guide.as_posix(), "shots": args.shots,
             "shots_by_signal": {s: len(examples[s]) for s in args.signals},
             "device": scorer.device_name, "dtype": str(scorer.dtype), "batch_size": args.batch_size,
+            "score_scale": scale,
             "system": SYSTEM, "question": QUESTION}
     (args.out / "prompt_meta.json").write_text(json.dumps(meta, indent=2))
 
@@ -281,7 +312,7 @@ def cmd_tune(args):
             th[s], met[s] = best_threshold(y, val[s].values[m])
             th[s] = float(th[s])
         else:
-            th[s], met[s] = 0.5, None  # no labeled validation data for probe-only signals
+            th[s], met[s] = probe_start(args.out), None  # no labeled validation data for probe-only signals
     th, fa = apply_false_alarm_cap(th, nv, signals)
     # not rounded: scores have 5 decimals and a capped threshold is a score + 1e-9, so rounding it to 5 decimals
     # would put it back on that score and flag the message again (above the 2% cap)
@@ -357,6 +388,8 @@ def main():
     p.add_argument("--examples", type=Path, default=FEWSHOT_EXAMPLES, help="frozen few-shot file (--shots)")
     p.add_argument("--allow-other-gpu", action="store_true", help="score on a different GPU type than before")
     p.add_argument("--limit", type=int, default=None, help="score only the first N messages (testing)")
+    p.add_argument("--log-odds", action="store_true",
+                   help="score = log P(Yes) - log P(No) (no ties for a confident model); kept for the folder")
     p.add_argument("--force", action="store_true")
     p.set_defaults(fn=cmd_score)
 

@@ -459,6 +459,23 @@ scores; nothing scored on test2 yet; not yet run on Colab):
   (URG probe17, INFO probe44) are in the file but used nowhere.
 - `.gitignore`: `results/**/*.joblib`; `requirements-llm.txt`: bitsandbytes.
 
+Notebook 04 Part A run on Colab (Dec 8–9, L4; commits 60e5bca–bd90601), all 10 methods. Checked locally Dec 9: every
+thresholds.json and the average rebuild identically from the saved scores; held-out ids = fold ids; the few-shot run used
+the 64 frozen examples. Cross-fitted macro F1 against app labels (keyword → app training labels): LR 0.78 → 0.85 (C 0.25
+/ 16), LoRA 1.5B 0.76 → 0.88 (epoch 3 / 4), QLoRA 7B 0.75 → 0.87 (epoch 3 / 3); LR + LoRA average 0.89; zero-shot 1.5B
+0.48, few-shot 1.5B 0.62. Floor chosen: none for zero-shot 1.5B, few-shot 1.5B and 7B keyword (precision rule not
+applied there). The chosen epoch is the last allowed for LoRA 1.5B app and both 7B arms (AP still rising slightly; limits
+were fixed in advance, report as is). normal_val flagged: trained 0.2–0.8% (LR app 1.8%), prompted at the 2% cap.
+Fold training: LoRA 1.5B ~13 min per arm (+ 2.5–3.5 min refit), QLoRA 7B ~60 min per arm (+ 15 min refit).
+Zero-shot 7B rescored as log-odds (decided Dec 9, before any test set was scored): the first run's probabilities
+(5 decimals) tied at 0 and 1 (urgency 228 at exactly 1.0, 1,989 at 0; TGTBT threshold 1.0, precision 0.52); CV macro F1
+was 0.75. `qwen_prompt.py score --log-odds` stores log P(Yes) − log P(No), with the Yes/No logits computed in fp32 from
+those output rows only (fp16 logits step by ~0.02); the probability path is unchanged (round-1 thresholds reproduce).
+The scale is kept in prompt_meta.json (`score_scale`), later runs in the folder reuse it, mixing is refused, and
+probe-only thresholds start at 0 instead of 0.5. Tuning on log-odds equals tuning on probabilities (checked on
+zeroshot15). Notebook 04 cell A3 removes the old zeroshot7 files and rescores (~26 min); the probability run stays in
+git history (e7ca77d).
+
 Known limitations for the report: phishing emails date 2015–2022 but legit emails 1992–2008 (era
 vocabulary confound); keyword labels encode the rules' bias; small test sets; DailyDialog is scripted.
 
