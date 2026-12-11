@@ -2,7 +2,7 @@
   "checked_by": "Claude Code (Claude Opus 5.5), Dec 8, at Avi's request",
   "rejected_candidates": 11,
   "labels": "data/labels/pool_app.csv",
-  "check_sheet_sha256": "d0ebe79f00029bf49cf8c697a61197a354288bab047974d968d02b7466be8a94",
+  "check_sheet_sha256": "0c77bf806fb75b3c27c8ce435a816944fd929f2901d977a4a2a5c0ad9a839c22",
   "by_origin": {
     "pool_train_app": 33,
     "probe_examples": 18,
@@ -12,7 +12,7 @@
   "rows": 64,
   "seed": 8,
   "max_words": 40,
-  "sha256": "952b175ccd123b8c58c04395420b1f5f93d7a955a6e813ceff2b5b39e46b7ccb",
+  "sha256": "d8c0c94c53aff1a9372b2b40a21af800cb4dfb29893c70dabaa49dab7b7ff7e7",
   "overlap_checks": {
     "test250": 0,
     "test2": 0,

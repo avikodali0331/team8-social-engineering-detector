@@ -1,11 +1,11 @@
 {
   "trained_source": "pool.csv split=train, keyword labels",
   "probe_source": "data/fewshot/probe_examples.csv",
-  "probe_examples_sha256": "d3ac17ab321b99bfad182074620bfcb647aaa47ef71f35361243b02071e056f3",
+  "probe_examples_sha256": "cb4c049534edc56789c9ec9ca40c6abb5affc850d9dd27c505a4362ee08ff6c3",
   "rows": 64,
   "seed": 8,
   "max_words": 40,
-  "sha256": "efdf4d3716f82fd3b36f5d0c01a55491681629efc147087b20863ed5c36308d3",
+  "sha256": "bde10f399a16b129a72ab054589c883e77bd9f5df831479bd858b9073f419de2",
   "overlap_checks": {
     "test250": 0,
     "test2": 0,

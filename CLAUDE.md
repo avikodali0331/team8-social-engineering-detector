@@ -567,6 +567,8 @@ scikit-learn draws a different pool split: StratifiedGroupKFold shuffles differe
 1.6.1 and 1.7.2 change `split` in 688 rows and `fold` in 1,695; 1.8.0 and 1.9.1 reproduce it; pandas 2.2 vs 3.1 makes
 no difference; the test and normal sets never differ). requirements.txt now needs scikit-learn >= 1.8; messages.csv is
 guarded like the sets; the refusal names the changed columns and the scikit-learn version.
+On Colab the data stage then reproduced every data and label file; only the two fewshot_meta.json differed, because
+their SHA-256 was taken over the Windows (CRLF) checkout. Hashes now ignore line endings (same on Windows and Linux).
 
 Known limitations for the report: phishing emails date 2015–2022 but legit emails 1992–2008 (era
 vocabulary confound); keyword labels encode the rules' bias; small test sets; DailyDialog is scripted.

@@ -38,7 +38,8 @@ def norm(s) -> str:
 
 
 def sha256(path: Path) -> str:
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+    """Hash of the file with line endings normalized: a Windows (CRLF) and a Linux checkout give the same hash."""
+    return hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
 
 
 def eval_texts() -> dict:
