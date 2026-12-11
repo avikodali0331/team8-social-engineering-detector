@@ -562,6 +562,11 @@ new layout (no GPU rerun) and every threshold of the 10 GPU methods and the aver
 committed one exactly. Rebuilt tables: every round-2 interval and pair identical to round2_report's, round 1's within
 the old 3-decimal rounding. GPU code smoke-tested locally (RTX 2060, Qwen2.5-0.5B standing in for every Qwen model, 6–16 messages per set): zero-shot (probability and log-odds), few-shot, round-1 LoRA, round-2 LoRA (5 folds + refit), QLoRA 4-bit, test scoring; a reloaded adapter reproduces its training-time scores exactly; a fresh run picks the committed few-shot example order. New LoRA runs store
 scores with 8 decimals (old: 5, which tied at 0 and 1).
+Colab check (Dec 11): the first Colab run of `experiment.py data` refused to overwrite pool.csv. Colab's older
+scikit-learn draws a different pool split: StratifiedGroupKFold shuffles differently before 1.8 (bisected locally:
+1.6.1 and 1.7.2 change `split` in 688 rows and `fold` in 1,695; 1.8.0 and 1.9.1 reproduce it; pandas 2.2 vs 3.1 makes
+no difference; the test and normal sets never differ). requirements.txt now needs scikit-learn >= 1.8; messages.csv is
+guarded like the sets; the refusal names the changed columns and the scikit-learn version.
 
 Known limitations for the report: phishing emails date 2015–2022 but legit emails 1992–2008 (era
 vocabulary confound); keyword labels encode the rules' bias; small test sets; DailyDialog is scripted.

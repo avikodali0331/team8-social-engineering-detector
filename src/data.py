@@ -285,7 +285,7 @@ def near_dup_mask(texts: list[str]) -> list[bool]:
 
 
 
-def clean(raw: Path = RAW, out: Path = MESSAGES):
+def clean(raw: Path = RAW, out: Path = MESSAGES, force: bool = False):
     parts = [load_nazario(raw / "naz" / "Nazario_5.csv"), load_sms(raw / "sms" / "SMSSpamCollection"),
              load_dailydialog(raw / "dd")]
     df = pd.concat(parts, ignore_index=True)
@@ -311,8 +311,7 @@ def clean(raw: Path = RAW, out: Path = MESSAGES):
     df.insert(0, "msg_id", [f"m{i:06d}" for i in range(len(df))])
     df = df[COLUMNS]
 
-    out.parent.mkdir(parents=True, exist_ok=True)
-    df.to_csv(out, index=False)
+    write_frozen(df, out, force)
     log["final_words_median_by_label"] = df.groupby("source_label")["n_words"].median().to_dict()
     log["final_groups_by_label"] = df.groupby("source_label")["group_id"].nunique().to_dict()
     (out.parent / "prepare_log.json").write_text(json.dumps(log, indent=2))
@@ -386,11 +385,20 @@ def make_pool(available: pd.DataFrame) -> pd.DataFrame:
 
 
 def write_frozen(df: pd.DataFrame, path: Path, force: bool):
-    """Write a set; refuse to change one that exists (its msg_ids carry labels and scores)."""
+    """Write a data file; refuse to change one that exists (its msg_ids carry labels and scores)."""
     text = df.to_csv(index=False, lineterminator="\n")
     if path.exists() and path.read_text(encoding="utf-8").replace("\r\n", "\n") != text and not force:
-        raise SystemExit(f"{path} exists and would change. It may be labeled or scored already; "
-                         f"use --force only if nothing depends on it.")
+        old = pd.read_csv(path, dtype=str, keep_default_na=False)
+        new = pd.read_csv(io.StringIO(text), dtype=str, keep_default_na=False)
+        if old.shape == new.shape and list(old.columns) == list(new.columns):
+            what = ", ".join(f"{c} ({n} rows)" for c, n in (old != new).sum().items() if n)
+        else:
+            what = f"shape {old.shape} -> {new.shape}"
+        import sklearn
+        raise SystemExit(f"{path} exists and would change: {what}. Nothing was written. The committed sets were drawn "
+                         f"with scikit-learn >= 1.8 (its grouped fold splitter shuffles differently before 1.8; "
+                         f"this machine has {sklearn.__version__}). Use --force only if nothing depends on the file.")
+    path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(text, encoding="utf-8")
 
 
@@ -450,10 +458,10 @@ def split(messages: Path = MESSAGES, out: Path = SPLITS, force: bool = False):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("step", choices=["clean", "split", "all"])
-    ap.add_argument("--force", action="store_true", help="split: overwrite set files that would change")
+    ap.add_argument("--force", action="store_true", help="overwrite data files that would change")
     args = ap.parse_args()
     if args.step in ("clean", "all"):
-        clean()
+        clean(force=args.force)
     if args.step in ("split", "all"):
         split(force=args.force)
 
