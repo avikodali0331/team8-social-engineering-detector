@@ -9,7 +9,7 @@ signal. C is chosen by the mean average precision of held-out scores against the
            (out-of-fold scores); the final model is refit on all 1,799 messages with the chosen C.
 Writes <folder>/scores_<val|trainval>.csv (held-out scores at the chosen C: the tuning scores),
 scores_normal_val.csv, lr_log.json (C search, train vs held-out log loss, times) and lr_model.joblib (gitignored;
-the fit is deterministic, so test scoring refits it when it is missing).
+the fit is deterministic, so load_model refits it when it is missing).
 """
 import platform
 
@@ -21,7 +21,8 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import log_loss
 
-from common import POOL_APP, SEED, TRAINED, Timer, load_set, macro_ap, read_labels, record_timing, write_json
+from common import (POOL_APP, SEED, TRAINED, Timer, load_set, macro_ap, read_json, read_labels, record_timing,
+                    write_json)
 
 DIGITS = 6
 MACHINE = f"{platform.processor() or platform.machine()} (CPU)"
@@ -73,6 +74,28 @@ def held_out_splits(tv: pd.DataFrame, rnd: int):
     return [(fold != k, fold == k) for k in sorted(set(fold))], np.ones(len(tv), bool)
 
 
+def final_fit(texts, Y: pd.DataFrame, C):
+    """The final model: features and one regression per signal on all of `texts`."""
+    feats = Features().fit(texts)
+    X = feats.transform(texts)
+    return feats, fit_all(X, Y, np.ones(len(texts), bool), C), X
+
+
+def load_model(folder, cfg: dict) -> dict:
+    """The saved final model; lr_model.joblib is gitignored, so on a fresh clone it is refitted from the C in
+    lr_log.json (deterministic: the same model). Writes nothing else."""
+    path = folder / "lr_model.joblib"
+    if not path.exists():
+        C = read_json(folder / "lr_log.json")["C"]
+        tv = load_set("trainval")
+        _, final_rows = held_out_splits(tv, cfg["round"])
+        Y = read_labels(cfg["train_labels"], tv.msg_id)
+        feats, models, _ = final_fit(tv.text.values[final_rows], Y[final_rows].reset_index(drop=True), C)
+        joblib.dump({"features": feats, "models": models, "C": C}, path)
+        print(f"{folder}: refitted the final model (C {C}; lr_model.joblib is not kept in git)")
+    return joblib.load(path)
+
+
 def fit(folder, cfg: dict):
     folder.mkdir(parents=True, exist_ok=True)
     tv = load_set("trainval")
@@ -97,9 +120,7 @@ def fit(folder, cfg: dict):
     write_scores(folder / f"scores_{cfg['tune_set']}.csv", tv.msg_id[held], oof[C])
 
     with Timer() as t_fit:
-        feats = Features().fit(texts[final_rows])
-        X = feats.transform(texts[final_rows])
-        models = fit_all(X, Y[final_rows].reset_index(drop=True), np.ones(final_rows.sum(), bool), C)
+        feats, models, X = final_fit(texts[final_rows], Y[final_rows].reset_index(drop=True), C)
     joblib.dump({"features": feats, "models": models, "C": C}, folder / "lr_model.joblib")
     score(folder, ["normal_val"], models={"features": feats, "models": models})
 
@@ -122,12 +143,9 @@ def fit(folder, cfg: dict):
 
 
 def score(folder, sets, cfg=None, models=None, limit=None):
-    """Score sets with the final model (refit if lr_model.joblib is missing: the fit is deterministic)."""
+    """Score sets with the final model (refitted if lr_model.joblib is missing: the fit is deterministic)."""
     if models is None:
-        if not (folder / "lr_model.joblib").exists():
-            print(f"{folder}: lr_model.joblib not found, refitting (deterministic)")
-            fit(folder, cfg)
-        models = joblib.load(folder / "lr_model.joblib")
+        models = load_model(folder, cfg)
     for name in sets:
         df = load_set(name, limit)
         with Timer() as t:

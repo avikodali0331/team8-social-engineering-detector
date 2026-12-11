@@ -1,5 +1,6 @@
 data/raw/*/
-results/**/*.joblib
+# LR models: deterministic, refitted when missing (lr.load_model)
+**/*.joblib
 __pycache__/
 .venv/
 report/slides/

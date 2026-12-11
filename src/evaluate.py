@@ -18,11 +18,11 @@ Writes results/tables/*.csv and meta.json.
 """
 import re
 
-import joblib
 import numpy as np
 import pandas as pd
 
 import experiment
+import lr
 from common import (LABELS, POOL_APP, PROBE, TRAINED, average_precision, group_weights, interval, load_set, one, prf,
                     read_json, write_json)
 from experiment import METHODS, folder, thresholds
@@ -230,10 +230,9 @@ def errors():
 def lr_top_words(k=30) -> pd.DataFrame:
     rows = []
     for key, cfg in METHODS.items():
-        path = folder(key) / "lr_model.joblib"
-        if cfg["kind"] != "lr" or not path.exists():
+        if cfg["kind"] != "lr" or not (folder(key) / "lr_log.json").exists():
             continue
-        model = joblib.load(path)
+        model = lr.load_model(folder(key), cfg)  # refitted if the gitignored joblib is missing
         vocab = model["features"].word.get_feature_names_out()
         for s in TRAINED:
             coef = model["models"][s].coef_[0][:len(vocab)]  # word n-grams come first in the stacked features

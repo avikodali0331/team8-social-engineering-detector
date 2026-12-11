@@ -483,7 +483,7 @@ scores; nothing scored on test2 yet; not yet run on Colab):
   (11), SEC (11) and PLAT (12), kappa 1.00. Not independent: the probes were written by Claude, so this is a
   consistency check, not a human validation; the report must say so. Trained-signal labels and two unsure cells
   (URG probe17, INFO probe44) are in the file but used nowhere.
-- `.gitignore`: `results/**/*.joblib`; `requirements-llm.txt`: bitsandbytes.
+- `.gitignore`: `results/**/*.joblib` (every `*.joblib` since Dec 11); `requirements-llm.txt`: bitsandbytes.
 
 Notebook 04 Part A run on Colab (Dec 8–9, L4; commits 60e5bca–bd90601), all 10 methods. Checked locally Dec 9: every
 thresholds.json and the average rebuild identically from the saved scores; held-out ids = fold ids; the few-shot run used
@@ -569,6 +569,12 @@ no difference; the test and normal sets never differ). requirements.txt now need
 guarded like the sets; the refusal names the changed columns and the scikit-learn version.
 On Colab the data stage then reproduced every data and label file; only the two fewshot_meta.json differed, because
 their SHA-256 was taken over the Windows (CRLF) checkout. Hashes now ignore line endings (same on Windows and Linux).
+First full Colab run (Dec 11) trained nothing: reopening the notebook from GitHub reset `RESULTS` to the committed
+`results`, so every step found its output and skipped (only the LR stage of an earlier attempt reached `runs/rerun1`).
+It also showed that `results/tables/lr_top_words.csv` came out empty on a fresh clone (the LR models are gitignored)
+and that `runs/rerun1` models were committed (the ignore rule covered only `results/`). Fixed: the notebook defaults to
+`RESULTS = "runs/rerun1"` and says in the config cell whether it trains; `lr.load_model` refits a missing final model
+from the C in lr_log.json (scores equal the committed ones exactly); every `*.joblib` is ignored.
 
 Known limitations for the report: phishing emails date 2015–2022 but legit emails 1992–2008 (era
 vocabulary confound); keyword labels encode the rules' bias; small test sets; DailyDialog is scripted.
