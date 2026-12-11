@@ -1,0 +1,88 @@
+{
+  "thresholds": {
+    "urgency": 0.40122,
+    "fake_authority": 0.27435,
+    "info_request": 0.39607,
+    "gift_offer": 0.06465,
+    "too_good_to_be_true": 0.19072
+  },
+  "precision_floor": 0.8,
+  "cv_macro_by_floor": {
+    "0.8": {
+      "precision": 0.8808,
+      "recall": 0.8727,
+      "f1": 0.8765,
+      "ap": 0.9459
+    },
+    "0.7": {
+      "precision": 0.8808,
+      "recall": 0.8727,
+      "f1": 0.8765,
+      "ap": 0.9459
+    },
+    "None": {
+      "precision": 0.8808,
+      "recall": 0.8727,
+      "f1": 0.8765,
+      "ap": 0.9459
+    }
+  },
+  "precision_rule_met": {
+    "urgency": true,
+    "fake_authority": true,
+    "info_request": true,
+    "gift_offer": true,
+    "too_good_to_be_true": true
+  },
+  "false_alarm_rate_normal_val": 0.004,
+  "tuning_set": "trainval",
+  "score_scale": "probability",
+  "labeled_per_signal": {
+    "urgency": 1691,
+    "fake_authority": 1649,
+    "info_request": 1692,
+    "gift_offer": 1762,
+    "too_good_to_be_true": 1773
+  },
+  "excluded_fewshot_examples": null,
+  "probe_only_start": null,
+  "tuning_set_at_thresholds": {
+    "urgency": {
+      "precision": 0.9158,
+      "recall": 0.8939,
+      "f1": 0.9047,
+      "ap": 0.9671
+    },
+    "fake_authority": {
+      "precision": 0.8469,
+      "recall": 0.8442,
+      "f1": 0.8456,
+      "ap": 0.9011
+    },
+    "info_request": {
+      "precision": 0.9221,
+      "recall": 0.8802,
+      "f1": 0.9006,
+      "ap": 0.9573
+    },
+    "gift_offer": {
+      "precision": 0.8856,
+      "recall": 0.9457,
+      "f1": 0.9147,
+      "ap": 0.9663
+    },
+    "too_good_to_be_true": {
+      "precision": 0.9221,
+      "recall": 0.9103,
+      "f1": 0.9161,
+      "ap": 0.9376
+    },
+    "macro": {
+      "precision": 0.8985,
+      "recall": 0.8949,
+      "f1": 0.8963,
+      "ap": 0.9459
+    }
+  },
+  "note": "tuning_set_at_thresholds is in-sample for the thresholds (round 2: the scores are out-of-fold for the model); cv_macro_by_floor holds round 2's held-out estimate"
+}

@@ -1,0 +1,11 @@
+{
+  "best_epoch": 4,
+  "heldout_macro_ap": {
+    "1": 0.888,
+    "2": 0.9324,
+    "3": 0.9392,
+    "4": 0.9459
+  },
+  "heldout_messages": 1799,
+  "heldout_train_seconds": 805.6
+}

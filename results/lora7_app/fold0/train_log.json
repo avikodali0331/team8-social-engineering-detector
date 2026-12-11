@@ -1,0 +1,71 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "device": "NVIDIA L4",
+  "autocast": "torch.bfloat16",
+  "seed": 8,
+  "r": 16,
+  "alpha": 32,
+  "dropout": 0.05,
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+  ],
+  "lr": 0.0002,
+  "batch_size": 8,
+  "max_len": 256,
+  "epochs": 3,
+  "n_train": 1439,
+  "trainable_params": 10110464,
+  "val_labels": "data/round2/train_labels_app.csv",
+  "val_labeled_per_signal": {
+    "urgency": 333,
+    "fake_authority": 321,
+    "info_request": 338,
+    "gift_offer": 353,
+    "too_good_to_be_true": 352
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5174,
+      "train_seconds": 234.5,
+      "heldout_loss": 0.1816,
+      "heldout_macro_ap": 0.9018
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.0934,
+      "train_seconds": 234.9,
+      "heldout_loss": 0.1476,
+      "heldout_macro_ap": 0.9187
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.014,
+      "train_seconds": 238.7,
+      "heldout_loss": 0.135,
+      "heldout_macro_ap": 0.93
+    }
+  ],
+  "train_labels": "data/round2/train_labels_app.csv",
+  "train_labeled_per_signal": {
+    "urgency": 1358,
+    "fake_authority": 1328,
+    "info_request": 1354,
+    "gift_offer": 1409,
+    "too_good_to_be_true": 1421
+  },
+  "train_set": "train",
+  "fold": 0,
+  "folds": "data/round2/folds.csv",
+  "stop_after": null,
+  "load_4bit": true,
+  "grad_checkpointing": true,
+  "best_epoch": 3,
+  "train_seconds_total": 708.1,
+  "train_seconds_to_best_epoch": 708.1,
+  "wall_seconds_total": 743.8,
+  "n_heldout": 360
+}

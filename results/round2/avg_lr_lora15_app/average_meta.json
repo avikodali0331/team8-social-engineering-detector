@@ -1,7 +1,0 @@
-{
-  "inputs": [
-    "results/round2/lr_app",
-    "results/round2/lora15_app"
-  ],
-  "how": "mean of the trained-signal scores"
-}

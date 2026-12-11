@@ -1,0 +1,69 @@
+{
+  "thresholds": {
+    "urgency": 0.41727,
+    "fake_authority": 0.36387,
+    "info_request": 0.32167,
+    "gift_offer": 0.05665,
+    "too_good_to_be_true": 0.49011
+  },
+  "precision_floor": 0.8,
+  "cv_macro_by_floor": null,
+  "precision_rule_met": {
+    "urgency": true,
+    "fake_authority": true,
+    "info_request": true,
+    "gift_offer": true,
+    "too_good_to_be_true": true
+  },
+  "false_alarm_rate_normal_val": 0.004,
+  "tuning_set": "val",
+  "score_scale": "probability",
+  "labeled_per_signal": {
+    "urgency": 181,
+    "fake_authority": 184,
+    "info_request": 189,
+    "gift_offer": 194,
+    "too_good_to_be_true": 197
+  },
+  "excluded_fewshot_examples": null,
+  "probe_only_start": null,
+  "tuning_set_at_thresholds": {
+    "urgency": {
+      "precision": 0.8235,
+      "recall": 0.3256,
+      "f1": 0.4667,
+      "ap": 0.7457
+    },
+    "fake_authority": {
+      "precision": 0.8,
+      "recall": 0.5714,
+      "f1": 0.6667,
+      "ap": 0.8543
+    },
+    "info_request": {
+      "precision": 0.9231,
+      "recall": 0.7742,
+      "f1": 0.8421,
+      "ap": 0.8782
+    },
+    "gift_offer": {
+      "precision": 0.9091,
+      "recall": 0.8696,
+      "f1": 0.8889,
+      "ap": 0.9203
+    },
+    "too_good_to_be_true": {
+      "precision": 0.8571,
+      "recall": 0.8571,
+      "f1": 0.8571,
+      "ap": 0.8844
+    },
+    "macro": {
+      "precision": 0.8626,
+      "recall": 0.6796,
+      "f1": 0.7443,
+      "ap": 0.8566
+    }
+  },
+  "note": "tuning_set_at_thresholds is in-sample for the thresholds (round 2: the scores are out-of-fold for the model); cv_macro_by_floor holds round 2's held-out estimate"
+}

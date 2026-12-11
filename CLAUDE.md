@@ -27,7 +27,7 @@ Project board (timeline, owners): https://claude.ai/artifact/PwYcyC3W9uYCaQnVdkL
 
 ## Methods (from the submitted declaration)
 1. Keyword rules (baseline 1) — `src/keyword_rules.py`
-2. One-vs-rest logistic regression on TF-IDF (baseline 2) — `src/train_lr.py`
+2. One-vs-rest logistic regression on TF-IDF (baseline 2) — `src/lr.py`
 3. Zero-shot Qwen2.5-1.5B-Instruct: one prompt per signal, score = P("Yes") vs P("No") on the next token
 4. Few-shot: same model, 5–10 examples per signal from the training split
 5. LoRA fine-tune of Qwen2.5-1.5B (r=16, α=32, attention projections) + classification head for the
@@ -38,12 +38,36 @@ raise thresholds until ≤ 2% of held-out normal messages are flagged (keep the 
 Since Nov 30 the precision/F1 step (and LR's C, LoRA's epoch) uses the apps' consensus labels for pool val
 (`--val-labels data/llm_labels/poolval/consensus.csv`), not the keyword labels; see Status.
 
+## Code layout (since Dec 11; the Status history below names the old scripts)
+One pipeline, four stages, driven by `src/experiment.py` (every method of both rounds is one entry of `METHODS`;
+every step skips saved work). Colab: `notebooks/pipeline.ipynb` runs it top to bottom; the notebooks that made the
+committed results are kept unchanged in `notebooks/colab_runs/` (01–04).
+| File | What it does | Replaced (Dec 11) |
+|---|---|---|
+| `common.py` | signal names, set loading, labels, threshold search + 2% cap, metrics, group bootstrap | shared helpers |
+| `keyword_rules.py` | rules v2 (frozen): baseline 1 and the keyword training labels | unchanged |
+| `data.py` | `clean` (corpora → messages.csv), `split` (pool with `fold` column, normal sets, test250, test2, normal_test2; never changes an existing set) | prepare_data, build_splits, sample_test250, sample_test2, round2_labels (folds) |
+| `labels.py` | `batches` (app prompts), `build` (replies → consensus, check60_final, test*_final, `data/labels/pool_app.csv`, kappa tables) | llm_label, assemble_test_labels, label_agreement, pooltrain_labels check, round2_labels |
+| `fewshot.py` | round-1 examples; round-2 candidate sheet (checked by hand) and frozen examples | build_fewshot, build_fewshot_r2 |
+| `lr.py` | TF-IDF + LR; C by held-out AP (round 1: pool val; round 2: 5 folds + refit) | train_lr, round2_lr |
+| `prompting.py` | zero-/few-shot yes/no scoring with Qwen (probability or log-odds) | qwen_prompt score |
+| `lora.py` | LoRA / QLoRA + classification head; epoch by held-out AP (round 1: pool val; round 2: 5 folds + refit) | train_lora, round2_tune pick-epoch |
+| `tune.py` | the threshold policy (floor 0.80 in round 1; floor chosen by cross-fitting in round 2; then the 2% cap) | qwen_prompt tune, round2_tune tune |
+| `evaluate.py` | all results tables with paired group-bootstrap intervals → `results/tables/` | score_baselines, bootstrap_ci, round2_report, round2_analysis, qwen_prompt evaluate |
+| `figures.py` | report figures + tables.md → `report/figures/` | data_report, results_report, round2_report figures |
+| `experiment.py` | the METHODS registry and the stages `data`, `validate`, `test`, `report`, `list` | notebooks 01–04 cell logic |
+Results: `results/<method>/` (`thresholds_r1.json` / `thresholds_r2.json`, `scores_<set>.csv`, `timing.json`; LR
+`lr_log.json`; LoRA `fold<k>/` held-out scores per epoch + `train_log.json`, `epochs.json`, `refit/`, `adapter/`).
+Round-1 and round-2 zero-shot 1.5B share `results/zeroshot15` (same model and prompt, two tunings). Dropped as one-off
+or superseded: app-reply clipboard `collect`, blank-sheet `sheets`, `settle` sheet maker, `pooltrain_labels input`,
+the `.jsonl` parse dumps, the pool-test keyword evaluation, `data/round2/` (now `data/labels/pool_app.csv` + `fold`).
+
 ## Data
 Raw zips in `data/raw/` (unzip each into `data/raw/naz`, `data/raw/sms`, `data/raw/dd`):
 Nazario_5 (3,065 emails: 1,565 phishing / 1,500 legit; Kaggle file also has TREC07, unused),
 UCI SMS Spam Collection (5,574: 747 spam / 4,827 ham), DailyDialog (102,979 utterances, 13,118 dialogues).
 
-`src/prepare_data.py` → `data/processed/messages.csv`: 92,691 messages
+`src/data.py clean` → `data/processed/messages.csv`: 92,691 messages
 (phishing 4,710 · legit email 5,595 · spam 563 · ham 4,418 · chat 77,405). Rebuilt Nov 25; the Nov 18
 interim slides used the earlier build (92,686).
 Columns: msg_id, text, source, source_label, group_id, n_words.
@@ -62,7 +86,7 @@ Cleaning decisions and why (keep them; each removes a shortcut that identifies t
   (`&lt;#&gt;` in 192 ham messages and no other source, `<DECIMAL>`, `<TIME>`) become ordinary values.
   Typed-out credentials ("PASSWORD: …", "User Id is: …") are masked as `<SECRET>`.
 
-## Splits — `src/build_splits.py` → `data/splits/`
+## Splits — `src/data.py split` → `data/splits/`
 - `pool.csv`: 2,000 messages (800 phishing, 450 spam, 250 legit, 250 ham, 250 chat), keyword-labeled,
   `split` column = train 1,599 / val 200 / test 201. Grouped by `group_id` (chunks of one email or
   dialogue never cross splits), stratified by signal. Rules-v2 positives in train: URG 177, AUTH 233,
@@ -84,7 +108,7 @@ Cleaning decisions and why (keep them; each removes a shortcut that identifies t
   GIFT 3, TGTBT 1, so it measures URG/AUTH/INFO only; GIFT/TGTBT stay on the 250. normal_test2: 500 ham + 500 chat,
   one per unused group, for the false-alarm rate.
 
-## Labeling plan — `src/llm_label.py` (decided Nov 18)
+## Labeling plan — `src/labels.py` (was llm_label.py; decided Nov 18)
 Claude and ChatGPT only make labels (they stand in for annotators); they are never one of the compared
 methods. Qwen is the model under study and trains/tunes on the pool.
 Labeling is done in the Claude and ChatGPT apps (Plus accounts, no API spend): `batches` makes
@@ -398,7 +422,7 @@ Labeling runs built Dec 8 (same guide sha 2b28ab6ab6a4, project_instructions.md 
   signal; ChatGPT 24/25 on URG and GIFT). Claude vs ChatGPT kappa URG 0.92, AUTH 0.88, INFO 0.98, GIFT 0.98, TGTBT
   0.96. On the 1,200 (check set dropped), labeled cells / app positives / keyword positives on those cells: URG
   1,111/334/169, AUTH 1,066/279/204, INFO 1,104/210/128, GIFT 1,169/197/106, TGTBT 1,177/71/84. The apps find
-  1.6–2.0× the rules' positives on four signals (app-only positives URG 171, AUTH 109, INFO 85, GIFT 101) and the rules
+  1.4–2.0× the rules' positives on four signals (URG 2.0, AUTH 1.4, INFO 1.6, GIFT 1.9; app-only positives URG 171, AUTH 109, INFO 85, GIFT 101) and the rules
   rarely fire where the apps say no (keyword-only URG 6, AUTH 34, INFO 3, GIFT 10, TGTBT 23). Blank cells (89–134 per
   signal, 312 messages, almost all phishing/spam) are left out of training for that signal, as for pool val; review.csv
   (319 rows incl. the check set) is not filled. Probe-only consensus positives: AGE 3, SEC 1, PLAT 1.
@@ -491,7 +515,10 @@ test2 (unseen; macro over URG/AUTH/INFO), macro F1 [95% CI] / AP: rules 0.64 / �
 app 0.85 [0.81, 0.89] / 0.94; QLoRA 7B keyword 0.72 / 0.85; QLoRA 7B app 0.86 [0.81, 0.89] / 0.94; LR + LoRA average
 0.84 / 0.93. Paired differences (macro F1): app − keyword labels LR +0.07 [0.03, 0.11], LoRA 1.5B +0.10 [0.05, 0.16],
 7B +0.14 [0.09, 0.19]; 7B − 1.5B with app labels +0.005 [−0.03, 0.04] (a tie); zero-shot 7B − 1.5B +0.17 [0.11, 0.24];
-LoRA 1.5B app − round-1 LoRA +0.26 [0.20, 0.33]; LR app − LoRA 1.5B app −0.03 [−0.07, 0.00]. Round-2 zero-/few-shot
+LoRA 1.5B app − round-1 LoRA +0.26 [0.20, 0.33]; LR app − LoRA 1.5B app −0.03 [−0.07, 0.00]. Setup gain (Dec 9, for the deck; same code and resamples as round2_report.evaluate with two pairs
+added, not in pairs_test2.csv; the 28 existing pairs reproduce exactly): LoRA 1.5B keyword − round-1 LoRA macro F1
++0.16 [0.10, 0.21], AP +0.03 [−0.01, 0.07] (mostly a better operating point); LR keyword − round-1 LR F1 +0.01
+[−0.03, 0.04]. So LoRA's 0.59 → 0.85 = +0.16 setup (more data, cross-fitted epoch/floor/thresholds) + 0.10 labels. Round-2 zero-/few-shot
 gain over round 1 is thresholds only for zero-shot (same scores, AP equal) and mostly thresholds for few-shot (AP
 +0.004). GIFT on test2 has 10 positives (per-signal only, very wide intervals).
 normal_test2 false alarms: LoRA 1.5B app 0.2%, average 0.2%, 7B app 0.3%, LR app 1.3%, zero-shot 7B 2.2% [1.3, 3.2] and
@@ -501,7 +528,7 @@ LoRA 0.62); same pattern as test2.
 Probes F1 AGE / SEC / PLAT: zero-shot 7B 0.95 / 0.88 / 0.96 (AP 1.00 / 0.98 / 1.00) and it fires on almost no real
 scams (test2: 0 / 2 / 4 of 222; test250: 1 / 0 / 1 of 250), unlike the 1.5B prompts (SEC 39–60, PLAT 38–57 on test2).
 Few-shot r2 PLAT fell to 0.38 (flags 4 of 12; the scam hard negatives made it cautious). 50 synthetic probes: wide CIs.
-Cost (L4, ms per message on normal_test2): LoRA 1.5B 4.7, QLoRA 7B 13.7, zero-shot 1.5B 118, zero-shot 7B 497, few-shot
+Cost (L4, ms per message on normal_test2): LoRA 1.5B 4.7, QLoRA 7B 13.8 (keyword arm 13.6), zero-shot 1.5B 118, zero-shot 7B 497, few-shot
 1,203; LR 0.1 (CPU). Cross-fitting training: LoRA 1.5B ~806 s per arm, 7B ~3,574 s per arm.
 
 Final check (Dec 9, before the talk; no result changed). (1) End-to-end rerun of every CPU step in a fresh clone (data,
@@ -518,80 +545,41 @@ recomputation: every test2 macro F1 / AP and normal_test2 false-alarm rate of th
 round-2 methods by a plain loop, test2 / normal_test2 groups disjoint from every other set, and a separate paired group
 bootstrap (intervals within ±0.003).
 
-Final-talk deck (Dec 9; local only, report/slides/ is gitignored): `report/slides/Team8_final.pptx`, 6 slides for 10
+Final-talk deck (Dec 9; local only, report/slides/ is gitignored): `report/slides/Team8_final.pptx`, 7 slides for 10
 minutes, built by `report/slides/build_final_deck.js` (same theme as the cohort deck) from
-`report/slides/make_final_figs.py` (figF_labels_test2, figF_probes, from results/round2/report) and round 1's
-figR3_test250_macro. Script in the speaker notes and `report/slides/Team8_final_script.md`; Avi 1, 2, 5 and half of 6,
-Vatsal 3, 4 and half of 6.
+`report/slides/make_final_figs.py` (figF_data from the split and label files; figF_labels_test2 and figF_probes from
+results/round2/report) and round 1's figR3_test250_macro. Slide 2 shows the data distribution and example messages
+(the professor asked for this at the interim talk): source mix per set, signal frequency in training / Test 250 /
+Test 2, and five pool train/val examples with their labels. Script in the speaker notes and
+`report/slides/Team8_final_script.md` (1,386 words); Avi 1, 3, 6 and half of 7, Vatsal 2, 4, 5 and half of 7.
+
+Code simplified (Dec 11, branch `simplify`): 23 scripts → 12 files in the layout above. Checked by rerunning every CPU step
+(scratch copy): messages.csv and every set identical (pool.csv only gains `fold`, equal to the old folds.csv); every
+label file byte-identical (consensus, check60_final, test250/test2 final; pool_app equals train_labels_app); kappa
+tables equal; both few-shot files identical; batch files and project instructions identical; LR scores and thresholds
+identical in both rounds (round 1 differs by ≤ 5e-5, the old 4-decimal rounding). The GPU outputs were moved into the
+new layout (no GPU rerun) and every threshold of the 10 GPU methods and the average retuned with `tune.py` equals the
+committed one exactly. Rebuilt tables: every round-2 interval and pair identical to round2_report's, round 1's within
+the old 3-decimal rounding. GPU code smoke-tested locally (RTX 2060, Qwen2.5-0.5B standing in for every Qwen model, 6–16 messages per set): zero-shot (probability and log-odds), few-shot, round-1 LoRA, round-2 LoRA (5 folds + refit), QLoRA 4-bit, test scoring; a reloaded adapter reproduces its training-time scores exactly; a fresh run picks the committed few-shot example order. New LoRA runs store
+scores with 8 decimals (old: 5, which tied at 0 and 1).
 
 Known limitations for the report: phishing emails date 2015–2022 but legit emails 1992–2008 (era
 vocabulary confound); keyword labels encode the rules' bias; small test sets; DailyDialog is scripted.
 
 ## Commands (Windows PowerShell, from the project folder)
 ```powershell
-python -m venv .venv; .venv\Scripts\activate; pip install -r requirements.txt
+python -m venv .venv; .venv\Scripts\activate; pip install -r requirements.txt   # + requirements-llm.txt for Qwen
 Expand-Archive data\raw\nazario5_trec07.zip data\raw\naz; Expand-Archive data\raw\smsspamcollection.zip data\raw\sms; Expand-Archive data\raw\dailydialog.zip data\raw\dd
-$env:PYTHONPATH="src"
-python src\prepare_data.py --nazario data\raw\naz\Nazario_5.csv --sms data\raw\sms\SMSSpamCollection --dailydialog data\raw\dd --out data\processed\messages.csv
-python src\build_splits.py --messages data\processed\messages.csv --pilot annotation\pilot_sample_labeling.csv --out data\splits
-python src\sample_test250.py --messages data\processed\messages.csv --splits data\splits --pilot annotation\pilot_sample_labeling.csv
-python src\train_lr.py --splits data\splits --out results --val-labels data\llm_labels\poolval\consensus.csv
-# Qwen methods: run notebooks 02 and 03 on Colab; the commands they run (needs requirements-llm.txt):
-python src\qwen_prompt.py score --sets val normal_val --out results\zeroshot
-python src\qwen_prompt.py tune --out results\zeroshot --val-labels data\llm_labels\poolval\consensus.csv
-python src\qwen_prompt.py score --sets test normal_test --out results\zeroshot   # after tune; test250/probes once labeled
-python src\qwen_prompt.py evaluate --out results\zeroshot --set test
-python src\qwen_prompt.py score --sets val normal_val --shots 8 --out results\fewshot
-python src\train_lora.py train --out results\lora --epochs 8 --val-labels data\llm_labels\poolval\consensus.csv
-python src\train_lora.py score --out results\lora --sets val normal_val
-python src\qwen_prompt.py tune --out results\lora --val-labels data\llm_labels\poolval\consensus.csv
-# Pool val relabeling (Nov 30): batches made; paste, save replies, then
-python src\llm_label.py parse --run data\llm_labels\poolval
-python src\llm_label.py merge --input data\llm_labels\poolval\pool_val.csv --run data\llm_labels\poolval
-# App labeling: batches -> paste into the apps, save replies -> parse (repeat until clean) -> merge
-python src\llm_label.py batches --input annotation\pilot_sample_labeling.csv --run data\llm_labels\pilot
-python src\llm_label.py parse --run data\llm_labels\pilot
-python src\llm_label.py merge --input annotation\pilot_sample_labeling.csv --run data\llm_labels\pilot
-# 250 test set: blind sheets are filled before anyone opens the app labels below
-python src\llm_label.py sheets --input data\splits\test250.csv --n 60 --names avi vatsal --out annotation\check60
-python src\llm_label.py agreement --a annotation\check60_avi.csv --b annotation\check60_vatsal.csv
-python src\llm_label.py settle --a annotation\check60_avi.csv --b annotation\check60_vatsal.csv --out annotation\check60_settle.csv
-python src\llm_label.py final --a annotation\check60_avi.csv --b annotation\check60_vatsal.csv --sheet annotation\check60_settle.csv --out annotation\check60_final.csv
-python src\llm_label.py batches --input data\splits\test250.csv --run data\llm_labels\test250
-python src\llm_label.py parse --run data\llm_labels\test250
-python src\llm_label.py merge --input data\splits\test250.csv --run data\llm_labels\test250 --exclude annotation\check60_avi.csv
-python src\llm_label.py agreement --a annotation\check60_final.csv --b data\llm_labels\test250\consensus.csv
-python src\label_agreement.py --out results\label_agreement.csv   # per-signal kappa table: human-human, Claude-ChatGPT, consensus-humans
-python src\assemble_test_labels.py   # final 250 labels -> data\labels\test250_final.csv (after review.csv is filled)
-# Test-set scoring (notebook 03 Part B, once, after thresholds are frozen):
-python src\score_baselines.py --set test250 --labels data\labels\test250_final.csv
-python src\score_baselines.py --set test250 --labels data\labels\test250_final.csv --subset annotation\check60_final.csv --tag check60
-python src\qwen_prompt.py evaluate --out results\zeroshot --set test250 --labels data\labels\test250_final.csv
-python src\bootstrap_ci.py   # 95% intervals from the saved scores (needs results\lr_model.joblib from train_lr.py)
-# Round 2 (Dec 8): fresh test set + app labels for pool train
-python src\sample_test2.py --messages data\processed\messages.csv --splits data\splits --pilot annotation\pilot_sample_labeling.csv
-python src\llm_label.py batches --input data\splits\test2.csv --run data\llm_labels\test2
-python src\pooltrain_labels.py input
-python src\llm_label.py batches --input data\llm_labels\pooltrain\pool_train.csv --run data\llm_labels\pooltrain --size 100
-# paste into the apps with collect (one app at a time), then for each run: parse (repeat until clean) -> merge
-python src\llm_label.py collect --run data\llm_labels\test2 --app claude   # then --app chatgpt; same for pooltrain
-python src\llm_label.py parse --run data\llm_labels\test2
-python src\llm_label.py merge --input data\splits\test2.csv --run data\llm_labels\test2
-python src\llm_label.py parse --run data\llm_labels\pooltrain
-python src\llm_label.py merge --input data\llm_labels\pooltrain\pool_train.csv --run data\llm_labels\pooltrain
-python src\pooltrain_labels.py check   # batch-of-100 vs batch-of-25 labels on the 25 check messages
-# Round 2 tuning and scoring: notebook 04 on Colab (L4); local steps and the commands it runs:
-python src\round2_labels.py   # training labels + folds -> data\round2
-python src\assemble_test_labels.py --set test2   # -> data\labels\test2_final.csv
-python src\build_fewshot_r2.py build   # then a person fills ok in data\fewshot_r2\check_sheet.csv
-python src\build_fewshot_r2.py freeze --checked-by avi
-python src\round2_lr.py fit --labels data\round2\train_labels_app.csv --out results\round2\lr_app
-python src\round2_tune.py tune --out results\round2\lr_app
-python src\train_lora.py train --out results\round2\lora15_app\fold0 --train-labels data\round2\train_labels_app.csv --val-labels data\round2\train_labels_app.csv --folds data\round2\folds.csv --fold 0 --epochs 4   # folds 0-4
-python src\round2_tune.py pick-epoch --out results\round2\lora15_app
-python src\train_lora.py train --out results\round2\lora15_app --train-labels data\round2\train_labels_app.csv --train-set trainval --epochs 4 --stop-after 1   # the picked epoch
-python src\round2_report.py --validation-only   # tuning summary; the full report after Part B
-python src\round2_analysis.py errors
-python src\results_report.py # results figures + tables -> report\results (after bootstrap_ci.py)
+python src\experiment.py list                  # methods and what is done
+python src\experiment.py data                  # clean, sets, labels, few-shot files (CPU; must reproduce the committed files)
+python src\experiment.py validate --cpu        # rules + LR; without --cpu every method (GPU: use Colab, notebooks\pipeline.ipynb)
+python src\experiment.py test --cpu            # test sets, once, with the frozen thresholds
+python src\experiment.py report                # results\tables + report\figures
+python src\experiment.py validate r1_lora --results runs\smoke --limit 16 --model Qwen/Qwen2.5-0.5B-Instruct   # GPU smoke test
+# App labeling (a new run): batches -> paste into each app's Project (one new chat per batch), save replies as
+# <run>\replies\<app>\batch_NN.txt -> build (stops and lists batches to redo) -> a person fills review.csv -> build
+python src\labels.py batches --input data\splits\test2.csv --run data\llm_labels\test2
+python src\labels.py build
+python src\fewshot.py r2-sheet                 # round-2 candidates; a person types ok = 1/0, then: python src\fewshot.py r2
 ```
-All steps use seed 8; reruns are identical.
+All steps use seed 8; CPU reruns are identical, GPU reruns close but not bit-identical.

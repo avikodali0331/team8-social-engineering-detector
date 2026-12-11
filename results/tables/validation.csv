@@ -1,0 +1,15 @@
+method,round,tuning_set,floor,tuning_macro_f1,tuning_macro_ap,normal_val_flagged,C,epoch,cv_macro_f1_floor_0.8,cv_macro_f1_floor_0.7,cv_macro_f1_floor_None
+r1_lr,1,val,0.8,0.779,0.8666,0.011,1.0,,,,
+r1_zeroshot,1,val,0.8,0.332,0.5589,0.02,,,,,
+r1_fewshot,1,val,0.8,0.5768,0.6818,0.02,,,,,
+r1_lora,1,val,0.8,0.7443,0.8566,0.004,,1.0,,,
+lr_keyword,2,trainval,0.8,0.7961,0.8612,0.006,0.25,,0.7844,0.7772,0.7813
+lr_app,2,trainval,0.7,0.8631,0.923,0.018,16.0,,0.8482,0.8483,0.8483
+zeroshot15,2,trainval,,0.4928,0.526,0.02,,,0.3923,0.4273,0.4842
+zeroshot7,2,trainval,,0.7697,0.8407,0.02,,,0.7318,0.7521,0.7609
+fewshot15,2,trainval,,0.6431,0.6474,0.02,,,0.4812,0.5496,0.6224
+lora15_keyword,2,trainval,0.7,0.7709,0.8215,0.006,,3.0,0.7267,0.7609,0.7596
+lora15_app,2,trainval,0.8,0.8963,0.9459,0.004,,4.0,0.8765,0.8765,0.8765
+lora7_keyword,2,trainval,,0.7692,0.8354,0.008,,3.0,0.7381,0.744,0.7477
+lora7_app,2,trainval,0.8,0.8824,0.9382,0.006,,3.0,0.8692,0.8684,0.8684
+avg_lr_lora15_app,2,trainval,0.8,0.901,0.948,0.002,,,0.8925,0.8925,0.8925

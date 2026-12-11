@@ -6,12 +6,12 @@
     "ham": 250,
     "chat": 250
   },
-  "split_sizes": {
+  "pool_split_sizes": {
     "train": 1599,
     "test": 201,
     "val": 200
   },
-  "positives_by_split": {
+  "pool_keyword_positives_by_split": {
     "train": {
       "urgency": 177,
       "fake_authority": 233,
@@ -34,13 +34,88 @@
       "too_good_to_be_true": 11
     }
   },
-  "messages_with_no_signal_by_split": {
-    "train": 1071,
-    "val": 134,
-    "test": 134
+  "fold_sizes": {
+    "0": 360,
+    "1": 360,
+    "2": 360,
+    "3": 359,
+    "4": 360
   },
-  "groups_shared_across_splits": 0,
-  "normal_val": 1000,
-  "normal_test": 1000,
-  "pilot_groups_excluded": 31
+  "pilot_groups_excluded": 31,
+  "normal_val": {
+    "n": 1000,
+    "by_source": {
+      "ham": 509,
+      "chat": 491
+    },
+    "keyword_rule_positives_estimate": {
+      "urgency": 1,
+      "fake_authority": 0,
+      "info_request": 0,
+      "gift_offer": 0,
+      "too_good_to_be_true": 0
+    }
+  },
+  "normal_test": {
+    "n": 1000,
+    "by_source": {
+      "chat": 509,
+      "ham": 491
+    },
+    "keyword_rule_positives_estimate": {
+      "urgency": 3,
+      "fake_authority": 0,
+      "info_request": 0,
+      "gift_offer": 0,
+      "too_good_to_be_true": 0
+    }
+  },
+  "test250": {
+    "n": 250,
+    "by_source": {
+      "spam": 105,
+      "phishing": 100,
+      "legit_email": 15,
+      "chat": 15,
+      "ham": 15
+    },
+    "keyword_rule_positives_estimate": {
+      "urgency": 45,
+      "fake_authority": 31,
+      "info_request": 23,
+      "gift_offer": 22,
+      "too_good_to_be_true": 24
+    }
+  },
+  "test2": {
+    "n": 222,
+    "by_source": {
+      "phishing": 150,
+      "legit_email": 30,
+      "ham": 20,
+      "chat": 20,
+      "spam": 2
+    },
+    "keyword_rule_positives_estimate": {
+      "urgency": 43,
+      "fake_authority": 48,
+      "info_request": 25,
+      "gift_offer": 3,
+      "too_good_to_be_true": 1
+    }
+  },
+  "normal_test2": {
+    "n": 1000,
+    "by_source": {
+      "chat": 500,
+      "ham": 500
+    },
+    "keyword_rule_positives_estimate": {
+      "urgency": 3,
+      "fake_authority": 0,
+      "info_request": 0,
+      "gift_offer": 2,
+      "too_good_to_be_true": 2
+    }
+  }
 }

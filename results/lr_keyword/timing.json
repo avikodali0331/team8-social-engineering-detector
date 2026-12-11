@@ -1,0 +1,26 @@
+{
+  "normal_val": {
+    "messages": 1000,
+    "seconds": 0.09,
+    "ms_per_message": 0.091,
+    "device": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD (CPU)"
+  },
+  "test2": {
+    "messages": 222,
+    "seconds": 0.05,
+    "ms_per_message": 0.22,
+    "device": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD (CPU)"
+  },
+  "normal_test2": {
+    "messages": 1000,
+    "seconds": 0.08,
+    "ms_per_message": 0.085,
+    "device": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD (CPU)"
+  },
+  "test250": {
+    "messages": 250,
+    "seconds": 0.05,
+    "ms_per_message": 0.204,
+    "device": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD (CPU)"
+  }
+}

@@ -1,0 +1,17 @@
+app,signal,cells_both_decided,agree,positives_batch25,positives_batch100,agreement
+claude,urgency,22,22,5,5,1.0
+claude,fake_authority,23,23,6,5,1.0
+claude,info_request,25,25,5,5,1.0
+claude,gift_offer,24,24,1,2,1.0
+claude,too_good_to_be_true,25,25,1,1,1.0
+claude,age_probing,25,25,0,0,1.0
+claude,secrecy,25,25,0,0,1.0
+claude,platform_migration,25,25,0,0,1.0
+chatgpt,urgency,25,24,6,7,0.96
+chatgpt,fake_authority,25,25,7,7,1.0
+chatgpt,info_request,25,25,5,5,1.0
+chatgpt,gift_offer,25,24,1,2,0.96
+chatgpt,too_good_to_be_true,25,25,1,1,1.0
+chatgpt,age_probing,25,25,0,0,1.0
+chatgpt,secrecy,25,25,0,0,1.0
+chatgpt,platform_migration,25,25,0,0,1.0

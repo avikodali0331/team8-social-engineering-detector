@@ -1,47 +1,17 @@
 {
-  "seed": 8,
-  "max_words": 40,
-  "rows": 64,
-  "checked_by": "Claude Code (Claude Opus 5.5), 3 passes against annotation/llm_guide.md, Dec 8, at Avi's request",
+  "checked_by": "Claude Code (Claude Opus 5.5), Dec 8, at Avi's request",
   "rejected_candidates": 11,
-  "slots": {
-    "trained": {
-      "yes": 4,
-      "near_miss": 2,
-      "ordinary": 2
-    },
-    "probe_only": {
-      "hand_yes": 4,
-      "hand_near_miss": 2,
-      "hard_negative": 2
-    }
-  },
-  "counts": {
-    "age_probing|0": 4,
-    "age_probing|1": 4,
-    "fake_authority|0": 4,
-    "fake_authority|1": 4,
-    "gift_offer|0": 4,
-    "gift_offer|1": 4,
-    "info_request|0": 4,
-    "info_request|1": 4,
-    "platform_migration|0": 4,
-    "platform_migration|1": 4,
-    "secrecy|0": 4,
-    "secrecy|1": 4,
-    "too_good_to_be_true|0": 4,
-    "too_good_to_be_true|1": 4,
-    "urgency|0": 4,
-    "urgency|1": 4
-  },
+  "labels": "data/labels/pool_app.csv",
+  "check_sheet_sha256": "d0ebe79f00029bf49cf8c697a61197a354288bab047974d968d02b7466be8a94",
   "by_origin": {
     "pool_train_app": 33,
     "probe_examples": 18,
     "pool_train_keyword": 7,
     "pool_train_app_hard_negative": 6
   },
-  "labels": "data/round2/train_labels_app.csv",
-  "check_sheet_sha256": "d0ebe79f00029bf49cf8c697a61197a354288bab047974d968d02b7466be8a94",
+  "rows": 64,
+  "seed": 8,
+  "max_words": 40,
   "sha256": "952b175ccd123b8c58c04395420b1f5f93d7a955a6e813ceff2b5b39e46b7ccb",
   "overlap_checks": {
     "test250": 0,

@@ -1,0 +1,88 @@
+{
+  "thresholds": {
+    "urgency": 0.05582,
+    "fake_authority": 0.03162,
+    "info_request": 0.07808,
+    "gift_offer": 0.03789,
+    "too_good_to_be_true": 0.57368
+  },
+  "precision_floor": 0.7,
+  "cv_macro_by_floor": {
+    "0.8": {
+      "precision": 0.8104,
+      "recall": 0.6599,
+      "f1": 0.7267,
+      "ap": 0.8215
+    },
+    "0.7": {
+      "precision": 0.7779,
+      "recall": 0.7463,
+      "f1": 0.7609,
+      "ap": 0.8215
+    },
+    "None": {
+      "precision": 0.7744,
+      "recall": 0.7476,
+      "f1": 0.7596,
+      "ap": 0.8215
+    }
+  },
+  "precision_rule_met": {
+    "urgency": true,
+    "fake_authority": true,
+    "info_request": true,
+    "gift_offer": true,
+    "too_good_to_be_true": true
+  },
+  "false_alarm_rate_normal_val": 0.006,
+  "tuning_set": "trainval",
+  "score_scale": "probability",
+  "labeled_per_signal": {
+    "urgency": 1691,
+    "fake_authority": 1649,
+    "info_request": 1692,
+    "gift_offer": 1762,
+    "too_good_to_be_true": 1773
+  },
+  "excluded_fewshot_examples": null,
+  "probe_only_start": null,
+  "tuning_set_at_thresholds": {
+    "urgency": {
+      "precision": 0.7976,
+      "recall": 0.7109,
+      "f1": 0.7518,
+      "ap": 0.8428
+    },
+    "fake_authority": {
+      "precision": 0.7424,
+      "recall": 0.7632,
+      "f1": 0.7527,
+      "ap": 0.8017
+    },
+    "info_request": {
+      "precision": 0.8863,
+      "recall": 0.7727,
+      "f1": 0.8256,
+      "ap": 0.8746
+    },
+    "gift_offer": {
+      "precision": 0.7824,
+      "recall": 0.6833,
+      "f1": 0.7295,
+      "ap": 0.8195
+    },
+    "too_good_to_be_true": {
+      "precision": 0.7711,
+      "recall": 0.8205,
+      "f1": 0.795,
+      "ap": 0.769
+    },
+    "macro": {
+      "precision": 0.796,
+      "recall": 0.7501,
+      "f1": 0.7709,
+      "ap": 0.8215
+    }
+  },
+  "note": "tuning_set_at_thresholds is in-sample for the thresholds (round 2: the scores are out-of-fold for the model); cv_macro_by_floor holds round 2's held-out estimate"
+}

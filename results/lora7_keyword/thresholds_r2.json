@@ -1,0 +1,88 @@
+{
+  "thresholds": {
+    "urgency": 0.01542,
+    "fake_authority": 0.01282,
+    "info_request": 0.04603,
+    "gift_offer": 0.0145,
+    "too_good_to_be_true": 0.79566
+  },
+  "precision_floor": null,
+  "cv_macro_by_floor": {
+    "0.8": {
+      "precision": 0.7998,
+      "recall": 0.6861,
+      "f1": 0.7381,
+      "ap": 0.8354
+    },
+    "0.7": {
+      "precision": 0.7309,
+      "recall": 0.7587,
+      "f1": 0.744,
+      "ap": 0.8354
+    },
+    "None": {
+      "precision": 0.7231,
+      "recall": 0.7765,
+      "f1": 0.7477,
+      "ap": 0.8354
+    }
+  },
+  "precision_rule_met": {
+    "urgency": null,
+    "fake_authority": null,
+    "info_request": null,
+    "gift_offer": null,
+    "too_good_to_be_true": null
+  },
+  "false_alarm_rate_normal_val": 0.008,
+  "tuning_set": "trainval",
+  "score_scale": "probability",
+  "labeled_per_signal": {
+    "urgency": 1691,
+    "fake_authority": 1649,
+    "info_request": 1692,
+    "gift_offer": 1762,
+    "too_good_to_be_true": 1773
+  },
+  "excluded_fewshot_examples": null,
+  "probe_only_start": null,
+  "tuning_set_at_thresholds": {
+    "urgency": {
+      "precision": 0.7919,
+      "recall": 0.7268,
+      "f1": 0.758,
+      "ap": 0.8388
+    },
+    "fake_authority": {
+      "precision": 0.6899,
+      "recall": 0.8318,
+      "f1": 0.7542,
+      "ap": 0.8179
+    },
+    "info_request": {
+      "precision": 0.819,
+      "recall": 0.7479,
+      "f1": 0.7819,
+      "ap": 0.868
+    },
+    "gift_offer": {
+      "precision": 0.7102,
+      "recall": 0.7873,
+      "f1": 0.7468,
+      "ap": 0.8149
+    },
+    "too_good_to_be_true": {
+      "precision": 0.7901,
+      "recall": 0.8205,
+      "f1": 0.805,
+      "ap": 0.8376
+    },
+    "macro": {
+      "precision": 0.7602,
+      "recall": 0.7829,
+      "f1": 0.7692,
+      "ap": 0.8354
+    }
+  },
+  "note": "tuning_set_at_thresholds is in-sample for the thresholds (round 2: the scores are out-of-fold for the model); cv_macro_by_floor holds round 2's held-out estimate"
+}

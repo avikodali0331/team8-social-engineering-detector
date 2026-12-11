@@ -1,0 +1,125 @@
+{
+  "runs": {
+    "pilot": {
+      "messages": 30,
+      "needing_review": 3,
+      "models": {
+        "claude": "Claude Opus 5.5 (High effort)",
+        "chatgpt": "GPT-6 Thinking (High)"
+      }
+    },
+    "pooltrain": {
+      "messages": 1225,
+      "needing_review": 319,
+      "models": {
+        "claude": "Claude Opus 5.5 (High effort)",
+        "chatgpt": "GPT-6.2 Thinking (High)"
+      }
+    },
+    "poolval": {
+      "messages": 200,
+      "needing_review": 45,
+      "models": {
+        "claude": "Claude Opus 5.5 (High effort)",
+        "chatgpt": "GPT-6.2 Thinking (High)"
+      }
+    },
+    "test2": {
+      "messages": 222,
+      "needing_review": 63,
+      "models": {
+        "claude": "Claude Opus 5.5 (High effort)",
+        "chatgpt": "GPT-6.2 Thinking (High)"
+      }
+    },
+    "test250": {
+      "messages": 250,
+      "needing_review": 62,
+      "models": {
+        "claude": "Claude Opus 5.5 (High effort)",
+        "chatgpt": "GPT-6.2 Thinking (High)"
+      }
+    }
+  },
+  "check60": {
+    "messages": 60,
+    "cells_settled": 42
+  },
+  "test250": {
+    "messages": 250,
+    "by_label_source": {
+      "consensus": 143,
+      "check60": 60,
+      "review": 47
+    },
+    "cells_decided_in_review": 62,
+    "share_adjudicated_outside_check_set": 0.247,
+    "positives": {
+      "urgency": 71,
+      "fake_authority": 70,
+      "info_request": 47,
+      "gift_offer": 59,
+      "too_good_to_be_true": 29,
+      "age_probing": 1,
+      "secrecy": 0,
+      "platform_migration": 0
+    },
+    "trained_signals_under_25": []
+  },
+  "test2": {
+    "messages": 222,
+    "by_label_source": {
+      "consensus": 159,
+      "review": 63
+    },
+    "cells_decided_in_review": 77,
+    "share_adjudicated_outside_check_set": 0.284,
+    "positives": {
+      "urgency": 73,
+      "fake_authority": 100,
+      "info_request": 49,
+      "gift_offer": 10,
+      "too_good_to_be_true": 0,
+      "age_probing": 0,
+      "secrecy": 0,
+      "platform_migration": 0
+    },
+    "trained_signals_under_25": null
+  },
+  "pool_app": {
+    "messages": 1799,
+    "label_source": {
+      "app_pooltrain": 1200,
+      "keyword": 399,
+      "app_poolval": 200
+    },
+    "app_labeled": {
+      "urgency": 1691,
+      "fake_authority": 1649,
+      "info_request": 1692,
+      "gift_offer": 1762,
+      "too_good_to_be_true": 1773
+    },
+    "app_positives": {
+      "urgency": 377,
+      "fake_authority": 321,
+      "info_request": 242,
+      "gift_offer": 221,
+      "too_good_to_be_true": 78
+    },
+    "keyword_positives": {
+      "urgency": 199,
+      "fake_authority": 263,
+      "info_request": 166,
+      "gift_offer": 130,
+      "too_good_to_be_true": 100
+    },
+    "cells_where_app_and_keyword_differ": {
+      "urgency": 207,
+      "fake_authority": 160,
+      "info_request": 102,
+      "gift_offer": 120,
+      "too_good_to_be_true": 37
+    }
+  }
+}

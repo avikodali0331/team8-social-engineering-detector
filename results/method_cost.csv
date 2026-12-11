@@ -1,5 +1,0 @@
-,train_seconds,train_hardware,ms_per_message,scoring_set,train_seconds_to_kept_epoch,epochs,kept_epoch
-logistic regression,0.9,"AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD (CPU)",0.213,pool test (CPU),,,
-zero-shot,0,none,113.8,normal_test,,,
-few-shot,0,none,1211.2,normal_test,,,
-LoRA,358.8,NVIDIA L4,4.8,normal_test,45.8,8,1

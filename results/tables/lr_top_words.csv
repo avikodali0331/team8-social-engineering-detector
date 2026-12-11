@@ -1,0 +1,451 @@
+method,signal,rank,ngram,coef,looks_like_era
+r1_lr,urgency,1,now,2.9145,False
+r1_lr,urgency,2,urgent,2.8927,False
+r1_lr,urgency,3,call,1.4494,False
+r1_lr,urgency,4,within,1.2695,False
+r1_lr,urgency,5,account,1.2549,False
+r1_lr,urgency,6,will,1.2426,False
+r1_lr,urgency,7,be,1.1013,False
+r1_lr,urgency,8,final,1.0372,False
+r1_lr,urgency,9,will be,1.0188,False
+r1_lr,urgency,10,avoid,1.0046,False
+r1_lr,urgency,11,your,0.9958,False
+r1_lr,urgency,12,expires,0.9825,False
+r1_lr,urgency,13,warning,0.9815,False
+r1_lr,urgency,14,to update,0.9621,False
+r1_lr,urgency,15,attempt,0.9089,False
+r1_lr,urgency,16,account has,0.9042,False
+r1_lr,urgency,17,last,0.8738,False
+r1_lr,urgency,18,call now,0.8676,False
+r1_lr,urgency,19,last warning,0.8396,False
+r1_lr,urgency,20,urgent message,0.7991,False
+r1_lr,urgency,21,attempt to,0.7952,False
+r1_lr,urgency,22,this is,0.7874,False
+r1_lr,urgency,23,requested,0.7808,False
+r1_lr,urgency,24,update now,0.7344,False
+r1_lr,urgency,25,24,0.7324,False
+r1_lr,urgency,26,would be,0.7159,False
+r1_lr,urgency,27,will expire,0.7139,False
+r1_lr,urgency,28,shows,0.7033,False
+r1_lr,urgency,29,to contact,0.6873,False
+r1_lr,urgency,30,in days,0.6819,False
+r1_lr,fake_authority,1,security,1.9985,False
+r1_lr,fake_authority,2,usaa,1.9096,False
+r1_lr,fake_authority,3,dhl,1.611,False
+r1_lr,fake_authority,4,team,1.2321,False
+r1_lr,fake_authority,5,your,1.2008,False
+r1_lr,fake_authority,6,customer,1.1875,False
+r1_lr,fake_authority,7,administrator,1.0486,False
+r1_lr,fake_authority,8,bank,0.9932,False
+r1_lr,fake_authority,9,paypal,0.9792,False
+r1_lr,fake_authority,10,dear,0.9665,False
+r1_lr,fake_authority,11,standard bank,0.9367,False
+r1_lr,fake_authority,12,to update,0.916,False
+r1_lr,fake_authority,13,your usaa,0.9093,False
+r1_lr,fake_authority,14,account,0.8765,False
+r1_lr,fake_authority,15,on your,0.86,False
+r1_lr,fake_authority,16,service,0.8596,False
+r1_lr,fake_authority,17,standard,0.8391,False
+r1_lr,fake_authority,18,click,0.8271,False
+r1_lr,fake_authority,19,has,0.8269,False
+r1_lr,fake_authority,20,via,0.8193,False
+r1_lr,fake_authority,21,wetransfer,0.8038,False
+r1_lr,fake_authority,22,our,0.798,False
+r1_lr,fake_authority,23,member,0.7902,False
+r1_lr,fake_authority,24,document,0.7825,False
+r1_lr,fake_authority,25,with your,0.7822,False
+r1_lr,fake_authority,26,online,0.7799,False
+r1_lr,fake_authority,27,billing,0.7758,False
+r1_lr,fake_authority,28,dear customer,0.7713,False
+r1_lr,fake_authority,29,by,0.7658,False
+r1_lr,fake_authority,30,web,0.7628,False
+r1_lr,info_request,1,your account,2.5435,False
+r1_lr,info_request,2,update,2.4972,False
+r1_lr,info_request,3,your,2.4252,False
+r1_lr,info_request,4,update your,2.0801,False
+r1_lr,info_request,5,verify your,1.9668,False
+r1_lr,info_request,6,verify,1.8258,False
+r1_lr,info_request,7,account,1.7688,False
+r1_lr,info_request,8,to,1.4752,False
+r1_lr,info_request,9,to update,1.4147,False
+r1_lr,info_request,10,click,1.3036,False
+r1_lr,info_request,11,validate,1.2871,False
+r1_lr,info_request,12,to verify,1.2701,False
+r1_lr,info_request,13,here to,1.1972,False
+r1_lr,info_request,14,click here,1.1806,False
+r1_lr,info_request,15,confirm,1.0851,False
+r1_lr,info_request,16,validate your,1.063,False
+r1_lr,info_request,17,password,1.0592,False
+r1_lr,info_request,18,confirm your,1.0402,False
+r1_lr,info_request,19,in to,0.9794,False
+r1_lr,info_request,20,enter,0.9652,False
+r1_lr,info_request,21,enter your,0.954,False
+r1_lr,info_request,22,here,0.9524,False
+r1_lr,info_request,23,below,0.9376,False
+r1_lr,info_request,24,and,0.9156,False
+r1_lr,info_request,25,your password,0.8711,False
+r1_lr,info_request,26,reply with,0.7996,False
+r1_lr,info_request,27,re validate,0.799,False
+r1_lr,info_request,28,login,0.7849,False
+r1_lr,info_request,29,log,0.7335,False
+r1_lr,info_request,30,information,0.7093,False
+r1_lr,gift_offer,1,free,4.3165,False
+r1_lr,gift_offer,2,claim,1.9346,False
+r1_lr,gift_offer,3,won,1.8412,False
+r1_lr,gift_offer,4,win,1.575,False
+r1_lr,gift_offer,5,have won,1.5711,False
+r1_lr,gift_offer,6,incoming payment,1.4745,False
+r1_lr,gift_offer,7,prize,1.451,False
+r1_lr,gift_offer,8,for free,1.3838,False
+r1_lr,gift_offer,9,to,1.3512,False
+r1_lr,gift_offer,10,call,1.2482,False
+r1_lr,gift_offer,11,text,1.1482,False
+r1_lr,gift_offer,12,draw,1.1055,False
+r1_lr,gift_offer,13,incoming,1.0036,False
+r1_lr,gift_offer,14,gift,0.9928,False
+r1_lr,gift_offer,15,txt,0.9888,False
+r1_lr,gift_offer,16,ringtone,0.9099,False
+r1_lr,gift_offer,17,free msg,0.8806,False
+r1_lr,gift_offer,18,chance to,0.8782,False
+r1_lr,gift_offer,19,free ringtone,0.8562,False
+r1_lr,gift_offer,20,to claim,0.8226,False
+r1_lr,gift_offer,21,camera,0.7913,False
+r1_lr,gift_offer,22,chance,0.7815,False
+r1_lr,gift_offer,23,congratulations,0.7764,False
+r1_lr,gift_offer,24,payment,0.7719,False
+r1_lr,gift_offer,25,payment notification,0.765,False
+r1_lr,gift_offer,26,wk,0.7372,False
+r1_lr,gift_offer,27,payment transfer,0.7167,False
+r1_lr,gift_offer,28,or,0.7157,False
+r1_lr,gift_offer,29,have,0.7048,False
+r1_lr,gift_offer,30,shopping,0.6928,False
+r1_lr,too_good_to_be_true,1,win,2.0424,False
+r1_lr,too_good_to_be_true,2,claim,1.9061,False
+r1_lr,too_good_to_be_true,3,prize,1.7125,False
+r1_lr,too_good_to_be_true,4,cash,1.6946,False
+r1_lr,too_good_to_be_true,5,guaranteed,1.5448,False
+r1_lr,too_good_to_be_true,6,won,1.5063,False
+r1_lr,too_good_to_be_true,7,500,1.2951,False
+r1_lr,too_good_to_be_true,8,txt,1.2384,False
+r1_lr,too_good_to_be_true,9,to,1.238,False
+r1_lr,too_good_to_be_true,10,call,1.2252,False
+r1_lr,too_good_to_be_true,11,100,1.1612,False
+r1_lr,too_good_to_be_true,12,to claim,1.1027,False
+r1_lr,too_good_to_be_true,13,urgent,1.0558,False
+r1_lr,too_good_to_be_true,14,have won,1.0094,False
+r1_lr,too_good_to_be_true,15,win 100,0.961,False
+r1_lr,too_good_to_be_true,16,reward,0.9373,False
+r1_lr,too_good_to_be_true,17,250,0.9256,False
+r1_lr,too_good_to_be_true,18,cs,0.9025,False
+r1_lr,too_good_to_be_true,19,quiz,0.8375,False
+r1_lr,too_good_to_be_true,20,credited,0.8245,False
+r1_lr,too_good_to_be_true,21,1000,0.8236,False
+r1_lr,too_good_to_be_true,22,bonus,0.8215,False
+r1_lr,too_good_to_be_true,23,to win,0.818,False
+r1_lr,too_good_to_be_true,24,onedrive,0.8164,False
+r1_lr,too_good_to_be_true,25,hi the,0.8118,False
+r1_lr,too_good_to_be_true,26,pounds,0.8099,False
+r1_lr,too_good_to_be_true,27,award,0.8067,False
+r1_lr,too_good_to_be_true,28,awarded,0.7776,False
+r1_lr,too_good_to_be_true,29,our,0.7618,False
+r1_lr,too_good_to_be_true,30,350,0.7576,False
+lr_keyword,urgency,1,urgent,1.678,False
+lr_keyword,urgency,2,now,1.5129,False
+lr_keyword,urgency,3,account,0.9792,False
+lr_keyword,urgency,4,your,0.8271,False
+lr_keyword,urgency,5,call,0.7666,False
+lr_keyword,urgency,6,will,0.738,False
+lr_keyword,urgency,7,within,0.6621,False
+lr_keyword,urgency,8,will be,0.571,False
+lr_keyword,urgency,9,be,0.5595,False
+lr_keyword,urgency,10,final,0.5291,False
+lr_keyword,urgency,11,attempt,0.4897,False
+lr_keyword,urgency,12,expires,0.4808,False
+lr_keyword,urgency,13,avoid,0.4709,False
+lr_keyword,urgency,14,warning,0.4595,False
+lr_keyword,urgency,15,to update,0.4593,False
+lr_keyword,urgency,16,prize,0.4557,False
+lr_keyword,urgency,17,update,0.4382,False
+lr_keyword,urgency,18,call now,0.4288,False
+lr_keyword,urgency,19,account has,0.4221,False
+lr_keyword,urgency,20,attempt to,0.4187,False
+lr_keyword,urgency,21,shows,0.4167,False
+lr_keyword,urgency,22,soon,0.4115,False
+lr_keyword,urgency,23,mailbox,0.4107,False
+lr_keyword,urgency,24,email account,0.4097,False
+lr_keyword,urgency,25,our,0.4045,False
+lr_keyword,urgency,26,has,0.3969,False
+lr_keyword,urgency,27,your account,0.3918,False
+lr_keyword,urgency,28,to contact,0.3917,False
+lr_keyword,urgency,29,this is,0.3858,False
+lr_keyword,urgency,30,will expire,0.3838,False
+lr_keyword,fake_authority,1,security,1.1595,False
+lr_keyword,fake_authority,2,usaa,0.9946,False
+lr_keyword,fake_authority,3,your,0.9719,False
+lr_keyword,fake_authority,4,dhl,0.7683,False
+lr_keyword,fake_authority,5,account,0.757,False
+lr_keyword,fake_authority,6,customer,0.7433,False
+lr_keyword,fake_authority,7,team,0.6488,False
+lr_keyword,fake_authority,8,dear,0.5646,False
+lr_keyword,fake_authority,9,your account,0.5212,False
+lr_keyword,fake_authority,10,administrator,0.5183,False
+lr_keyword,fake_authority,11,click,0.5162,False
+lr_keyword,fake_authority,12,bank,0.509,False
+lr_keyword,fake_authority,13,paypal,0.5019,False
+lr_keyword,fake_authority,14,online,0.4918,False
+lr_keyword,fake_authority,15,service,0.4846,False
+lr_keyword,fake_authority,16,has,0.4834,False
+lr_keyword,fake_authority,17,we,0.473,False
+lr_keyword,fake_authority,18,to,0.4643,False
+lr_keyword,fake_authority,19,document,0.4462,False
+lr_keyword,fake_authority,20,our,0.4415,False
+lr_keyword,fake_authority,21,on your,0.4305,False
+lr_keyword,fake_authority,22,dear customer,0.4056,False
+lr_keyword,fake_authority,23,with your,0.3959,False
+lr_keyword,fake_authority,24,your usaa,0.3943,False
+lr_keyword,fake_authority,25,documents,0.3932,False
+lr_keyword,fake_authority,26,delivery,0.389,False
+lr_keyword,fake_authority,27,standard bank,0.3861,False
+lr_keyword,fake_authority,28,banking,0.3849,False
+lr_keyword,fake_authority,29,member,0.3819,False
+lr_keyword,fake_authority,30,to update,0.3803,False
+lr_keyword,info_request,1,your,1.7199,False
+lr_keyword,info_request,2,your account,1.5461,False
+lr_keyword,info_request,3,update,1.4934,False
+lr_keyword,info_request,4,account,1.3926,False
+lr_keyword,info_request,5,update your,1.1662,False
+lr_keyword,info_request,6,verify your,1.1113,False
+lr_keyword,info_request,7,verify,1.078,False
+lr_keyword,info_request,8,to,0.9113,False
+lr_keyword,info_request,9,click,0.8415,False
+lr_keyword,info_request,10,to update,0.7514,False
+lr_keyword,info_request,11,validate,0.7245,False
+lr_keyword,info_request,12,click here,0.7137,False
+lr_keyword,info_request,13,to verify,0.6775,False
+lr_keyword,info_request,14,here to,0.6632,False
+lr_keyword,info_request,15,confirm,0.6377,False
+lr_keyword,info_request,16,password,0.6196,False
+lr_keyword,info_request,17,confirm your,0.5999,False
+lr_keyword,info_request,18,information,0.5922,False
+lr_keyword,info_request,19,validate your,0.5812,False
+lr_keyword,info_request,20,here,0.5805,False
+lr_keyword,info_request,21,below,0.5395,False
+lr_keyword,info_request,22,login,0.4962,False
+lr_keyword,info_request,23,and,0.488,False
+lr_keyword,info_request,24,in to,0.475,False
+lr_keyword,info_request,25,enter your,0.4614,False
+lr_keyword,info_request,26,enter,0.4613,False
+lr_keyword,info_request,27,your password,0.452,False
+lr_keyword,info_request,28,re validate,0.4392,False
+lr_keyword,info_request,29,please,0.3935,False
+lr_keyword,info_request,30,your email,0.3849,False
+lr_keyword,gift_offer,1,free,2.6697,False
+lr_keyword,gift_offer,2,claim,1.118,False
+lr_keyword,gift_offer,3,won,1.082,False
+lr_keyword,gift_offer,4,prize,0.9737,False
+lr_keyword,gift_offer,5,win,0.9436,False
+lr_keyword,gift_offer,6,have won,0.9236,False
+lr_keyword,gift_offer,7,call,0.893,False
+lr_keyword,gift_offer,8,to,0.8738,False
+lr_keyword,gift_offer,9,text,0.7875,False
+lr_keyword,gift_offer,10,incoming payment,0.775,False
+lr_keyword,gift_offer,11,draw,0.7218,False
+lr_keyword,gift_offer,12,txt,0.7194,False
+lr_keyword,gift_offer,13,for free,0.7133,False
+lr_keyword,gift_offer,14,incoming,0.5537,False
+lr_keyword,gift_offer,15,chance to,0.5515,False
+lr_keyword,gift_offer,16,to claim,0.5291,False
+lr_keyword,gift_offer,17,ringtone,0.521,False
+lr_keyword,gift_offer,18,gift,0.5209,False
+lr_keyword,gift_offer,19,chance,0.4901,False
+lr_keyword,gift_offer,20,camera,0.4702,False
+lr_keyword,gift_offer,21,payment,0.4595,False
+lr_keyword,gift_offer,22,wk,0.4512,False
+lr_keyword,gift_offer,23,have,0.4494,False
+lr_keyword,gift_offer,24,free msg,0.4362,False
+lr_keyword,gift_offer,25,free ringtone,0.4269,False
+lr_keyword,gift_offer,26,get,0.421,False
+lr_keyword,gift_offer,27,to win,0.4204,False
+lr_keyword,gift_offer,28,500,0.4181,False
+lr_keyword,gift_offer,29,shows,0.4134,False
+lr_keyword,gift_offer,30,16,0.4055,False
+lr_keyword,too_good_to_be_true,1,claim,1.4716,False
+lr_keyword,too_good_to_be_true,2,prize,1.3133,False
+lr_keyword,too_good_to_be_true,3,win,1.1765,False
+lr_keyword,too_good_to_be_true,4,cash,1.1591,False
+lr_keyword,too_good_to_be_true,5,guaranteed,0.9957,False
+lr_keyword,too_good_to_be_true,6,won,0.9906,False
+lr_keyword,too_good_to_be_true,7,to claim,0.9006,False
+lr_keyword,too_good_to_be_true,8,call,0.8699,False
+lr_keyword,too_good_to_be_true,9,txt,0.8466,False
+lr_keyword,too_good_to_be_true,10,to,0.7616,False
+lr_keyword,too_good_to_be_true,11,500,0.7292,False
+lr_keyword,too_good_to_be_true,12,urgent,0.7148,False
+lr_keyword,too_good_to_be_true,13,have won,0.6945,False
+lr_keyword,too_good_to_be_true,14,100,0.6684,False
+lr_keyword,too_good_to_be_true,15,cs,0.6082,False
+lr_keyword,too_good_to_be_true,16,ur,0.5687,False
+lr_keyword,too_good_to_be_true,17,250,0.5445,False
+lr_keyword,too_good_to_be_true,18,5000,0.5395,False
+lr_keyword,too_good_to_be_true,19,awarded,0.5229,False
+lr_keyword,too_good_to_be_true,20,win 100,0.522,False
+lr_keyword,too_good_to_be_true,21,1000,0.5128,False
+lr_keyword,too_good_to_be_true,22,reward,0.5099,False
+lr_keyword,too_good_to_be_true,23,bonus,0.4936,False
+lr_keyword,too_good_to_be_true,24,draw,0.484,False
+lr_keyword,too_good_to_be_true,25,to win,0.4837,False
+lr_keyword,too_good_to_be_true,26,vouchers,0.4766,False
+lr_keyword,too_good_to_be_true,27,congratulations,0.4765,False
+lr_keyword,too_good_to_be_true,28,or,0.4726,False
+lr_keyword,too_good_to_be_true,29,our,0.4696,False
+lr_keyword,too_good_to_be_true,30,quiz,0.4693,False
+lr_app,urgency,1,now,8.3913,False
+lr_app,urgency,2,urgent,4.1123,False
+lr_app,urgency,3,de,3.451,False
+lr_app,urgency,4,your,3.1793,False
+lr_app,urgency,5,account,3.1489,False
+lr_app,urgency,6,warning,2.3621,False
+lr_app,urgency,7,this is,2.2242,False
+lr_app,urgency,8,blocked,2.2047,False
+lr_app,urgency,9,expire,2.1874,False
+lr_app,urgency,10,expires,2.0965,False
+lr_app,urgency,11,below,2.0945,False
+lr_app,urgency,12,call,2.0857,False
+lr_app,urgency,13,dear,2.0125,False
+lr_app,urgency,14,termination,2.0063,False
+lr_app,urgency,15,notice,1.9847,False
+lr_app,urgency,16,only,1.9631,False
+lr_app,urgency,17,will,1.9524,False
+lr_app,urgency,18,shutdown,1.9423,False
+lr_app,urgency,19,close,1.9106,False
+lr_app,urgency,20,to,1.9057,False
+lr_app,urgency,21,in our,1.9055,False
+lr_app,urgency,22,avoid,1.8932,False
+lr_app,urgency,23,final,1.8578,False
+lr_app,urgency,24,will be,1.8534,False
+lr_app,urgency,25,we are,1.8352,False
+lr_app,urgency,26,sua,1.7577,False
+lr_app,urgency,27,chance,1.7527,False
+lr_app,urgency,28,lock,1.7383,False
+lr_app,urgency,29,locked,1.7157,False
+lr_app,urgency,30,de activation,1.7044,False
+lr_app,fake_authority,1,your,3.8675,False
+lr_app,fake_authority,2,linkedin,3.5442,False
+lr_app,fake_authority,3,usaa,3.5126,False
+lr_app,fake_authority,4,urgent message,3.2093,False
+lr_app,fake_authority,5,desk password,2.9773,False
+lr_app,fake_authority,6,dhl,2.9748,False
+lr_app,fake_authority,7,sua,2.8593,False
+lr_app,fake_authority,8,apple,2.8278,False
+lr_app,fake_authority,9,login,2.7735,False
+lr_app,fake_authority,10,dear,2.4546,False
+lr_app,fake_authority,11,em,2.3814,False
+lr_app,fake_authority,12,it desk,2.3236,False
+lr_app,fake_authority,13,online,2.288,False
+lr_app,fake_authority,14,server,2.277,False
+lr_app,fake_authority,15,account,2.2309,False
+lr_app,fake_authority,16,outlook,2.1573,False
+lr_app,fake_authority,17,standard bank,2.1389,False
+lr_app,fake_authority,18,standard,2.1375,False
+lr_app,fake_authority,19,our,2.1281,False
+lr_app,fake_authority,20,from,2.0879,False
+lr_app,fake_authority,21,your outlook,2.0747,False
+lr_app,fake_authority,22,messages,2.0468,False
+lr_app,fake_authority,23,your usaa,2.042,False
+lr_app,fake_authority,24,notification,2.0279,False
+lr_app,fake_authority,25,soon,1.9996,False
+lr_app,fake_authority,26,payment,1.9889,False
+lr_app,fake_authority,27,inc,1.9859,False
+lr_app,fake_authority,28,paypal,1.9801,False
+lr_app,fake_authority,29,dropbox,1.9479,False
+lr_app,fake_authority,30,we,1.8948,False
+lr_app,info_request,1,update,4.6673,False
+lr_app,info_request,2,your,4.5369,False
+lr_app,info_request,3,verify,3.8875,False
+lr_app,info_request,4,name,3.4614,False
+lr_app,info_request,5,account,3.1844,False
+lr_app,info_request,6,update your,3.1339,False
+lr_app,info_request,7,sign,2.8171,False
+lr_app,info_request,8,on to,2.7635,False
+lr_app,info_request,9,verification,2.7562,False
+lr_app,info_request,10,your account,2.7554,False
+lr_app,info_request,11,log,2.7075,False
+lr_app,info_request,12,with your,2.6696,False
+lr_app,info_request,13,below,2.6414,False
+lr_app,info_request,14,verify your,2.5939,False
+lr_app,info_request,15,to view,2.5856,False
+lr_app,info_request,16,validate,2.4814,False
+lr_app,info_request,17,to,2.4351,False
+lr_app,info_request,18,confirm,2.3697,False
+lr_app,info_request,19,and,2.2881,False
+lr_app,info_request,20,dat,2.2316,False
+lr_app,info_request,21,to update,2.2079,False
+lr_app,info_request,22,required,2.1931,False
+lr_app,info_request,23,age,2.1806,False
+lr_app,info_request,24,sign in,2.1713,False
+lr_app,info_request,25,password,2.0763,False
+lr_app,info_request,26,view the,2.0747,False
+lr_app,info_request,27,payment,1.8949,False
+lr_app,info_request,28,enter,1.8489,False
+lr_app,info_request,29,enter your,1.8459,False
+lr_app,info_request,30,address,1.8446,False
+lr_app,gift_offer,1,free,8.2715,False
+lr_app,gift_offer,2,win,4.4928,False
+lr_app,gift_offer,3,claim,3.5655,False
+lr_app,gift_offer,4,won,2.9521,False
+lr_app,gift_offer,5,to,2.8861,False
+lr_app,gift_offer,6,email,2.6824,False
+lr_app,gift_offer,7,call,2.5627,False
+lr_app,gift_offer,8,ur,2.5611,False
+lr_app,gift_offer,9,for free,2.5261,False
+lr_app,gift_offer,10,payment,2.5162,False
+lr_app,gift_offer,11,prize,2.4912,False
+lr_app,gift_offer,12,wk,2.4457,False
+lr_app,gift_offer,13,txt,2.3973,False
+lr_app,gift_offer,14,chance,2.2907,False
+lr_app,gift_offer,15,cash,2.2773,False
+lr_app,gift_offer,16,text,2.196,False
+lr_app,gift_offer,17,incoming payment,2.1243,False
+lr_app,gift_offer,18,have won,1.9871,False
+lr_app,gift_offer,19,500,1.8988,False
+lr_app,gift_offer,20,100,1.8363,False
+lr_app,gift_offer,21,transfer,1.8327,False
+lr_app,gift_offer,22,to receive,1.8297,False
+lr_app,gift_offer,23,cs,1.7673,False
+lr_app,gift_offer,24,reply,1.7501,False
+lr_app,gift_offer,25,payment notification,1.7378,False
+lr_app,gift_offer,26,payment transfer,1.7159,False
+lr_app,gift_offer,27,voucher,1.6692,False
+lr_app,gift_offer,28,game,1.6552,False
+lr_app,gift_offer,29,nokia,1.6551,False
+lr_app,gift_offer,30,credited,1.6449,False
+lr_app,too_good_to_be_true,1,won,3.356,False
+lr_app,too_good_to_be_true,2,claim,2.9533,False
+lr_app,too_good_to_be_true,3,call,2.5444,False
+lr_app,too_good_to_be_true,4,500,2.5349,False
+lr_app,too_good_to_be_true,5,cash,2.4586,False
+lr_app,too_good_to_be_true,6,guaranteed,2.4524,False
+lr_app,too_good_to_be_true,7,have won,2.3818,False
+lr_app,too_good_to_be_true,8,to claim,2.3397,False
+lr_app,too_good_to_be_true,9,receive,2.24,False
+lr_app,too_good_to_be_true,10,selected,1.9679,False
+lr_app,too_good_to_be_true,11,awarded,1.8895,False
+lr_app,too_good_to_be_true,12,prize,1.8203,False
+lr_app,too_good_to_be_true,13,reward,1.7903,False
+lr_app,too_good_to_be_true,14,cash or,1.7878,False
+lr_app,too_good_to_be_true,15,urgent,1.7519,False
+lr_app,too_good_to_be_true,16,congratulations,1.75,False
+lr_app,too_good_to_be_true,17,hi the,1.7251,False
+lr_app,too_good_to_be_true,18,onedrive,1.71,False
+lr_app,too_good_to_be_true,19,ur awarded,1.6896,False
+lr_app,too_good_to_be_true,20,been credited,1.6886,False
+lr_app,too_good_to_be_true,21,150ppm,1.6756,False
+lr_app,too_good_to_be_true,22,draw,1.6485,False
+lr_app,too_good_to_be_true,23,award,1.6412,False
+lr_app,too_good_to_be_true,24,selected to,1.6256,False
+lr_app,too_good_to_be_true,25,collect,1.6199,False
+lr_app,too_good_to_be_true,26,credited,1.6186,False
+lr_app,too_good_to_be_true,27,2nd,1.5932,False
+lr_app,too_good_to_be_true,28,2000,1.5589,True
+lr_app,too_good_to_be_true,29,holiday,1.5439,False
+lr_app,too_good_to_be_true,30,to receive,1.5375,False
