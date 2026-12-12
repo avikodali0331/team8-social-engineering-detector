@@ -1,0 +1,55 @@
+{
+  "B": 5000,
+  "seed": 8,
+  "unit": "group_id",
+  "test250": {
+    "macro_over": [
+      "urgency",
+      "fake_authority",
+      "info_request",
+      "gift_offer",
+      "too_good_to_be_true"
+    ],
+    "methods": [
+      "rules",
+      "r1_lr",
+      "r1_zeroshot",
+      "r1_fewshot",
+      "r1_lora",
+      "lr_keyword",
+      "lr_app",
+      "zeroshot15",
+      "zeroshot7",
+      "fewshot15",
+      "lora15_keyword",
+      "lora15_app",
+      "lora7_keyword",
+      "lora7_app",
+      "avg_lr_lora15_app"
+    ]
+  },
+  "test2": {
+    "macro_over": [
+      "urgency",
+      "fake_authority",
+      "info_request"
+    ],
+    "methods": [
+      "rules",
+      "r1_lr",
+      "r1_zeroshot",
+      "r1_fewshot",
+      "r1_lora",
+      "lr_keyword",
+      "lr_app",
+      "zeroshot15",
+      "zeroshot7",
+      "fewshot15",
+      "lora15_keyword",
+      "lora15_app",
+      "lora7_keyword",
+      "lora7_app",
+      "avg_lr_lora15_app"
+    ]
+  }
+}
