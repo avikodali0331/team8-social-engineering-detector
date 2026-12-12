@@ -1,0 +1,14 @@
+{
+  "trainval": {
+    "messages": 1799,
+    "seconds": 2215.09,
+    "ms_per_message": 1231.288,
+    "device": "NVIDIA L4"
+  },
+  "normal_val": {
+    "messages": 1000,
+    "seconds": 1192.76,
+    "ms_per_message": 1192.76,
+    "device": "NVIDIA L4"
+  }
+}
