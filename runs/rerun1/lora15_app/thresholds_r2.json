@@ -1,0 +1,88 @@
+{
+  "thresholds": {
+    "urgency": 0.41537303,
+    "fake_authority": 0.58082765,
+    "info_request": 0.24508502,
+    "gift_offer": 0.07369627,
+    "too_good_to_be_true": 0.18594719
+  },
+  "precision_floor": 0.8,
+  "cv_macro_by_floor": {
+    "0.8": {
+      "precision": 0.8873,
+      "recall": 0.8711,
+      "f1": 0.8789,
+      "ap": 0.9465
+    },
+    "0.7": {
+      "precision": 0.8873,
+      "recall": 0.8711,
+      "f1": 0.8789,
+      "ap": 0.9465
+    },
+    "None": {
+      "precision": 0.8873,
+      "recall": 0.8711,
+      "f1": 0.8789,
+      "ap": 0.9465
+    }
+  },
+  "precision_rule_met": {
+    "urgency": true,
+    "fake_authority": true,
+    "info_request": true,
+    "gift_offer": true,
+    "too_good_to_be_true": true
+  },
+  "false_alarm_rate_normal_val": 0.005,
+  "tuning_set": "trainval",
+  "score_scale": "probability",
+  "labeled_per_signal": {
+    "urgency": 1691,
+    "fake_authority": 1649,
+    "info_request": 1692,
+    "gift_offer": 1762,
+    "too_good_to_be_true": 1773
+  },
+  "excluded_fewshot_examples": null,
+  "probe_only_start": null,
+  "tuning_set_at_thresholds": {
+    "urgency": {
+      "precision": 0.9081,
+      "recall": 0.8912,
+      "f1": 0.8996,
+      "ap": 0.9669
+    },
+    "fake_authority": {
+      "precision": 0.8814,
+      "recall": 0.81,
+      "f1": 0.8442,
+      "ap": 0.9035
+    },
+    "info_request": {
+      "precision": 0.8898,
+      "recall": 0.9008,
+      "f1": 0.8953,
+      "ap": 0.957
+    },
+    "gift_offer": {
+      "precision": 0.8918,
+      "recall": 0.9321,
+      "f1": 0.9115,
+      "ap": 0.9664
+    },
+    "too_good_to_be_true": {
+      "precision": 0.9342,
+      "recall": 0.9103,
+      "f1": 0.9221,
+      "ap": 0.9388
+    },
+    "macro": {
+      "precision": 0.9011,
+      "recall": 0.8889,
+      "f1": 0.8945,
+      "ap": 0.9465
+    }
+  },
+  "note": "tuning_set_at_thresholds is in-sample for the thresholds (round 2: the scores are out-of-fold for the model); cv_macro_by_floor holds round 2's held-out estimate"
+}

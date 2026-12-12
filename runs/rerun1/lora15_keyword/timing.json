@@ -1,0 +1,8 @@
+{
+  "normal_val": {
+    "messages": 1000,
+    "seconds": 4.74,
+    "ms_per_message": 4.736,
+    "device": "NVIDIA L4"
+  }
+}
