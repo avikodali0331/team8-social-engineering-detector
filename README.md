@@ -52,7 +52,7 @@ near-tied epoch choice flips). To rerun without touching `results/`, pass `--res
 | `data/probes/` | 50 synthetic messages for the probe-only signals |
 | `annotation/` | Pilot messages, the annotation guide as given to the labeling LLMs (`llm_guide.md`), the 60-message blind check (both sheets, settle sheet, final labels), rules changelog |
 | `results/` | One folder per method (scores, frozen thresholds, timing, logs, LoRA adapters) and `tables/` |
-| `report/` | `figures/` (from `figures.py`) and `drafts/` (report text drafts) |
+| `report/` | `figures/` (from `figures.py`) |
 | `notebooks/` | `pipeline.ipynb` (the whole experiment on Colab); `colab_runs/` the four notebooks of the earlier Nov 30 and Dec 8–9 runs (superseded by the pipeline; kept for reference) |
 
 Setup: `pip install -r requirements.txt` (and `requirements-llm.txt` for the Qwen methods). Commands, the project's rules and its full history: `CLAUDE.md`. Every step is seeded (8): CPU reruns are identical; GPU runs are close but not bit-identical.
