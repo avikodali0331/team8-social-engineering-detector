@@ -1,0 +1,44 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "device": "NVIDIA L4",
+  "autocast": "torch.bfloat16",
+  "load_4bit": false,
+  "train_labels": "keyword",
+  "n_train": 1439,
+  "n_heldout": 360,
+  "epochs": 4,
+  "stop_after": null,
+  "trainable_params": 4365824,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.3847,
+      "train_seconds": 40.6,
+      "heldout_loss": 0.2247,
+      "heldout_macro_ap": 0.7327
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1155,
+      "train_seconds": 40.1,
+      "heldout_loss": 0.3676,
+      "heldout_macro_ap": 0.7651
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0442,
+      "train_seconds": 40.4,
+      "heldout_loss": 0.3033,
+      "heldout_macro_ap": 0.8214
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0099,
+      "train_seconds": 40.2,
+      "heldout_loss": 0.4094,
+      "heldout_macro_ap": 0.7982
+    }
+  ],
+  "train_seconds_total": 161.3,
+  "wall_seconds_total": 172.8
+}
