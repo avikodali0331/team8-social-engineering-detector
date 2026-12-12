@@ -4,5 +4,23 @@
     "seconds": 4.7,
     "ms_per_message": 4.7,
     "device": "NVIDIA L4"
+  },
+  "test2": {
+    "messages": 222,
+    "seconds": 1.57,
+    "ms_per_message": 7.09,
+    "device": "NVIDIA L4"
+  },
+  "normal_test2": {
+    "messages": 1000,
+    "seconds": 4.69,
+    "ms_per_message": 4.694,
+    "device": "NVIDIA L4"
+  },
+  "test250": {
+    "messages": 250,
+    "seconds": 1.81,
+    "ms_per_message": 7.231,
+    "device": "NVIDIA L4"
   }
 }

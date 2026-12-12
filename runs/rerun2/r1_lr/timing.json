@@ -4,5 +4,29 @@
     "seconds": 0.09,
     "ms_per_message": 0.092,
     "device": "x86_64 (CPU)"
+  },
+  "test250": {
+    "messages": 250,
+    "seconds": 0.11,
+    "ms_per_message": 0.441,
+    "device": "x86_64 (CPU)"
+  },
+  "normal_test": {
+    "messages": 1000,
+    "seconds": 0.09,
+    "ms_per_message": 0.095,
+    "device": "x86_64 (CPU)"
+  },
+  "test2": {
+    "messages": 222,
+    "seconds": 0.06,
+    "ms_per_message": 0.254,
+    "device": "x86_64 (CPU)"
+  },
+  "normal_test2": {
+    "messages": 1000,
+    "seconds": 0.09,
+    "ms_per_message": 0.092,
+    "device": "x86_64 (CPU)"
   }
 }
