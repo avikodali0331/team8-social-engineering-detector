@@ -1,0 +1,15 @@
+method,ms_per_message_test2,scoring_device,train_seconds_final,train_seconds_heldout_runs,train_device
+r1_lr,0.281,x86_64 (CPU),6.72,29.2,x86_64 (CPU)
+r1_zeroshot,139.678,NVIDIA L4,,,
+r1_fewshot,1226.273,NVIDIA L4,,,
+r1_lora,7.152,NVIDIA L4,359.8,359.8,NVIDIA L4
+lr_keyword,0.275,x86_64 (CPU),5.76,191.7,x86_64 (CPU)
+lr_app,0.275,x86_64 (CPU),10.38,185.7,x86_64 (CPU)
+zeroshot15,139.678,NVIDIA L4,,,
+zeroshot7,563.997,NVIDIA L4,,,
+fewshot15,1223.435,NVIDIA L4,,,
+lora15_keyword,7.16,NVIDIA L4,152.5,806.3,NVIDIA L4
+lora15_app,7.225,NVIDIA L4,203.2,806.8,NVIDIA L4
+lora7_keyword,27.294,NVIDIA L4,881.9,3508.0,NVIDIA L4
+lora7_app,27.086,NVIDIA L4,881.0,3509.0,NVIDIA L4
+avg_lr_lora15_app,,,,,
