@@ -1,44 +1,38 @@
 {
   "trainval": {
     "messages": 1799,
-    "prompts": 14392,
-    "seconds": 1085.6,
-    "ms_per_message": 603.4,
+    "seconds": 1057.16,
+    "ms_per_message": 587.636,
     "device": "NVIDIA L4"
   },
   "normal_val": {
     "messages": 1000,
-    "prompts": 8000,
-    "seconds": 494.4,
-    "ms_per_message": 494.4,
+    "seconds": 480.92,
+    "ms_per_message": 480.918,
     "device": "NVIDIA L4"
   },
   "test2": {
     "messages": 222,
-    "prompts": 1776,
-    "seconds": 129.3,
-    "ms_per_message": 582.3,
+    "seconds": 122.24,
+    "ms_per_message": 550.614,
     "device": "NVIDIA L4"
   },
   "normal_test2": {
     "messages": 1000,
-    "prompts": 8000,
-    "seconds": 496.9,
-    "ms_per_message": 496.9,
+    "seconds": 479.08,
+    "ms_per_message": 479.084,
     "device": "NVIDIA L4"
   },
   "test250": {
     "messages": 250,
-    "prompts": 2000,
-    "seconds": 147.2,
-    "ms_per_message": 588.9,
+    "seconds": 141.85,
+    "ms_per_message": 567.388,
     "device": "NVIDIA L4"
   },
   "probes": {
     "messages": 50,
-    "prompts": 400,
-    "seconds": 25.7,
-    "ms_per_message": 513.0,
+    "seconds": 24.77,
+    "ms_per_message": 495.386,
     "device": "NVIDIA L4"
   }
 }

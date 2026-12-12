@@ -1,30 +1,30 @@
 {
   "thresholds": {
-    "urgency": 0.05582,
-    "fake_authority": 0.03162,
-    "info_request": 0.07808,
-    "gift_offer": 0.03789,
-    "too_good_to_be_true": 0.57368
+    "urgency": 0.05665243,
+    "fake_authority": 0.02517884,
+    "info_request": 0.09807932,
+    "gift_offer": 0.03514485,
+    "too_good_to_be_true": 0.41632196
   },
   "precision_floor": 0.7,
   "cv_macro_by_floor": {
     "0.8": {
-      "precision": 0.8104,
-      "recall": 0.6599,
-      "f1": 0.7267,
-      "ap": 0.8215
+      "precision": 0.7963,
+      "recall": 0.6702,
+      "f1": 0.7275,
+      "ap": 0.8217
     },
     "0.7": {
-      "precision": 0.7779,
-      "recall": 0.7463,
-      "f1": 0.7609,
-      "ap": 0.8215
+      "precision": 0.7748,
+      "recall": 0.7439,
+      "f1": 0.7579,
+      "ap": 0.8217
     },
     "None": {
-      "precision": 0.7744,
-      "recall": 0.7476,
-      "f1": 0.7596,
-      "ap": 0.8215
+      "precision": 0.7748,
+      "recall": 0.7439,
+      "f1": 0.7579,
+      "ap": 0.8217
     }
   },
   "precision_rule_met": {
@@ -34,7 +34,7 @@
     "gift_offer": true,
     "too_good_to_be_true": true
   },
-  "false_alarm_rate_normal_val": 0.006,
+  "false_alarm_rate_normal_val": 0.005,
   "tuning_set": "trainval",
   "score_scale": "probability",
   "labeled_per_signal": {
@@ -48,40 +48,40 @@
   "probe_only_start": null,
   "tuning_set_at_thresholds": {
     "urgency": {
-      "precision": 0.7976,
-      "recall": 0.7109,
-      "f1": 0.7518,
-      "ap": 0.8428
+      "precision": 0.8,
+      "recall": 0.7215,
+      "f1": 0.7587,
+      "ap": 0.8474
     },
     "fake_authority": {
-      "precision": 0.7424,
-      "recall": 0.7632,
-      "f1": 0.7527,
-      "ap": 0.8017
+      "precision": 0.7375,
+      "recall": 0.7788,
+      "f1": 0.7576,
+      "ap": 0.8
     },
     "info_request": {
-      "precision": 0.8863,
-      "recall": 0.7727,
-      "f1": 0.8256,
-      "ap": 0.8746
+      "precision": 0.8815,
+      "recall": 0.7686,
+      "f1": 0.8212,
+      "ap": 0.8727
     },
     "gift_offer": {
-      "precision": 0.7824,
-      "recall": 0.6833,
-      "f1": 0.7295,
-      "ap": 0.8195
+      "precision": 0.7512,
+      "recall": 0.7104,
+      "f1": 0.7302,
+      "ap": 0.8252
     },
     "too_good_to_be_true": {
-      "precision": 0.7711,
-      "recall": 0.8205,
-      "f1": 0.795,
-      "ap": 0.769
+      "precision": 0.7738,
+      "recall": 0.8333,
+      "f1": 0.8025,
+      "ap": 0.7634
     },
     "macro": {
-      "precision": 0.796,
-      "recall": 0.7501,
-      "f1": 0.7709,
-      "ap": 0.8215
+      "precision": 0.7888,
+      "recall": 0.7625,
+      "f1": 0.774,
+      "ap": 0.8217
     }
   },
   "note": "tuning_set_at_thresholds is in-sample for the thresholds (round 2: the scores are out-of-fold for the model); cv_macro_by_floor holds round 2's held-out estimate"

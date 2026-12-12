@@ -3,8 +3,8 @@
   "heldout_macro_ap": {
     "1": 0.8748,
     "2": 0.9273,
-    "3": 0.9382
+    "3": 0.9393
   },
   "heldout_messages": 1799,
-  "heldout_train_seconds": 3574.8
+  "heldout_train_seconds": 3487.4
 }

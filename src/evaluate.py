@@ -236,7 +236,8 @@ def lr_top_words(k=30) -> pd.DataFrame:
         vocab = model["features"].word.get_feature_names_out()
         for s in TRAINED:
             coef = model["models"][s].coef_[0][:len(vocab)]  # word n-grams come first in the stacked features
-            for rank, j in enumerate(np.argsort(-coef)[:k], 1):
+            # by the rounded coefficient, ties by n-gram: the last bits of a coefficient differ between machines
+            for rank, j in enumerate(np.lexsort((vocab, -coef.round(4)))[:k], 1):
                 rows.append({"method": key, "signal": s, "rank": rank, "ngram": vocab[j],
                              "coef": round(float(coef[j]), 4),
                              "looks_like_era": bool(ERA.search(vocab[j]))})

@@ -1,44 +1,44 @@
 {
-  "test": {
-    "messages": 201,
-    "prompts": 1608,
-    "seconds": 249.5,
-    "ms_per_message": 1241.3,
+  "val": {
+    "messages": 200,
+    "seconds": 246.77,
+    "ms_per_message": 1233.844,
     "device": "NVIDIA L4"
   },
-  "normal_test": {
+  "normal_val": {
     "messages": 1000,
-    "prompts": 8000,
-    "seconds": 1211.2,
-    "ms_per_message": 1211.2,
+    "seconds": 1194.23,
+    "ms_per_message": 1194.233,
     "device": "NVIDIA L4"
   },
   "test250": {
     "messages": 250,
-    "prompts": 2000,
-    "seconds": 306.1,
-    "ms_per_message": 1224.5,
+    "seconds": 304.27,
+    "ms_per_message": 1217.1,
     "device": "NVIDIA L4"
   },
-  "probes": {
-    "messages": 50,
-    "prompts": 400,
-    "seconds": 60.3,
-    "ms_per_message": 1205.8,
+  "normal_test": {
+    "messages": 1000,
+    "seconds": 1186.28,
+    "ms_per_message": 1186.275,
     "device": "NVIDIA L4"
   },
   "test2": {
     "messages": 222,
-    "prompts": 1776,
-    "seconds": 276.1,
-    "ms_per_message": 1243.5,
+    "seconds": 270.34,
+    "ms_per_message": 1217.728,
     "device": "NVIDIA L4"
   },
   "normal_test2": {
     "messages": 1000,
-    "prompts": 8000,
-    "seconds": 1210.0,
-    "ms_per_message": 1210.0,
+    "seconds": 1186.46,
+    "ms_per_message": 1186.456,
+    "device": "NVIDIA L4"
+  },
+  "probes": {
+    "messages": 50,
+    "seconds": 58.95,
+    "ms_per_message": 1178.972,
     "device": "NVIDIA L4"
   }
 }

@@ -1,10 +1,10 @@
 {
   "thresholds": {
-    "urgency": 0.26894,
-    "fake_authority": 0.17106,
-    "info_request": 0.09808,
-    "gift_offer": 0.27435,
-    "too_good_to_be_true": 0.47439
+    "urgency": 0.26894143,
+    "fake_authority": 0.17106119,
+    "info_request": 0.09807932,
+    "gift_offer": 0.27435136,
+    "too_good_to_be_true": 0.47438765
   },
   "precision_floor": 0.8,
   "cv_macro_by_floor": {
@@ -12,19 +12,19 @@
       "precision": 0.8817,
       "recall": 0.8581,
       "f1": 0.8692,
-      "ap": 0.9382
+      "ap": 0.9393
     },
     "0.7": {
       "precision": 0.876,
       "recall": 0.8625,
       "f1": 0.8684,
-      "ap": 0.9382
+      "ap": 0.9393
     },
     "None": {
       "precision": 0.876,
       "recall": 0.8625,
       "f1": 0.8684,
-      "ap": 0.9382
+      "ap": 0.9393
     }
   },
   "precision_rule_met": {
@@ -51,37 +51,37 @@
       "precision": 0.8662,
       "recall": 0.9098,
       "f1": 0.8875,
-      "ap": 0.9523
+      "ap": 0.9524
     },
     "fake_authority": {
       "precision": 0.8,
       "recall": 0.8847,
       "f1": 0.8402,
-      "ap": 0.91
+      "ap": 0.9105
     },
     "info_request": {
       "precision": 0.8391,
       "recall": 0.905,
       "f1": 0.8708,
-      "ap": 0.941
+      "ap": 0.9412
     },
     "gift_offer": {
       "precision": 0.9005,
       "recall": 0.9005,
       "f1": 0.9005,
-      "ap": 0.9473
+      "ap": 0.9513
     },
     "too_good_to_be_true": {
       "precision": 0.9577,
       "recall": 0.8718,
       "f1": 0.9128,
-      "ap": 0.9403
+      "ap": 0.9412
     },
     "macro": {
       "precision": 0.8727,
       "recall": 0.8944,
       "f1": 0.8824,
-      "ap": 0.9382
+      "ap": 0.9393
     }
   },
   "note": "tuning_set_at_thresholds is in-sample for the thresholds (round 2: the scores are out-of-fold for the model); cv_macro_by_floor holds round 2's held-out estimate"

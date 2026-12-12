@@ -17,6 +17,11 @@ One pipeline in four stages, run by `src/experiment.py` (on Colab: `notebooks/pi
 
 `python src/experiment.py list` shows the 15 methods (`METHODS` in `src/experiment.py`) and what is done. Round 1 trains on keyword-rule labels and tunes on the 200 pool validation messages; round 2 tunes everything by 5-fold cross-fitting over pool train + val and trains LR and LoRA on keyword or app labels, plus a 7B arm. Every step skips saved work, so a run can resume.
 
+The committed `results/` and `report/figures/` are one run of this pipeline, top to bottom on a Colab L4 (Dec 12, 2026).
+GPU training is seeded but not bit-identical: in repeated runs the rules, LR and every prompted method reproduce
+exactly, QLoRA 7B to about 0.001, and LoRA 1.5B moves by up to about 0.02 macro F1 (round-1 LoRA more, when its
+near-tied epoch choice flips). To rerun without touching `results/`, pass `--results runs/<name>`.
+
 ## Code (`src/`)
 
 | File | Contents |
@@ -48,6 +53,6 @@ One pipeline in four stages, run by `src/experiment.py` (on Colab: `notebooks/pi
 | `annotation/` | Pilot messages, the annotation guide as given to the labeling LLMs (`llm_guide.md`), the 60-message blind check (both sheets, settle sheet, final labels), rules changelog |
 | `results/` | One folder per method (scores, frozen thresholds, timing, logs, LoRA adapters) and `tables/` |
 | `report/` | `figures/` (from `figures.py`) and `drafts/` (report text drafts) |
-| `notebooks/` | `pipeline.ipynb` (the whole experiment on Colab); `colab_runs/` the four notebooks that produced the committed results |
+| `notebooks/` | `pipeline.ipynb` (the whole experiment on Colab); `colab_runs/` the four notebooks of the earlier Nov 30 and Dec 8–9 runs (superseded by the pipeline; kept for reference) |
 
 Setup: `pip install -r requirements.txt` (and `requirements-llm.txt` for the Qwen methods). Commands, the project's rules and its full history: `CLAUDE.md`. Every step is seeded (8): CPU reruns are identical; GPU runs are close but not bit-identical.

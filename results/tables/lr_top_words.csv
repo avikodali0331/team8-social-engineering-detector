@@ -28,7 +28,7 @@ r1_lr,urgency,26,would be,0.7159,False
 r1_lr,urgency,27,will expire,0.7139,False
 r1_lr,urgency,28,shows,0.7033,False
 r1_lr,urgency,29,to contact,0.6873,False
-r1_lr,urgency,30,in days,0.6819,False
+r1_lr,urgency,30,expire in,0.6819,False
 r1_lr,fake_authority,1,security,1.9985,False
 r1_lr,fake_authority,2,usaa,1.9096,False
 r1_lr,fake_authority,3,dhl,1.611,False

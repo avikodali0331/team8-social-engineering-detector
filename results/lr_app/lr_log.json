@@ -1,5 +1,5 @@
 {
-  "train_labels": "data\\labels\\pool_app.csv",
+  "train_labels": "data/labels/pool_app.csv",
   "round": 2,
   "n_train_final": 1799,
   "n_heldout": 1799,
@@ -35,7 +35,7 @@
     }
   },
   "loss_note": "train = final model on its own training labels; heldout = held-out scores at the chosen C against the app labels",
-  "machine": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD (CPU)",
-  "heldout_seconds": 15.4,
-  "train_seconds": 1.51
+  "machine": "x86_64 (CPU)",
+  "heldout_seconds": 192.4,
+  "train_seconds": 9.0
 }

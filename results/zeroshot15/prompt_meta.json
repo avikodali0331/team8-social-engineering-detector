@@ -1,17 +1,6 @@
 {
   "model": "Qwen/Qwen2.5-1.5B-Instruct",
-  "guide": "annotation/llm_guide.md",
-  "shots": 0,
-  "shots_by_signal": {
-    "urgency": 0,
-    "fake_authority": 0,
-    "info_request": 0,
-    "gift_offer": 0,
-    "too_good_to_be_true": 0,
-    "age_probing": 0,
-    "secrecy": 0,
-    "platform_migration": 0
-  },
+  "examples": "None",
   "device": "NVIDIA L4",
   "dtype": "torch.float16",
   "batch_size": 16,

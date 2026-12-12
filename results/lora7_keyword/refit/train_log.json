@@ -2,58 +2,30 @@
   "model": "Qwen/Qwen2.5-7B-Instruct",
   "device": "NVIDIA L4",
   "autocast": "torch.bfloat16",
-  "seed": 8,
-  "r": 16,
-  "alpha": 32,
-  "dropout": 0.05,
-  "target_modules": [
-    "q_proj",
-    "k_proj",
-    "v_proj",
-    "o_proj"
-  ],
-  "lr": 0.0002,
-  "batch_size": 8,
-  "max_len": 256,
-  "epochs": 3,
+  "load_4bit": true,
+  "train_labels": "keyword",
   "n_train": 1799,
+  "n_heldout": 0,
+  "epochs": 3,
+  "stop_after": 3,
   "trainable_params": 10110464,
-  "val_labels": "keyword",
-  "val_labeled_per_signal": null,
   "history": [
     {
       "epoch": 1,
       "train_loss": 0.472,
-      "train_seconds": 298.2
+      "train_seconds": 291.4
     },
     {
       "epoch": 2,
       "train_loss": 0.1038,
-      "train_seconds": 299.7
+      "train_seconds": 292.2
     },
     {
       "epoch": 3,
       "train_loss": 0.0192,
-      "train_seconds": 301.1
+      "train_seconds": 292.8
     }
   ],
-  "train_labels": "data/round2/train_labels_keyword.csv",
-  "train_labeled_per_signal": {
-    "urgency": 1799,
-    "fake_authority": 1799,
-    "info_request": 1799,
-    "gift_offer": 1799,
-    "too_good_to_be_true": 1799
-  },
-  "train_set": "trainval",
-  "fold": null,
-  "folds": null,
-  "stop_after": 3,
-  "load_4bit": true,
-  "grad_checkpointing": true,
-  "train_seconds_total": 899.0,
-  "train_seconds_to_best_epoch": 899.0,
-  "wall_seconds_total": 899.8,
-  "best_epoch": 3,
-  "n_heldout": 0
+  "train_seconds_total": 876.4,
+  "wall_seconds_total": 876.5
 }

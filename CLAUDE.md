@@ -596,6 +596,14 @@ across the three runs (Dec 9 / rerun1 / rerun2): round-1 LoRA 0.59 / 0.75 / 0.61
 app 0.85 / 0.84 / 0.84; average 0.84 / 0.86 / 0.84. Paired, rerun2: LoRA app − keyword +0.09 [0.04, 0.15]; 7B − 1.5B
 (app) +0.01 [−0.02, 0.05]; round-1 LR − LoRA +0.13 [0.08, 0.20]; setup gain (LoRA keyword − round-1 LoRA) +0.14.
 So the Dec 9 conclusions hold in 2 of 3 runs; only rerun1's epoch flip broke the round-1 LR vs LoRA comparison.
+Decided Dec 12 (Avi): the second rerun is the reported run. `runs/rerun2` became `results/` and its figures
+`report/figures/` (rerun1 deleted; the Dec 9 results stay in git history, last at 1e37c27; the two label-agreement tables
+in results/tables come from `labels.py build` and were kept). The report quotes these numbers; where they differ from the
+Dec 9 talk it is LoRA 1.5B only (test2 macro F1: round-1 LoRA 0.59 → 0.61, keyword arm 0.75, app arm 0.85 → 0.84,
+average 0.84). Checked locally: `validate --cpu`, `test --cpu` and `report` on the new results/ reproduce every run file
+and table (figures differ only in rendering). `lr_top_words` now breaks coefficient ties by n-gram (Windows and Colab
+ordered one tie differently). The notebook's default fresh folder is `runs/rerun`. The Status history above (Nov 30 –
+Dec 9 numbers) describes the earlier runs.
 
 Known limitations for the report: phishing emails date 2015–2022 but legit emails 1992–2008 (era
 vocabulary confound); keyword labels encode the rules' bias; small test sets; DailyDialog is scripted.

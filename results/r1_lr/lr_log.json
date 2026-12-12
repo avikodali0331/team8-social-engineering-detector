@@ -33,7 +33,7 @@
     }
   },
   "loss_note": "train = final model on its own training labels; heldout = held-out scores at the chosen C against the app labels",
-  "machine": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD (CPU)",
-  "heldout_seconds": 2.8,
-  "train_seconds": 1.24
+  "machine": "x86_64 (CPU)",
+  "heldout_seconds": 29.1,
+  "train_seconds": 7.72
 }
