@@ -588,6 +588,14 @@ round-1 LR − LoRA on test2 goes from +0.15 to −0.003 (a tie). Label gains ho
 near-tied epoch choice; say so in the report.
 Fixed Dec 12: fig3's x-axis label was cut off (now two lines), and `figures.main` kept the previous call's output
 folder (a second call in one process wrote into the wrong figures folder); both figure sets rebuilt.
+Second full rerun on Colab (Dec 12, L4, `runs/rerun2`, commits 8cc4c47–f45fe78), checked the same way: complete, the
+test commit touched only test score/timing/prompt_meta files. Rules, LR and every prompted method identical to Dec 9;
+QLoRA 7B identical to 3 decimals in all three runs. Round-1 LoRA picked epoch 1 again (val AP 0.855; epoch 3 0.836 this
+time): test2 0.611, test250 0.613, close to Dec 9 (0.592 / 0.620), so rerun1's 0.748 was the epoch flip. Test2 macro F1
+across the three runs (Dec 9 / rerun1 / rerun2): round-1 LoRA 0.59 / 0.75 / 0.61; LoRA 1.5B keyword 0.75 / 0.77 / 0.75,
+app 0.85 / 0.84 / 0.84; average 0.84 / 0.86 / 0.84. Paired, rerun2: LoRA app − keyword +0.09 [0.04, 0.15]; 7B − 1.5B
+(app) +0.01 [−0.02, 0.05]; round-1 LR − LoRA +0.13 [0.08, 0.20]; setup gain (LoRA keyword − round-1 LoRA) +0.14.
+So the Dec 9 conclusions hold in 2 of 3 runs; only rerun1's epoch flip broke the round-1 LR vs LoRA comparison.
 
 Known limitations for the report: phishing emails date 2015–2022 but legit emails 1992–2008 (era
 vocabulary confound); keyword labels encode the rules' bias; small test sets; DailyDialog is scripted.
