@@ -1,0 +1,8 @@
+{
+  "normal_val": {
+    "messages": 1000,
+    "seconds": 0.09,
+    "ms_per_message": 0.094,
+    "device": "x86_64 (CPU)"
+  }
+}

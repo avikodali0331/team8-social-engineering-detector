@@ -1,0 +1,41 @@
+{
+  "train_labels": "data/labels/pool_app.csv",
+  "round": 2,
+  "n_train_final": 1799,
+  "n_heldout": 1799,
+  "C": 16,
+  "c_search_heldout_mean_ap": {
+    "0.0625": 0.8622,
+    "0.25": 0.886,
+    "1": 0.908,
+    "4": 0.9199,
+    "16": 0.9229,
+    "64": 0.9225
+  },
+  "losses": {
+    "urgency": {
+      "train_log_loss": 0.0346,
+      "heldout_log_loss": 0.1967
+    },
+    "fake_authority": {
+      "train_log_loss": 0.0311,
+      "heldout_log_loss": 0.1852
+    },
+    "info_request": {
+      "train_log_loss": 0.0218,
+      "heldout_log_loss": 0.1207
+    },
+    "gift_offer": {
+      "train_log_loss": 0.0187,
+      "heldout_log_loss": 0.09
+    },
+    "too_good_to_be_true": {
+      "train_log_loss": 0.0067,
+      "heldout_log_loss": 0.0316
+    }
+  },
+  "loss_note": "train = final model on its own training labels; heldout = held-out scores at the chosen C against the app labels",
+  "machine": "x86_64 (CPU)",
+  "heldout_seconds": 192.4,
+  "train_seconds": 9.0
+}

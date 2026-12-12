@@ -1,0 +1,39 @@
+{
+  "train_labels": "keyword",
+  "round": 1,
+  "n_train_final": 1599,
+  "n_heldout": 200,
+  "C": 1,
+  "c_search_heldout_mean_ap": {
+    "0.25": 0.864,
+    "1": 0.8666,
+    "4": 0.8599,
+    "16": 0.8619
+  },
+  "losses": {
+    "urgency": {
+      "train_log_loss": 0.1829,
+      "heldout_log_loss": 0.331
+    },
+    "fake_authority": {
+      "train_log_loss": 0.1911,
+      "heldout_log_loss": 0.2453
+    },
+    "info_request": {
+      "train_log_loss": 0.1339,
+      "heldout_log_loss": 0.1949
+    },
+    "gift_offer": {
+      "train_log_loss": 0.1241,
+      "heldout_log_loss": 0.1626
+    },
+    "too_good_to_be_true": {
+      "train_log_loss": 0.0834,
+      "heldout_log_loss": 0.1137
+    }
+  },
+  "loss_note": "train = final model on its own training labels; heldout = held-out scores at the chosen C against the app labels",
+  "machine": "x86_64 (CPU)",
+  "heldout_seconds": 29.1,
+  "train_seconds": 7.72
+}
