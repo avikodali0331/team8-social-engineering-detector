@@ -575,6 +575,19 @@ It also showed that `results/tables/lr_top_words.csv` came out empty on a fresh 
 and that `runs/rerun1` models were committed (the ignore rule covered only `results/`). Fixed: the notebook defaults to
 `RESULTS = "runs/rerun1"` and says in the config cell whether it trains; `lr.load_model` refits a missing final model
 from the C in lr_log.json (scores equal the committed ones exactly); every `*.joblib` is ignored.
+Full rerun on Colab (Dec 11–12, L4, `runs/rerun1`, commits 2b8dd4a–7fed643): all 15 methods trained, tuned and scored;
+the test commit touched only test score, timing and prompt_meta files (thresholds frozen first). Checked locally Dec 12:
+rules, all LR and every prompted method (zero-/few-shot 1.5B both rounds, zero-shot 7B) reproduce exactly (identical
+test2 scores, identical tables); QLoRA 7B both arms nearly so (same epochs, scores within 1e-5, same metrics to 0.003).
+LoRA 1.5B moves: round-2 arms keep their epochs (keyword 3, app 4); test2 macro F1 keyword 0.749 → 0.768, app 0.852 →
+0.837, average 0.839 → 0.856. Round-1 LoRA's epoch pick flipped from 1 to 3 (val macro AP 0.8562 vs 0.8570, a near tie
+in both runs): test250 0.620 → 0.645, test2 0.592 → 0.748, normal_test false alarms 0.2% → 0.9%. So the Dec 9 "setup
+gain" (LoRA keyword − round-1 LoRA +0.16) shrinks to +0.02 [−0.02, 0.06] and LoRA app − round-1 LoRA from +0.26 to +0.09;
+round-1 LR − LoRA on test2 goes from +0.15 to −0.003 (a tie). Label gains hold: app − keyword LR +0.07, LoRA 1.5B +0.07
+[0.02, 0.12] (was +0.10), 7B +0.14. 7B − 1.5B (app) +0.02 [−0.01, 0.05], still a tie. Round-1 LoRA's result depends on a
+near-tied epoch choice; say so in the report.
+Fixed Dec 12: fig3's x-axis label was cut off (now two lines), and `figures.main` kept the previous call's output
+folder (a second call in one process wrote into the wrong figures folder); both figure sets rebuilt.
 
 Known limitations for the report: phishing emails date 2015–2022 but legit emails 1992–2008 (era
 vocabulary confound); keyword labels encode the rules' bias; small test sets; DailyDialog is scripted.

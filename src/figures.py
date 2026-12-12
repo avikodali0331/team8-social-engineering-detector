@@ -27,7 +27,8 @@ import experiment  # noqa: E402
 from common import LABELS, POOL_APP, PROBE, SHORT, SPLITS, TRAINED, load_set  # noqa: E402
 from experiment import METHODS  # noqa: E402
 
-OUT = Path("report/figures")
+REPORT = Path("report/figures")  # figures of the committed results; another results folder gets <results>/figures
+OUT = REPORT
 SERIES = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4"]  # categorical, fixed order (validated, light)
 INK, INK2, MUTED, GRID = "#0b0b0b", "#52514e", "#8a8984", "#e6e5e0"
 SOURCES = ["phishing", "spam", "legit_email", "ham", "chat"]
@@ -147,7 +148,7 @@ def fig_test(metrics):
         d = metrics[(metrics.set == s) & (metrics.metric == "macro_f1")]
         interval_plot(ax, d, SERIES[0])
         ax.set_xlim(0, 1.05)
-        ax.set_xlabel("macro F1 at the frozen thresholds (95% group-bootstrap interval)")
+        ax.set_xlabel("macro F1 at the frozen thresholds\n(95% group-bootstrap interval)")
         ax.set_title(title)
     fig.tight_layout()
     save(fig, "fig3_test")
@@ -266,8 +267,8 @@ def tables_md(tables: Path):
 
 def main(results=experiment.RESULTS):
     global OUT
-    if Path(results).resolve() != Path("results").resolve():
-        OUT = Path(results) / "figures"
+    results = Path(results)
+    OUT = REPORT if results.resolve() == Path("results").resolve() else results / "figures"
     style()
     tables = results / "tables"
     fig_data()
