@@ -40,8 +40,8 @@ Since Nov 30 the precision/F1 step (and LR's C, LoRA's epoch) uses the apps' con
 
 ## Code layout (since Dec 11; the Status history below names the old scripts)
 One pipeline, four stages, driven by `src/experiment.py` (every method of both rounds is one entry of `METHODS`;
-every step skips saved work). Colab: `notebooks/pipeline.ipynb` runs it top to bottom; the notebooks that made the
-committed results are kept unchanged in `notebooks/colab_runs/` (01–04).
+every step skips saved work). Colab: `notebooks/pipeline.ipynb` runs it top to bottom. The earlier per-round notebooks
+(01–04) were removed Dec 13 (in git history before then).
 | File | What it does | Replaced (Dec 11) |
 |---|---|---|
 | `common.py` | signal names, set loading, labels, threshold search + 2% cap, metrics, group bootstrap | shared helpers |
@@ -54,7 +54,8 @@ committed results are kept unchanged in `notebooks/colab_runs/` (01–04).
 | `lora.py` | LoRA / QLoRA + classification head; epoch by held-out AP (round 1: pool val; round 2: 5 folds + refit) | train_lora, round2_tune pick-epoch |
 | `tune.py` | the threshold policy (floor 0.80 in round 1; floor chosen by cross-fitting in round 2; then the 2% cap) | qwen_prompt tune, round2_tune tune |
 | `evaluate.py` | all results tables with paired group-bootstrap intervals → `results/tables/` | score_baselines, bootstrap_ci, round2_report, round2_analysis, qwen_prompt evaluate |
-| `figures.py` | report figures + tables.md → `report/figures/` | data_report, results_report, round2_report figures |
+| `figures.py` | the report's two figures (fig1 data, fig2 training) + tables.md → `report/figures/` | data_report, results_report, round2_report figures |
+| `demo.py` | code-review demo: saved models + frozen round-2 thresholds label test messages and probes (`--lora`, `--probes 7b\|1.5b`, `--text`); compares live with saved test scores | new (Dec 13) |
 | `experiment.py` | the METHODS registry and the stages `data`, `validate`, `test`, `report`, `list` | notebooks 01–04 cell logic |
 Results: `results/<method>/` (`thresholds_r1.json` / `thresholds_r2.json`, `scores_<set>.csv`, `timing.json`; LR
 `lr_log.json`; LoRA `fold<k>/` held-out scores per epoch + `train_log.json`, `epochs.json`, `refit/`, `adapter/`).
@@ -625,3 +626,13 @@ python src\labels.py build
 python src\fewshot.py r2-sheet                 # round-2 candidates; a person types ok = 1/0, then: python src\fewshot.py r2
 ```
 All steps use seed 8; CPU reruns are identical, GPU reruns close but not bit-identical.
+
+Cleanup + demo (Dec 13, after the report was written): removed files the reported results don't use: the four old
+notebooks (`notebooks/colab_runs/`, superseded by pipeline.ipynb), `annotation/old/`, the never-filled blind probe sheets
+(`annotation/probes_blind_*.csv`), Claude's probe consistency check (`annotation/probes_check_claude.csv`), and figures 3–8
+with their code (the report uses only fig1 and fig2; the tables stay). `experiment.py report` reproduces every table and
+both figures byte-identically. Added `src/demo.py` + `notebooks/demo.ipynb` for the code review: rules, LR (app labels),
+LoRA 1.5B (app labels; on a GPU under 12 GB it loads in fp16) and zero-shot 7B or 1.5B for the probe-only signals label
+13 test messages + 3 probes (or `--text`) at the frozen round-2 thresholds. Checked locally (RTX 2060): live vs saved test
+scores LR 5e-07, LoRA 1.5B 0.009, zero-shot 1.5B 0.009; the 7B option needs 16 GB (only its code path was checked, with
+the 1.5B model standing in).
