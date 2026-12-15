@@ -171,7 +171,7 @@ def main():
                 print(" " * (4 + width) + "  ".join(f"{SHORT[s]} {sc.loc[i, s]:.3f}/{th[s]:.3f}" for s in signals))
 
     print("\nSummary")
-    for key, (name, signals, sc, pred, ms) in results.items():
+    for key, (name, _, sc, _, ms) in results.items():
         right, n = tally[key]
         parts = [f"{name:<{width}}", f"{right}/{n} messages fully right" if n else "no true labels",
                  f"{ms:.0f} ms per message incl. loading"]

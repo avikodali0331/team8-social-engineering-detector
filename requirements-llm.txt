@@ -4,4 +4,4 @@
 transformers>=4.56  # from_pretrained(dtype=...)
 accelerate>=0.34
 peft>=0.13
-bitsandbytes>=0.45  # QLoRA for the 7B model (round 2, train_lora.py --load-4bit)
+bitsandbytes>=0.45  # QLoRA for the 7B model (round 2: lora.py, load_4bit)

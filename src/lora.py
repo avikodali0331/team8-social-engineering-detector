@@ -75,6 +75,14 @@ def predict(torch, model, tok, texts, batch_size, device, amp) -> np.ndarray:
     return out.round(DIGITS)
 
 
+def masked_bce(logits, y, m):
+    """Mean BCE-with-logits over the labeled cells only (m = 1). A blank label (m = 0) adds no loss and no gradient;
+    without blanks this equals torch's BCEWithLogitsLoss."""
+    import torch
+    cell = torch.nn.functional.binary_cross_entropy_with_logits(logits.float(), y, reduction="none")
+    return (cell * m).sum() / m.sum().clamp(min=1.0)
+
+
 def free_gpu():
     gc.collect()
     try:
@@ -123,10 +131,7 @@ def train_run(cfg, out: Path, train: pd.DataFrame, Y: pd.DataFrame, held=None, T
         for idx, enc in batches(tok, texts, BATCH, device, rng.permutation(len(texts))):
             with torch.autocast(device_type="cuda", dtype=amp, enabled=amp is not None):
                 logits = model(**enc).logits
-            cell = torch.nn.functional.binary_cross_entropy_with_logits(logits.float(), Yt[idx].to(device),
-                                                                        reduction="none")
-            m = M[idx].to(device)
-            loss = (cell * m).sum() / m.sum().clamp(min=1.0)
+            loss = masked_bce(logits, Yt[idx].to(device), M[idx].to(device))
             opt.zero_grad(set_to_none=True)
             scaler.scale(loss).backward()
             scaler.unscale_(opt)

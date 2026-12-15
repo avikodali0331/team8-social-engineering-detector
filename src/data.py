@@ -4,7 +4,7 @@ Stage 1, data (Team 8): clean the three source corpora into one table of short m
 clean  -> data/processed/messages.csv (msg_id, text, source, source_label, group_id, n_words) + prepare_log.json
           source nazario | sms | dailydialog; source_label phishing | legit_email | spam | ham | chat;
           group_id = the email / dialogue / SMS a message came from (sets are always split by group).
-          Each cleaning step removes a shortcut that would identify the source (see CLAUDE.md, Data).
+          Each cleaning step removes a shortcut that would identify the source (each is explained where it happens).
 split  -> data/splits/:
           pool.csv          2,000 keyword-labeled messages (source quotas), split 80/10/10 into train / val / test
                             by group, stratified by signal; `fold` (0-4) = round 2's cross-fitting folds over

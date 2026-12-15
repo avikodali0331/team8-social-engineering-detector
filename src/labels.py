@@ -8,8 +8,8 @@ batches  --input X.csv --run data/llm_labels/<run> [--size 25]: the paste-ready 
          messages) and the short project instructions given to each app. Replies are saved by hand as
          <run>/replies/<app>/batch_NN.txt.
 build    every label file from the saved replies and the human decisions (deterministic):
-         data/llm_labels/<run>/  {claude,chatgpt}_labels.csv, consensus.csv (+ a blank review.csv for a new run;
-                                 a filled review.csv holds a person's decisions and is never overwritten)
+         data/llm_labels/<run>/  {claude,chatgpt}_labels.csv, consensus.csv; for the test sets also a blank
+                                 review.csv, which a person fills in (a filled one is never overwritten)
          annotation/check60_final.csv   the 60 blind-check messages: cells Avi and Vatsal agreed on + the cells
                                         they settled together (check60_settle.csv)
          data/labels/test250_final.csv  check60 rows from check60_final, open rows from review.csv, the rest from
@@ -35,7 +35,6 @@ from sklearn.metrics import cohen_kappa_score
 
 from common import LABELS, POOL_APP, SIGNALS, SPLITS, TRAINED, write_json
 
-CODES = ["URG", "AUTH", "INFO", "GIFT", "TGTBT", "AGE", "SEC", "PLAT"]  # same order as SIGNALS
 APPS = ["claude", "chatgpt"]
 RUNS = Path("data/llm_labels")
 ANN = Path("annotation")
@@ -43,6 +42,7 @@ TABLES = Path("results/tables")
 VALUES = {"1": "yes", "0": "no", "?": "unsure", "y": "yes", "n": "no", "yes": "yes", "no": "no"}
 APP_SOURCES = ["phishing", "spam", "legit_email"]  # pool train messages labeled by the apps (pooltrain run)
 MIN_POSITIVES = 25
+TEST_RUNS = ["test250", "test2"]  # runs whose open cells a person decides (review.csv)
 
 # Short on purpose: ChatGPT caps project instructions at 8,000 characters, so the guide travels in every batch.
 INSTRUCTIONS = """You are annotating short messages (SMS, email chunks, chat lines) for a research dataset on social-engineering signals.
@@ -120,10 +120,10 @@ def parse_reply(text: str, expected: list) -> tuple:
             if re.fullmatch(r"m\d{6}", msg_id):
                 problems.append(f"{msg_id} is not in this batch")
             continue  # header, table separator or stray line
-        codes = [c.strip("* ").lower() for c in fields[1:1 + len(CODES)]]
-        reason = " | ".join(f for f in fields[1 + len(CODES):] if f).strip()
-        if len(codes) < len(CODES) or any(c not in VALUES for c in codes):
-            problems.append(f"{msg_id}: expected {len(CODES)} values of 1/0/?, got {codes}")
+        codes = [c.strip("* ").lower() for c in fields[1:1 + len(SIGNALS)]]
+        reason = " | ".join(f for f in fields[1 + len(SIGNALS):] if f).strip()
+        if len(codes) < len(SIGNALS) or any(c not in VALUES for c in codes):
+            problems.append(f"{msg_id}: expected {len(SIGNALS)} values of 1/0/?, got {codes}")
             continue
         if msg_id in got:
             problems.append(f"{msg_id} appears twice")
@@ -194,7 +194,7 @@ def build_run(run: Path) -> dict:
     for app, frame in per.items():
         frame.to_csv(run / f"{app}_labels.csv", index=False)
     cons.to_csv(run / "consensus.csv", index=False)
-    if not (run / "review.csv").exists():  # a person fills the blank signal cells with 1 or 0
+    if run.name in TEST_RUNS and not (run / "review.csv").exists():  # a person fills the blank cells with 1 or 0
         cons[cons.needs_review == 1][["msg_id", "text"] + SIGNALS + ["review_notes"]].to_csv(run / "review.csv",
                                                                                            index=False)
     return {"messages": len(cons), "needing_review": int(cons.needs_review.sum()), "models": meta["models"]}

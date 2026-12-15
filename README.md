@@ -22,6 +22,22 @@ GPU training is seeded but not bit-identical: in repeated runs the rules, LR and
 exactly, QLoRA 7B to about 0.001, and LoRA 1.5B moves by up to about 0.02 macro F1 (round-1 LoRA more, when its
 near-tied epoch choice flips). To rerun without touching `results/`, pass `--results runs/<name>`.
 
+## Code tour
+
+The parts that matter, in the order a message goes through them:
+
+| # | Where | What happens |
+|---|---|---|
+| 1 | `experiment.py`, `METHODS` | All 15 methods in one table; every method goes through the same stages (data, validate, test, report) |
+| 2 | `data.py`, `normalize`, `near_dup_mask` | Cleaning removes cues that reveal the source (inbox address, links, passwords, SMS placeholders) and near-duplicate templates |
+| 3 | `data.py`, `split` | Every set is drawn by `group_id`, so one email or dialogue is never in two sets; test sets are drawn by source only |
+| 4 | `labels.py`, `parse_reply`, `merge_frames` | The two apps' replies become labels; a cell counts only when both agree, otherwise it is blank and a person decides (test sets) or it is left out (training) |
+| 5 | `lr.py`, `fit` | TF-IDF + one regression per signal; C chosen by held-out average precision |
+| 6 | `prompting.py`, `build_messages`, `YesNoScorer.score` | One yes/no question per signal from the guide's rule and definition; score = P(Yes) / (P(Yes) + P(No)) on the next token (log-odds for 7B); few-shot puts 8 answered examples first |
+| 7 | `lora.py`, `setup`, `masked_bce`, `train_run`, `fit` | LoRA / QLoRA with a 5-output head; blank labels add no loss; the epoch is chosen by out-of-fold AP, then a refit |
+| 8 | `common.py`, `best_threshold`, `false_alarm_cap`; `tune.py` | Thresholds: best F1 with a precision floor, then raised until at most 2% of normal messages are flagged; on validation only |
+| 9 | `common.py`, `group_weights`; `evaluate.py` | Test sets scored once at frozen thresholds; 95% intervals from 5,000 resamples of whole groups, shared by all methods (paired differences) |
+
 ## Code (`src/`)
 
 | File | Contents |
@@ -47,7 +63,7 @@ near-tied epoch choice flips). To rerun without touching `results/`, pass `--res
 | `data/raw/` | Nazario_5, UCI SMS Spam Collection, DailyDialog (zipped) |
 | `data/processed/` | `messages.csv`: the cleaned messages |
 | `data/splits/` | The 2,000-message keyword-labeled pool (train / val / test, round-2 `fold`), held-out normal messages, Test 250, Test 2 |
-| `data/llm_labels/` | App labeling runs (pilot, test250, poolval, test2, pooltrain): batches, saved replies, per-app labels, consensus, `review.csv` (a person's decisions) |
+| `data/llm_labels/` | App labeling runs (pilot, test250, poolval, test2, pooltrain): batches, saved replies, per-app labels, consensus; for the two test sets `review.csv` (a person's decisions on the cells the apps did not agree on) |
 | `data/labels/` | Final test labels (`test250_final.csv`, `test2_final.csv`), app labels for pool train + val (`pool_app.csv`), summary |
 | `data/fewshot/`, `data/fewshot_r2/` | Frozen few-shot examples; the hand-written probe-only examples; round 2's checked candidate sheet |
 | `data/probes/` | 50 synthetic messages for the probe-only signals |
@@ -67,4 +83,11 @@ python src/demo.py --lora --text "Your account will be locked in 24 hours, verif
 Every method uses its saved model and frozen thresholds; for test messages the summary compares the live scores with
 the saved test scores (LR identical; Qwen methods within about 0.01 on another GPU).
 
-Setup: `pip install -r requirements.txt` (and `requirements-llm.txt` for the Qwen methods). Commands, the project's rules and its full history: `CLAUDE.md`. Every step is seeded (8): CPU reruns are identical; GPU runs are close but not bit-identical.
+## Setup
+
+```
+python -m venv .venv; .venv\Scripts\activate; pip install -r requirements.txt   # + requirements-llm.txt for the Qwen methods
+Expand-Archive data\raw\nazario5_trec07.zip data\raw\naz; Expand-Archive data\raw\smsspamcollection.zip data\raw\sms; Expand-Archive data\raw\dailydialog.zip data\raw\dd
+```
+Rules the code enforces: nothing is tuned on a test set, thresholds are frozen before a test set is scored, each test set
+is scored once, and every set is split by `group_id`. Every step is seeded (8): CPU reruns are identical; GPU runs are close but not bit-identical.

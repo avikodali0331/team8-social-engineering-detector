@@ -5,3 +5,5 @@ __pycache__/
 .venv/
 report/slides/
 report/drafts/
+# PEFT's blank model card, written next to every saved adapter
+results/**/adapter/README.md
