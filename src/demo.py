@@ -160,9 +160,11 @@ def main():
             if cover:
                 missed = [SHORT[s] for s in cover if m[s] == 1 and p[s] == 0]
                 extra = [SHORT[s] for s in cover if m[s] == 0 and p[s] == 1]
-                line = f"{line:<{width + 30}}" + ("right" if not missed + extra else
-                                                 " ".join(filter(None, [missed and "missed " + " ".join(missed),
-                                                                        extra and "extra " + " ".join(extra)])))
+                verdict = "right" if not missed + extra else " ".join(
+                    filter(None, [missed and "missed " + " ".join(missed), extra and "extra " + " ".join(extra)]))
+                if not set(known) & set(TRAINED) <= set(signals):  # the probe-only prompt on a test message
+                    verdict += f" (judged on {' '.join(SHORT[s] for s in signals)} only)"
+                line = f"{line:<{width + 30}}" + verdict
                 tally[key][0] += not (missed or extra)
                 tally[key][1] += 1
             print(line)
@@ -171,9 +173,10 @@ def main():
                 print(" " * (4 + width) + "  ".join(f"{SHORT[s]} {sc.loc[i, s]:.3f}/{th[s]:.3f}" for s in signals))
 
     print("\nSummary")
-    for key, (name, _, sc, _, ms) in results.items():
+    for key, (name, signals, sc, _, ms) in results.items():
         right, n = tally[key]
-        parts = [f"{name:<{width}}", f"{right}/{n} messages fully right" if n else "no true labels",
+        scope = "" if set(TRAINED) <= set(signals) else f" on {', '.join(SHORT[s] for s in signals)}"
+        parts = [f"{name:<{width}}", f"{right}/{n} messages fully right{scope}" if n else "no true labels",
                  f"{ms:.0f} ms per message incl. loading"]
         if key != "rules" and not args.text:
             d = saved_scores(key, msgs, sc)
