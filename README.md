@@ -70,14 +70,14 @@ The parts that matter, in the order a message goes through them:
 | `annotation/` | Pilot messages, the annotation guide as given to the labeling LLMs (`llm_guide.md`), the 60-message blind check (both sheets, settle sheet, final labels), rules changelog |
 | `results/` | One folder per method (scores, frozen thresholds, timing, logs, LoRA adapters) and `tables/` |
 | `report/` | `figures/` (from `figures.py`) |
-| `notebooks/` | `pipeline.ipynb` (the whole experiment on Colab); `demo.ipynb` (the demo on Colab, with the 7B model) |
+| `notebooks/` | `pipeline.ipynb` (the whole experiment on Colab) |
 
 ## Demo
 
 ```
 python src/demo.py                    # rules + LR label 13 test messages and 3 probes (CPU, seconds)
 python src/demo.py --lora             # + LoRA 1.5B trained on app labels (GPU recommended; 6 GB is enough)
-python src/demo.py --probes 7b        # + zero-shot 7B for the probe-only signals (16 GB GPU: notebooks/demo.ipynb on Colab)
+python src/demo.py --probes 7b        # + zero-shot 7B for the probe-only signals (GPU with 16 GB or more, e.g. a Colab L4)
 python src/demo.py --lora --text "Your account will be locked in 24 hours, verify now" --text "see you at 6?"
 ```
 Every method uses its saved model and frozen thresholds; for test messages the summary compares the live scores with
