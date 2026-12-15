@@ -2,7 +2,7 @@
 
 Team 8 · Avi Kodali and Vatsal Malkari 
 
-Flags which of eight scam signals a short message shows (urgency, fake authority, information requests, gift offers, too good to be true, age probing, secrecy, platform migration), for a human reviewer, while keeping false alarms on normal chat under 2%.
+Flags which of eight scam signals a short message shows (urgency, fake authority, information requests, gift offers, too good to be true, age probing, secrecy, platform migration), for a human reviewer, while flagging at most 2% of ordinary messages.
 
 ## How the results were produced
 
